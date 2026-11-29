@@ -59,12 +59,12 @@ earlier ask happened (`notifPermissionAsked`). Result (7-day Android 13+ actives
   **any streak (≥ 1)**, Android 13+, `notificationsOn`, permission not granted.
 - **First an in-app card, then the system dialog:** title "Get a reminder for tomorrow's reward", body "At most one notification a day.
   Turn it off any time in Settings.", buttons "Remind me" (→ system dialog, `source = day2_card`) and "Not now". New strings × 7 locales.
-- **Limits:** the card at most 2 times per install, at least 3 days apart. The system dialog at most 2 times per install in total, the hook
+- **Limits:** the card at most 2 times per install, on different calendar days (changed 29 Nov 14:15 from "3 days apart": `17-questions-for-claude.md` Q1c; the first-game-over hook's "Remind me" counts as one show). The system dialog at most 2 times per install in total, the hook
   ask included (Android itself stops showing it after 2 denials): replace the boolean `notifPermissionAsked` with a counter
   `notifSystemAsks` (migration: `true` → 1).
 - **Analytics:** `notification_permission` keeps `granted` + `source` (`hook`, `day2_card`); new event `notif_card` with `action` =
   `shown` / `accept` / `dismiss`.
-- **Tests:** day 1 never; day 2 with streak 1 → card; 2-card cap; 3-day spacing; system-ask cap 2; boolean migration.
+- **Tests:** day 1 never; day 2 with streak 1 → card; 2-card cap (hook included); next-day spacing; system-ask cap 2; boolean migration.
 
 ### D2b. **APPROVED for vc46 (Ajay, 29 Nov).** The same card at the end of the FIRST session; the only change that acts on day 1
 From `15-tier1-d1-retention.md`: 83% of new Tier-1 players never reach a game over on day 0, and that is the only place the permission is
