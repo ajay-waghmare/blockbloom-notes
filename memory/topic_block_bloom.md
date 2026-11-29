@@ -5,7 +5,7 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-11-29 (`18:10 IST` — **`release/vc46` (`1.20.0`) COMPLETE on `internal 100%`, `production` HELD for tonight per Ajay:** `§F2` GA4 (`24` CDs, `2` CMs, `5` Audiences, BigQuery daily export) & RC **v11** (`streak_winback`, `review_min_days = 14`) live; all `5` build items + `e1c02a6` same-day hook cap fix `256/256` tested, `0` `.so` (`16 KB`), and verified live in `Pixel_8` `FA-SVC` DebugView (`first_vc=46`, `push_ready=0->1`, `day0_card`, `day2_card`, `WIN_BACK +2d`, `review_prompt`); [`journal/2026-11-29.md`](../journal/2026-11-29.md))  
+> **Latest Updated:** 2026-11-29 (`18:14 IST` — **`Tier1-EN` Showcase PUBLISHED LIVE (`18:11 IST`, `§F5`) + `release/vc46` (`1.20.0`) on `internal 100%` (`production` held for tonight):** `§F2` GA4 & RC v11 live; `256/256` tested & verified in `Pixel_8` `FA-SVC`; Nov 29 partial-day revenue drop diagnosed (`19/20` RoW + US morning `SM-S928U` only `2` sess `$0.10` / `B160V` `0` sess); [`journal/2026-11-29.md`](../journal/2026-11-29.md))  
 
 ---
 
