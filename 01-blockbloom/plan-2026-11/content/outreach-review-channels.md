@@ -11,6 +11,9 @@
 |---|---|---|---|
 | **MiniReview** (NimbleThor team) | Curated indie Android games & honest reviews | `contact@minireview.io` · Reddit `u/NimbleThor` | `https://play.google.com/store/apps/details?id=com.aweagle.blockbloom&referrer=utm_source%3Dcreator%26utm_medium%3Dreview%26utm_campaign%3Dminireview_dec26` |
 | **Pocket Gamer** | Mobile gaming news, reviews & indie roundups | `reviews@pocketgamer.co.uk` / `news@pocketgamer.co.uk` | `https://play.google.com/store/apps/details?id=com.aweagle.blockbloom&referrer=utm_source%3Dcreator%26utm_medium%3Dreview%26utm_campaign%3Dpocketgamer_dec26` |
+| **DroidGamers** | Dedicated Android gaming news, reviews & indie spotlights | `editor@droidgamers.com` | `https://play.google.com/store/apps/details?id=com.aweagle.blockbloom&referrer=utm_source%3Dcreator%26utm_medium%3Dreview%26utm_campaign%3Ddroidgamers_dec26` |
+| **Thinky Games** | Logic & puzzle game database, reviews & editorials | `editorial@thinkygames.com` / `press@thinkygames.com` · Dev submit on `https://thinkygames.com/` | `https://play.google.com/store/apps/details?id=com.aweagle.blockbloom&referrer=utm_source%3Dcreator%26utm_medium%3Dreview%26utm_campaign%3Dthinkygames_dec26` |
+| **Hardcore Droid** | Dedicated Android indie game reviews | `aljackson@hardcoredroid.com` / `hardcoredroidsubmissions@gmail.com` | `https://play.google.com/store/apps/details?id=com.aweagle.blockbloom&referrer=utm_source%3Dcreator%26utm_medium%3Dreview%26utm_campaign%3Dhardcoredroid_dec26` |
 | **AppUnwrapper** | Casual & puzzle mobile game showcases / guides | `http://www.appunwrapper.com/suggest-a-walkthrough-or-review/` | `https://play.google.com/store/apps/details?id=com.aweagle.blockbloom&referrer=utm_source%3Dcreator%26utm_medium%3Dreview%26utm_campaign%3Dappunwrapper_dec26` |
 | **Indie Game Buzz** | Indie game reviews & coverage | `games@indiegamebuzz.com` | `https://play.google.com/store/apps/details?id=com.aweagle.blockbloom&referrer=utm_source%3Dcreator%26utm_medium%3Dreview%26utm_campaign%3Dindiegamebuzz_dec26` |
 | **Indie Story Games** | Indie game spotlights & submissions | `indiestorygames@gmail.com` | `https://play.google.com/store/apps/details?id=com.aweagle.blockbloom&referrer=utm_source%3Dcreator%26utm_medium%3Dreview%26utm_campaign%3Dindiestory_dec26` |
@@ -59,15 +62,15 @@
 > — Ajay
 
 ### Batch #1 Tracking Sheet (Sun 29 Nov)
-| # | Channel Name | Platform | Public Business Email | Reference Video | Unique `utm_campaign` Slug | Status |
+| # | Channel Name | Platform | Public Contact / Email | Focus / How to Verify Video | Unique `utm_campaign` Slug | Status |
 |---:|---|---|---|---|---|---|
-| 1 | | YouTube | | | `yt_01` | Pending |
-| 2 | | YouTube | | | `yt_02` | Pending |
-| 3 | | YouTube | | | `yt_03` | Pending |
-| 4 | | YouTube | | | `yt_04` | Pending |
-| 5 | | YouTube | | | `yt_05` | Pending |
-| 6 | | YouTube | | | `yt_06` | Pending |
-| 7 | | YouTube | | | `yt_07` | Pending |
-| 8 | | TikTok | | | `tt_08` | Pending |
-| 9 | | TikTok | | | `tt_09` | Pending |
-| 10 | | YouTube/TikTok | | | `cr_10` | Pending |
+| 1 | **NimbleThor / MiniReview** | YouTube | `contact@minireview.io` (`business@minireview.io`) | Curated Android/iOS puzzle & indie game reviews ([minireview.io](https://minireview.io)) | `yt_01` | Contact verified — ready |
+| 2 | **Cozy K (`@cozy.games`)** | YouTube / TikTok | `cozyk@hermanaagency.com` ([itscozyk.com](https://www.itscozyk.com)) | Cozy mobile/indie game roundups & pre-bed relaxing puzzles | `yt_02` | Contact verified — ready |
+| 3 | **Cracking The Cryptic** | YouTube | `crackingthecryptic@gmail.com` | Logic & grid puzzle enthusiasts (pitch calm grid/strategy angle) | `yt_03` | Contact verified — ready |
+| 4 | **Aliensrock** | YouTube | `olexakid@gmail.com` | Logic, mechanics & indie puzzle commentary | `yt_04` | Contact verified — ready |
+| 5 | **Her Cozy Gaming** | YouTube | YouTube About -> *View Email Address* (CAPTCHA) | Dedicated relaxing Android/iOS cozy mobile game roundups | `yt_05` | Channel verified — get email in browser |
+| 6 | **Fleur's Crossing** | YouTube | YouTube About -> *View Email Address* (CAPTCHA) | Tactile & stress-free block/aesthetic puzzle reviews (*Woodo*-like audience) | `yt_06` | Channel verified — get email in browser |
+| 7 | **WMTube** | YouTube | YouTube About -> *View Email Address* (CAPTCHA) | Offline & new Android puzzle game Top-10/Top-15 roundups | `yt_07` | Channel verified — get email in browser |
+| 8 | **I Play Games** | YouTube | YouTube About -> *View Email Address* (CAPTCHA) | Android Play Store puzzle & soft-launch gameplay showcases | `yt_08` | Channel verified — get email in browser |
+| 9 | **DuoDmans** | YouTube / Shorts | YouTube About -> *View Email Address* (CAPTCHA) | Monthly Android/iOS cozy & grid-layout discovery lists | `tt_09` | Channel verified — get email in browser |
+| 10 | **#cozymobilegames Micro-Creators** | TikTok | TikTok bio / Linktree (`cozy mobile games recommendations`) | Pick `1` active `<50k` creator from `#cozymobilegames` / `#mobileindiegames` | `cr_10` | Search URL ready |
