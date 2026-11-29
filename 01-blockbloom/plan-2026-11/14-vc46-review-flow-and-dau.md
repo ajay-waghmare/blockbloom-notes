@@ -4,6 +4,8 @@
 > checked against the code on `release/vc45` and against GA4 (humans only: no debug builds, no `sdk_gphone*`, no empty
 > country). Policy quotes are from Google's own pages (in-app review guide + Play policy "Ratings, Reviews, and Installs").
 > Ajay added on 29 Nov: **"We also have to increase the DAU, not so happy with that at all"** → Part B.
+>
+> **Ajay's decisions (29 Nov 12:08 IST) are in §D and override §0, the A8 release order, B4 and the old §C.**
 
 ---
 
@@ -13,8 +15,83 @@
 |---|---|
 | Q1: API sheet (a) or neutral card (b)? | **Both, at different moments, never in the same session.** (a) Play in-app review, automatic, no button, at a real win. (b) One neutral "Rate on Google Play" card on Home for returning players, opening the store listing. No question, no stars mentioned, no reward. |
 | Q2: vc46 bundle? | **Yes:** review flow + Settings fix + E-1 (`:1715`) + interstitial retry backoff (hygiene only). Nothing that changes E1 arms or RC defaults. |
-| Ship tonight? | **Build tonight, internal 100% tonight. Production 20% only after vc45's 24–48 h watch** (vc45 went to 20% at 10:50 today and removed two ad SDKs). Target: vc46 at 20% by 1–2 Dec, 100% before Stage 0 on 4 Dec. |
-| DAU | DAU is install-driven: each install gives ~2.9 active days (estimate from the App-1 curve) in its first 30 days. Free levers first (notification reach is almost zero, reviews, store), then Stage 0. Cheap DAU via App-1 is possible but costs money that does not come back; Ajay decides (§B4). |
+| Ship tonight? | ~~Build tonight, production after vc45's watch.~~ **Ajay: release today** → §D1 (vc46 replaces vc45's 20%, vc44 keeps 80% as the safety net, halt rule). |
+| DAU | DAU is install-driven: each install gives ~2.9 active days (estimate from the App-1 curve) in its first 30 days. Free levers first (notification reach is almost zero, reviews, store), then Stage 0. **Ajay: no cheap installs — Tier-1 players who enjoy the game and earn revenue** → §D5. |
+
+---
+
+## D. Ajay's decisions (29 Nov 12:08 IST) — build these today
+
+| # | Ajay | What it means |
+|---|---|---|
+| 1 | "We will release today only" | vc46 goes to production today → D1 replaces the A8 release order |
+| 2 | Yes | Day-2 notification ask → D2 (it fixes the ask that **already exists**, it is not a new one) |
+| 3 | Yes | One lapsed-player reminder → D3 (reverses plan README item 22) |
+| 4 | Yes | Firebase Cloud Messaging campaign → D4 |
+| 5 | "I don't want cheap installs just to increase the DAU. Good users who should enjoy the game, generate good revenue … we are targeting the Tier-1 market" | App-1 stays paused, no non-Tier-1 install buying; we steer by **Tier-1 DAU and Tier-1 D1/D7** → D5 |
+
+### D1. Release today
+- Cut `release/vc46` from `origin/release/vc45` (`18764d5`). `versionCode 46`, `versionName "1.20.0"` (new player-facing features).
+- One commit per item, in this order. An item that is not green by the cut-off leaves the release; only item 1 is a must-have:
+  1. Review flow A2–A6 + Settings `openRateStore` (A4) + delete the unused `rating_prompt_title/desc/rate_button/maybe_later/feedback_thanks` strings (7 locales).
+  2. D2 notification ask.
+  3. D3 lapsed-player reminder.
+  4. E-1 (`GameViewModel.kt:1715` → `rewardedWatchedThisRun`) + interstitial retry backoff (A8).
+- Gate: `testReleaseUnitTest`, `lintVitalRelease` 0, `bundleRelease`, `check-16kb --strict` (expect 0 `.so`), `DAILY_ACTIVITY.md` entry.
+  Phone check from the **internal track** (the Play review sheet only appears for Play-installed builds): play 3 games and beat the best
+  → sheet appears or `review_prompt launched` is logged; Settings → Rate opens Play; Home card logic via unit tests (needs later days).
+- Play: upload → internal 100% → **production 20% replacing vc45; vc44 keeps 80%**. vc46 contains everything in vc45, so its watch also
+  covers vc45's SDK removal, and halting vc46 leaves vc44 serving. Release notes ≤ 500 characters per locale, 13 locales
+  (`tools/release-notes/vc46.json`), honest (smoother rating, reminders you can turn off).
+- **Halt rule** (check at +2 h, +12 h, +24 h): vc46 crash-free users < 99.5%, a new crash signature in the top 3, ANR > 0.47%, or (after
+  24 h, n ≥ 30 users) ad revenue per DAU on vc46 less than half of vc44's → halt vc46 in Play and report.
+- 100% on Ajay's go after 24–48 h clean, by **Thu 3 Dec**, before Stage 0 (4 Dec). `P1` becomes "vc46 at 100%".
+
+### D2. Notification ask — fix the existing day-2 ask (`GameViewModel.kt:2384-2397`)
+Today it fires only when `streak >= 2` (back on the very next day), shows the raw system dialog with no explanation, and never runs if any
+earlier ask happened (`notifPermissionAsked`). Result (7-day Android 13+ actives): 4 granted, 15 denied, 48 never asked.
+- **When:** in `consumeDailyReward` (Home, after the daily reward dialog), on a later calendar day than `firstOpenDay`, `sessionCount >= 2`,
+  **any streak (≥ 1)**, Android 13+, `notificationsOn`, permission not granted.
+- **First an in-app card, then the system dialog:** title "Get a reminder for tomorrow's reward", body "At most one notification a day.
+  Turn it off any time in Settings.", buttons "Remind me" (→ system dialog, `source = day2_card`) and "Not now". New strings × 7 locales.
+- **Limits:** the card at most 2 times per install, at least 3 days apart. The system dialog at most 2 times per install in total, the hook
+  ask included (Android itself stops showing it after 2 denials): replace the boolean `notifPermissionAsked` with a counter
+  `notifSystemAsks` (migration: `true` → 1).
+- **Analytics:** `notification_permission` keeps `granted` + `source` (`hook`, `day2_card`); new event `notif_card` with `action` =
+  `shown` / `accept` / `dismiss`.
+- **Tests:** day 1 never; day 2 with streak 1 → card; 2-card cap; 3-day spacing; system-ask cap 2; boolean migration.
+
+### D3. One lapsed-player reminder
+- New `reminder_mode` value **`streak_winback`** = `planV2` (streak guard, unchanged) **plus one `WIN_BACK` notice at day + 2** at the
+  player's usual hour (clamped 9–21), with the existing `notif_winback_title` / `notif_winback_text` (already in all 7 locales:
+  "Your board misses you" / "Clear a few lines — it only takes a minute.").
+- It is planned on `onActivityPaused` (`:586-601`) and cancelled on resume (`:568`), like today. So it fires only after 2 full days away,
+  once per absence (nothing is rescheduled until the player returns). No chains, no repeats; still at most one notice per calendar day.
+- Code default `DEFAULT_REMINDER_MODE` → `streak_winback`, **and set RC `reminder_mode` = `streak_winback`** (the live RC value
+  `streak_only` wins over any code default). Safe for old builds: vc41–vc45 fall into `else -> planV2`, i.e. today's behaviour.
+  Off switch: RC back to `streak_only`.
+- Tests: `WIN_BACK` at day + 2 at the usual hour; none when notifications are off; streak guard unchanged.
+- Measure `reminder_scheduled` / `reminder_shown` / `reminder_opened` by `kind` (register `kind` in GA4). Note: `reminder_shown` had
+  **0** events in November; if it stays 0 after vc46 while `reminder_scheduled` grows, check that the receiver's analytics call uploads.
+
+### D4. Firebase Cloud Messaging campaign (console only, no build)
+- Firebase console → Messaging → new campaign → Notification.
+- Text (English, honest): title "The Autumn Bloom Challenge starts today", body "New goals every day until 8 Dec. One quick round to
+  start." First check in the app that the event really runs 30 Nov – 8 Dec (RC `autumn_bloom_challenge`).
+- Target: the app; **countries US, GB, CA, AU, NZ, IE** (decision 5, and it keeps the result readable); last app engagement more than
+  3 days ago. Schedule **30 Nov, 19:00 recipient time zone**, once. Lands on the "News and events" channel (manifest default).
+- Reach: Android ≤ 12 players get it; Android 13+ only if they granted. Expect tens of devices, not hundreds.
+- Measure: the campaign report (sent, opened), GA4 auto events `notification_receive` / `notification_open`, Tier-1 returning DAU on
+  30 Nov – 1 Dec vs the week before. A tap on an SDK-rendered push does not log our `reminder_opened`; that is expected.
+
+### D5. Tier-1 only
+- App-1 stays paused. No buying of non-Tier-1 installs. Stage 0 = `BlockBloom-Tier1-EN` only (₹400/day, 4–10 Dec, as planned).
+- The DAU we steer by: **Tier-1 DAU, Tier-1 D1 and D7**, and revenue per Tier-1 DAU. Last 7 days: 10 Tier-1 players (7 new) brought ₹235 =
+  89% of the week's ad revenue. Add these to the daily KPI line.
+- During Stage 0, check daily that at least 80% of new `Tier1-EN` installs are in Tier-1 countries
+  (`growth-kpi.js --source=BlockBloom-Tier1-EN`; the campaign earlier leaked 16 of 22 installs outside Tier-1). Below 80% for 2 days →
+  pause and fix the location setting.
+- vc46 (ratings → star score, day-2 ask, reminder) exists to keep the Tier-1 players that Stage 0 pays for.
 
 ---
 
@@ -137,7 +214,7 @@ internal 100%. When vc45's 24–48 h are clean (Crashlytics ≥ 99.5%, no new si
 
 ### B2. Free levers (no ad money)
 
-1. **Second in-context notification ask (vc46, small).** On Android 13+, when a player comes back on a later day (session ≥ 2) and claims
+1. **Second in-context notification ask (vc46, small)** — correction: a day-2 ask already exists but is too narrow; see **D2**. On Android 13+, when a player comes back on a later day (session ≥ 2) and claims
    the daily reward, show one line ("Get a reminder when tomorrow's reward is ready?" → "Remind me" / "Not now"); only "Remind me" opens
    the system dialog. Once per install, never on first launch. Reaches the 48 never-asked weekly players.
 2. **One lapsed-player reminder: Ajay decides.** On 25 Nov the 3-day win-back was dropped (`00-README.md` item 22). With 4 granted users the
@@ -155,7 +232,7 @@ Real costs so far (ex-GST): Tier1-EN ₹1,791.60 for 42 human installs ≈ **₹
 At ₹400/day Tier-1 (≈ 9 installs/day, lower retention) Stage 0 adds roughly **+10–20 DAU** by its last day, but it brings almost all the revenue.
 Stage 0's D1/D7 decides Stage 1, as the plan says.
 
-### B4. Cheap DAU: Ajay's decision, my recommendation
+### B4. Cheap DAU — **DECIDED 29 Nov: NO** (Ajay: "Good users who should enjoy the game, generate good revenue … Tier-1"). Kept for the record.
 
 App-1 (non-Tier-1) at **₹150/day ≈ 20 installs/day ≈ +50–60 DAU** at steady state after ~3 weeks, for about ₹4,500 a month + 18% GST. Revenue
 from those users is ~₹0.05 per install by D7, so this money does not come back. It buys volume only (more ratings, more social proof, ranking signals).
@@ -169,10 +246,13 @@ rule CPI > ₹12) if Ajay wants DAU for its own sake.
 
 ---
 
-## C. Gemini checklist (in order)
+## C. Gemini checklist (today, 29 Nov, in order)
 
-1. Ajay's answers: release order (A8), B2-1 (ask on day 2), B2-2 (lapsed reminder), B2-3 (FCM campaign), B4 (App-1 line).
-2. Cut `release/vc46` from `release/vc45`; implement A2–A6 + A8 items in separate commits; tests; gate; `DAILY_ACTIVITY.md`.
-3. GA4 console: register `moment`, `where`; RC: add `review_min_days` = 14 (and `reminder_mode` change only on Ajay's yes).
-4. Upload → internal 100%. Production steps only on Ajay's go, after vc45's watch.
-5. After 48 h on production: `review_prompt` by `action` and `moment`; `notification_permission` grants; DAU split new/returning.
+1. Cut `release/vc46` from `origin/release/vc45`; build D1 items 1–4 (one commit each, tests with each); gate; `DAILY_ACTIVITY.md`.
+2. Remote Config: add `review_min_days` = 14; set `reminder_mode` = `streak_winback` (safe for old builds).
+3. GA4 console: register custom dimensions `moment`, `where`, `kind`.
+4. Play: upload → internal 100% → production 20% replacing vc45 (vc44 stays 80%). Ajay's go for today is given ("release today");
+   still show him the track state before and after.
+5. FCM campaign (D4), scheduled for 30 Nov 19:00 recipient time, Tier-1 countries, lapsed 3+ days.
+6. Watch vc46 with the D1 halt rule. After 48 h: `review_prompt` by `action` / `moment`; `notification_permission` by `source`;
+   `reminder_*` by `kind`; Tier-1 DAU, D1, revenue per Tier-1 DAU. Then Ajay's go for 100% by Thu 3 Dec.
