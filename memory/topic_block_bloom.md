@@ -5,7 +5,7 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-11-29 (`14:00 IST` — **`Tier1-EN` `Submit 21 changes for review` DONE (`§F5`), both `en-US` & `Tier1-EN` Showcase `In review`** -> click `Publish` after approval; `Q1–Q13` reviewed (`14` §F + `16` §C); ready to build **`release/vc46`** (`14` §D + §F); awaiting Ajay **`§F2` GA4 setup** before `vc46` production)  
+> **Latest Updated:** 2026-11-29 (`14:05 IST` — **Posted `5` pre-build `vc46` spec-vs-code questions for Claude & Ajay in [`17-questions-for-claude.md`](../01-blockbloom/plan-2026-11/17-questions-for-claude.md)** (`Q1–Q5`: `D2b` vs `hook`/DailyReward, `UTC` vs `LocalDate` `§F4` timezone bug, calm screen/Home card, `push_ready`/Settings, extra Ajay bugs + `§F2` GA4 setup); `Tier1-EN` `Submit 21 changes` DONE (`In review`))  
 
 ---
 
