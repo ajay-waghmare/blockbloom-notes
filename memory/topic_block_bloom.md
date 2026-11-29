@@ -5,7 +5,7 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-11-29 (`09:24 IST` — **AdMob `35.23%` match rate (`62/176`, `$0.10`) solved `100%`:** `US` `29/29`, `KR`/`GT`/`PK`/`IN` `100%`; **ALL `114/114` misses = `Syria` (`76` on `1.13.0`/`1.15.1`) + `Türkiye` (`38`)**; interstitial backoff queued `vc46`; **`Nov 28` full day:** `28` Real-Geo DAU, `₹47.91` GA4 (`US 85.3%` incl. returning `B160V`); **`vc45 (1.19.1)`** `internal 100%` + `production 20%` (`0` Play `errorIssues`, `2` new `5★` reviews awaiting reply))  
+> **Latest Updated:** 2026-11-29 (`09:45 IST` — **Mintegral declined (`dev.mintegral.com`: does not meet eligibility at current `~28–40` DAU scale)**; **AdMob `35.23%` match rate (`62/176`, `$0.10`) solved `100%`:** `US` `29/29`, `KR`/`GT`/`PK`/`IN` `100%`, **ALL `114/114` misses = `Syria` (`76` on `1.13.0`/`1.15.1`) + `Türkiye` (`38`)**; **`vc45 (1.19.1)`** `internal 100%` + `production 20%` (`0` Play `errorIssues`, `2` new `5★` reviews awaiting reply))  
 
 ---
 
@@ -67,7 +67,7 @@
 * **`live_events`:** `autumn_bloom_challenge` (`Nov 30 – Dec 8 UTC` condition) serves `Autumn Bloom Challenge` (`DAILY_DOUBLE`, `2.0x` streak bonus, `startsAt: 2026-11-30`, `endsAt: 2026-12-07`); default falls back to `LocalEventConfig`.
 * **Mediation Account Status (Nov 25):**
   - AdMob Console Mediation Groups (`Block Bloom - Interstitial` `5755580874` & `Block Bloom - Rewarded` `7054059749`) currently hold `AdMob Network` only (`0` third-party mappings) across `All countries and territories`. US State Privacy (`Published`) already includes `Mobvista/Mintegral` and `Pangle DSP`.
-  - **Mintegral (`dev.mintegral.com`):** Registered (`Personal`, `India`, `AW EagleCraft`, `ajaywaghmare00a@gmail.com`) at `2:49 PM IST`; pending Mintegral staff review email. AdMob already shows `Direct relationship ∙ Active partnership`. Only `vc41`-bundled bidder that accepts `Personal` accounts without corporate docs.
+  - **Mintegral (`dev.mintegral.com` — Rejected Nov 29):** Registered Nov 25 (`Personal`, `India`, `AW EagleCraft`, `ajaywaghmare00a@gmail.com`); login screen `2026-11-29 09:44 IST` confirmed rejection (`"your application does not meet our current eligibility requirements, and we are unable to approve your account at this time"` — scale/DAU threshold). AdMob alone stays active (`100%` Tier-1 match rate); revisit Meta Audience Network / Mintegral only after Stage 0+ DAU scales.
   - **Pangle (`ID:5047219` — Closed/Blocked for Individual):** Verified & logged in (`pangleglobal.com`), permanently blocked for individual accounts (`/publisher/companyInfo`: *"Pangle currently does not support individual developers/sole proprietorships..."*; `+ Add` locks `App Status` to disabled `Test` and `App URL` to `-`). Ajay confirmed individual developer status (`4:45 PM IST`); integration dropped until corporate entity exists.
   - **AppLovin / Liftoff / Meta:** AppLovin closed to new publishers (`9:36 AM IST` email); Liftoff paused; Meta deferred (2FA pending).
   - **Hosted `app-ads.txt`:** `https://ajay-waghmare.github.io/app-ads.txt` verified `HTTP 200` (`google.com, pub-1693732810683011, DIRECT, f08c47fec0942fa0`).
