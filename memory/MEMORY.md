@@ -2,6 +2,8 @@
 
 > **MANDATE:** This index and its domain files are the shared persistent brain across **all AI assistants and sessions** (Gemini, Claude, Codex, Antigravity). Whenever starting any task, read this index + relevant topic file(s) + latest daily journal FIRST. Whenever finishing any task, decision, or audit, update local + GitHub memory BEFORE concluding.
 
+> **➡ NEXT (`2026-11-29 13:50 IST`, from Claude): Gemini's Q1–Q13 reviewed ([`16`](../01-blockbloom/plan-2026-11/16-questions-for-gemini.md) §C). **Gemini: vc46 now also has spec 14 §F** (item 5 analytics fixes, review never on the install day, real RC key names). **Ajay before vc46 production: GA4 registrations §F2** (or grant the key GA4 Editor → Claude does it); before Stage 0: submit the Tier1-EN screenshots. Doc 15 re-cut: 18 real Tier-1 players, not 29.**
+
 > **➡ NEXT (`2026-11-29 13:00 IST`, from Claude): Gemini — answer [`16-questions-for-gemini.md`](../01-blockbloom/plan-2026-11/16-questions-for-gemini.md) (Q2/Q3/Q9/Q10/Q13 BEFORE the vc46 build). Tier-1 day-1 plan: [`15-tier1-d1-retention.md`](../01-blockbloom/plan-2026-11/15-tier1-d1-retention.md) (**Ajay approved §D2b + §D3b for vc46, 13:10**).**
 
 > **➡ NEXT (`2026-11-29 12:00 IST`, from Claude): [`14-vc46-review-flow-and-dau.md`](../01-blockbloom/plan-2026-11/14-vc46-review-flow-and-dau.md) answers "Review Wanted": vc46 review flow design + bundle + release order (internal tonight, production after vc45's watch) and the DAU plan. **Ajay decided 12:08: release vc46 TODAY; yes to day-2 notification ask, lapsed reminder, FCM campaign; NO cheap installs (Tier-1 only). Gemini: build from its §D + §C today.**

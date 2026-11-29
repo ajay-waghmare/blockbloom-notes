@@ -39,6 +39,8 @@
   2. D2 notification ask **+ D2b** (the same card at the end of the first session).
   3. D3 lapsed-player reminder **+ D3b** (day-1 reminder text for streak 1).
   4. E-1 (`GameViewModel.kt:1715` → `rewardedWatchedThisRun`) + interstitial retry backoff (A8).
+  5. **Analytics fixes (§F1, added 29 Nov 13:50 after Gemini's answers):** `push_ready` only when notifications can be shown,
+     `first_vc` = version code, `notification_permission` `result` as text, `reminder_scheduled` once per plan + `deliverable`.
 - Gate: `testReleaseUnitTest`, `lintVitalRelease` 0, `bundleRelease`, `check-16kb --strict` (expect 0 `.so`), `DAILY_ACTIVITY.md` entry,
   **and the §E3 DebugView proof (every vc46 event seen with its parameters) before the production upload.**
   Phone check from the **internal track** (the Play review sheet only appears for Play-installed builds): play 3 games and beat the best
@@ -95,6 +97,7 @@ Test: streak 1 → challenge text; streak ≥ 2 → streak text unchanged.
 - Target: the app; **countries US, GB, CA, AU, NZ, IE** (decision 5, and it keeps the result readable); last app engagement more than
   3 days ago. Schedule **30 Nov, 19:00 recipient time zone**, once. Lands on the "News and events" channel (manifest default).
 - Reach: Android ≤ 12 players get it; Android 13+ only if they granted. Expect tens of devices, not hundreds.
+- Do not target by `push_ready`: today it is "1" on every install (§F5). Judge by `notification_receive` / `notification_open`, not "sent".
 - Measure: the campaign report (sent, opened), GA4 auto events `notification_receive` / `notification_open`, Tier-1 returning DAU on
   30 Nov – 1 Dec vs the week before. A tap on an SDK-rendered push does not log our `reminder_opened`; that is expected.
 
@@ -118,15 +121,15 @@ Test: streak 1 → challenge text; streak ≥ 2 → streak text unchanged.
 | GA4 data retention | 14 months, reset on new activity | OK |
 | Firebase ↔ GA4 link, Google Ads link | both linked (Ads personalization on) | OK |
 | Data streams | release + a separate `.debug` stream | OK (tools also drop debug versions) |
-| Event custom dimensions | 15: action, ad_format, ad_source, adapter, error_code, event_id, mode, offer, placement, product_id, reason, result, step, trigger, via | **Register 6 more (event scope): `moment`, `where`, `kind`, `source`, `granted`, `variant`.** Not retroactive: do it **before** vc46 reaches production. |
+| Event custom dimensions | 15: action, ad_format, ad_source, adapter, error_code, event_id, mode, offer, placement, product_id, reason, result, step, trigger, via | **Register 6 more (event scope): `moment`, `where`, `kind`, `source`, `variant`, `deliverable`** (not `granted`: §F1c). Not retroactive: do it **before** vc46 reaches production. Owner: Ajay (§F2). |
 | User custom dimensions | first_vc, notif_perm | **Register `push_ready`** (the app sets it; not reportable today) |
 | Key events | first_open, tutorial_complete, purchase, in_app_purchase (+ 2 subscription defaults) | keep |
 | Audiences | only the defaults (All Users, Purchasers) | **create the 3 in E2** |
 | BigQuery export | not linked | **link it** (Firebase → Project settings → Integrations → BigQuery, daily export). Free in the BigQuery sandbox (tables expire after 60 days without billing). Raw events per user from the link day on, so a review or a reminder can be joined to that player's return days. Not retroactive. |
 | Google signals | off | leave off |
-| Remote Config | the analytics service account gets HTTP 403 (no read permission) | Gemini changes RC with its own access; optional: grant the service account "Remote Config Viewer" so tools can check RC values |
+| Remote Config | readable with the same read-only key and the Remote Config scope (the earlier 403 was a missing scope) | `tools/vc46-verify.js` reads it; Gemini changes it; key names in §F3 |
 | Crashlytics | crashes also reach GA4 as `app_exception` | the verify tool uses that; the Crashlytics console stays the source of truth |
-| App analytics wrapper | Booleans are sent as 0/1 numbers (so `granted` was never readable) | register `granted`, and send `result` = granted/denied too (E1) |
+| App analytics wrapper | Int and Boolean values are sent as numbers, and a number never fills a text dimension (§F1c) | do not register `granted`; send `result` = granted/denied as text (E1) |
 
 ### E1. vc46 event dictionary (build exactly this; no other new names)
 
@@ -140,8 +143,8 @@ Test: streak 1 → challenge text; streak ≥ 2 → streak text unchanged.
 | `review_prompt` | `action=card_shown` / `card_rate` / `card_dismiss` | the Home card (A3) |
 | `review_prompt` | `action=direct_tap`, `where` = game_over / settings / home_card | the store listing opened from a tap |
 | `notif_card` | `action` = shown / accept / dismiss, `source` = day0_card / day2_card | the card (D2b on day 0, D2 on a later day) |
-| `notification_permission` | `granted` (0/1), `result` (granted / denied), `source` (hook / day0_card / day2_card) | the system dialog was answered |
-| `reminder_scheduled` | `kind`, `hour`, `variant`, `streak` (unchanged) | `kind` now includes `WIN_BACK` |
+| `notification_permission` | `granted` (0/1, kept; never a dimension), **`result` (granted / denied, text, new)**, `source` (hook / day0_card / day2_card) | the system dialog was answered |
+| `reminder_scheduled` | `kind`, `hour`, `variant`, `streak`, **`deliverable` ("1"/"0", text, new)** | `kind` now includes `WIN_BACK`; logged only when the plan changed (§F1d) |
 | `reminder_shown` / `reminder_opened` | `kind` / `source`, `variant` (unchanged) | |
 
 Rules: names ≤ 40 characters, ≤ 25 parameters per event, string values ≤ 100 characters, no personal data. The old
@@ -160,8 +163,9 @@ Used to compare these groups in GA4 reports, and later for FCM and Remote Config
 1. Install vc46 from the internal track. Turn on DebugView: `adb shell setprop debug.firebase.analytics.app com.aweagle.blockbloom`
    (works on release builds), then Firebase → Analytics → DebugView.
 2. Walk through this and tick every event **with its parameters**:
-   - play 3 games and beat the best in game 3 → `review_prompt` eligible → launched → flow_done (Play decides whether the sheet
-     appears; `launched` must log either way);
+   - **on a day after the install day** (§F4; move the date +1 first): play 3 games and beat the best in game 3 → `review_prompt`
+     eligible → launched → flow_done (Play decides whether the sheet appears; `launched` must log either way); on the install day the
+     same play must log nothing;
    - Settings → Rate → `direct_tap` where=settings, Play opens;
    - fresh install, clear one line in the first game, go Home → `notif_card` shown source=day0_card → "Not now" (D2b);
    - move the phone date +1 day, reopen, claim the reward → `notif_card` shown source=day2_card → accept → system dialog →
@@ -186,10 +190,67 @@ and Tier-1 DAU (new and returning), ad ₹ per day and Tier-1 D1. It exits with 
 
 ### E5. Who does what
 
-- **Gemini, today, before production:** E0 (register the 6 event dimensions + `push_ready`, link BigQuery), E2 audiences, E1 in code,
-  E3 proof.
-- **Ajay:** nothing extra unless Firebase asks to approve the BigQuery link.
+- **Gemini, today, before production:** E1 in code (incl. §F1), E3 proof.
+- **Ajay, today, before production:** §F2 GA4 registrations, audiences and the BigQuery link (Gemini's key gets 403 on writes), or
+  grant the read-only key GA4 Editor so Claude can do it through the API.
 - **Claude:** wrote `tools/vc46-verify.js` (and `tools/ga4-paid-cohorts.js` for Tier-1 campaign cohorts); reviews the first runs when asked.
+
+### F. After Gemini's answers to Q1–Q13 (Claude, 29 Nov 13:50 IST): changes to vc46
+
+Gemini's answers and Claude's verdict per question: `16-questions-for-gemini.md` §C. The code claims were re-checked on
+`release/vc45` and two data points in GA4; they hold. D1–D5, D2b, D3b, "release today" and the halt rule are unchanged.
+
+**F1. vc46 build item 5: analytics fixes** (small, no UI; after item 4; leaves the release if not green).
+- a. `push_ready` = "1" only when notifications can be shown (`NotificationManagerCompat.areNotificationsEnabled()`), else "0". Set it
+  at every launch and after the permission answer; `onNewToken` (`BloomMessagingService.kt:77`) stops setting "1" by itself. Today every
+  install reports "1" (Gemini Q2), so the property says nothing.
+- b. `first_vc` = `BuildConfig.VERSION_CODE` on a fresh install (`GameViewModel.kt:504` hardcodes `42`). Installs on vc43–vc45 already
+  carry 42; cohorts use the first-open app version instead.
+- c. `notification_permission`: add `result` = "granted" / "denied" **as text** (today: `granted` as a number, plus `source`).
+  **Rule for every parameter meant to become a GA4 dimension: send it as text.** The analytics wrapper sends Int and Boolean as numbers
+  (`Analytics.kt:143/147`), and a number never fills a text dimension: `tutorial_step` `step` reads "(not set)" on 1.17.0 (number) and
+  fills on 1.19.0 (text), on the same days after registration (GA4 check, 29 Nov).
+- d. `reminder_scheduled`: log only when the plan changed (kind + trigger time differ from the last one logged, kept in prefs), with
+  `deliverable` = "1" / "0" as text (can notifications be shown when it is scheduled). Today it logs on every pause, 2–3 times per
+  background (Gemini Q9), also for players who cannot receive it.
+- Tests: `push_ready` follows the enabled flag; `first_vc` = version code; no second `reminder_scheduled` for an unchanged plan.
+
+**F2. GA4 registration: Ajay, today, before vc46 reaches production.** Writes return 403 for Gemini's key and ours, and
+registrations are not retroactive. GA4 → Admin → Custom definitions:
+- event dimensions: `moment`, `where`, `kind`, `source`, `variant`, `deliverable`. **Not `granted`** (a number; `result` is
+  already registered and carries the answer);
+- user dimension: `push_ready`;
+- event metrics (standard unit): `score`, `lines` (first-game length; Gemini could not read them for Q5);
+- audiences: the 3 in §E2;
+- Firebase → Project settings → Integrations → BigQuery → link, daily export (not streaming).
+- **Faster option:** grant the read-only service account the GA4 **Editor** role (Admin → Property access management). Claude then
+  creates the dimensions, metrics and audiences through the Admin API and lists them as proof. BigQuery stays a console click.
+
+**F3. Remote Config key names** (console, version 10). The spec's short names map to:
+- `ads_interstitial_enabled` (default false; the E1 A/B test `abt_1`: arm 0 false, arm 1 true, 100% exposure). The E-1 fix at `:1715`
+  only matters in arm 1;
+- `ads_interstitial_interval` (4), `ads_interstitial_min_gap_s` (150), `ads_rewarded_ready_only` (true);
+- `reminder_mode` = `streak_only`, `reminder_variant` = `A`, `review_prompt_enabled` = true;
+- no `review_min_days` yet (the in-app default 14 applies; the RC key is optional);
+- Autumn Bloom lives in `live_events` (condition 30 Nov – 8 Dec).
+- Set `reminder_mode` = `streak_winback` once vc46 is live (old builds read an unknown value as `streak_only`, so earlier is safe too).
+  `node tools/vc46-verify.js` now reads these values itself (WARN until `streak_winback`).
+
+**F4. Review flow: never on the install day.** Add `today > firstOpenDay` to every review moment and to the Home card (§A rules).
+On the old builds 39% of new players got a `review_prompt` on day 0 (Tier-1 7 of 18, others 102 of 265), and 3 of Gemini's Tier-1
+same-day uninstalls (Q6) came right after one. That is correlation, not proof, but the guard costs nothing, and vc46 removes the
+`sessionCount >= 3` block that used to keep the prompt out of session 1. Test: install day + game 3 new best → nothing; next day →
+eligible. The E3 proof step moves to day +1.
+
+**F5. FCM campaign and Stage 0.**
+- D4: do not target by `push_ready` (today "1" everywhere). Keep Tier-1 + last engagement > 3 days. Firebase "sent" counts every
+  token; Android 13+ shows the message only with the permission. Judge by `notification_receive` / `notification_open`.
+- **Stage 0 gate (4 Dec): the new Tier1-EN screenshots must be live first.** They are a saved draft. With Managed publishing on, Ajay
+  checks the pending list, clicks "Submit changes for review" in Publishing overview, then "Publish" after approval (Gemini Q8). Paying
+  for Tier-1 installs while the listing shows a "test ad" banner is the mismatch that loses them on day 0.
+- During Stage 0, compare Play installs with GA4 first opens per country every day. Canada had 22 Play acquisitions in 28 days but 1
+  GA4 player, including 15 installs and 15 uninstalls on 21 Nov (Gemini Q11). Installs that never open the app are not players; if it
+  repeats, check the Google Ads placement report before paying for Canada again.
 
 ---
 
@@ -226,6 +287,7 @@ Gemini's proposed card text "Enjoying Block Bloom? Help a solo dev…" opens wit
 - `review_prompt_enabled` (RC) true; `!hasRated`.
 - `today - lastReviewLaunchDay >= reviewMinDays`, with **new RC key `review_min_days`, default 14** (was a hard 30). Play has its own hidden quota, and the API does not say whether the sheet appeared, so 14 days gives a real second chance. RC can raise it.
 - `gamesPlayed >= 3`, not first game over.
+- **Not on the install day: `today > firstOpenDay`** (moments and the Home card; §F4, added 29 Nov 13:50).
 - Remove: the `rewardedWatchedThisRun || interstitialShownThisRun` block, the `sessionCount >= 3` block.
 - Keep `fallbackToStore = false`. Never trigger the API from a button (Google: "you should not have a call-to-action option (such as a button) to trigger the API … redirect the user to the Play Store instead").
 - Migration: keep reading the old `lastPromptDay`; on first run of vc46, if `lastPromptDay` exists and no `lastReviewLaunchDay`, treat it as the launch day (no reset; we do not re-prompt everyone at once).
@@ -281,7 +343,7 @@ The listing still shows no star score; every extra rating moves it toward showin
 | Settings `openRateStore` | **Yes** | 3-line change, in A4. |
 | E-1: `GameViewModel.kt:1715` → `rewardedWatchedThisRun` | **Yes** | Correctness. Effect is small: Adventure `goHome` becomes interstitial-eligible (6 Adventure players in 14 days), and Classic `out_of_coins` rewarded now correctly blocks the exit interstitial. Add a test. |
 | Interstitial retry backoff (`AdMobAdHost.kt:281-328`, `:447`) | **Yes, as hygiene** | Correction: it will **not** raise fill or revenue. Syria/Türkiye have no demand; backoff only stops repeat requests there (cleaner match rate). Simple rule: after a failed load, no new interstitial load for 60 s, doubling to a 10 min cap; reset on success. |
-| Anything changing E1 arms, `interstitial_interval`, or RC defaults for ads | **No** | E1 is decided on 3 Dec; do not move it mid-test. |
+| Anything changing E1 arms, `ads_interstitial_interval`, or RC defaults for ads | **No** | E1 is decided on 3 Dec; do not move it mid-test. |
 | Notification ask on day 2 (B2) | **Yes, if Ajay says yes to B2** | Small, separate commit. |
 
 **Release order** (one push-back, then Ajay decides): vc45 has been at 20% for a few hours and removed two SDKs. Stacking vc46 on
@@ -349,8 +411,8 @@ rule CPI > ₹12) if Ajay wants DAU for its own sake.
 1. Cut `release/vc46` from `origin/release/vc45`; build D1 items 1–4, **including D2b and D3b** (one commit each, tests with each); gate;
    `DAILY_ACTIVITY.md`.
 2. Remote Config: add `review_min_days` = 14; set `reminder_mode` = `streak_winback` (safe for old builds).
-3. Firebase / GA4 setup **before production** (§E0, §E2): register event dimensions `moment`, `where`, `kind`, `source`, `granted`,
-   `variant` and user dimension `push_ready`; create the 3 audiences; link BigQuery (daily export).
+3. **Ajay**, Firebase / GA4 setup **before production** (§F2): event dimensions `moment`, `where`, `kind`, `source`, `variant`,
+   `deliverable`; user dimension `push_ready`; metrics `score`, `lines`; the 3 audiences; BigQuery daily export.
 4. §E3 DebugView proof on the internal-track build (every vc46 event with its parameters), written in `DAILY_ACTIVITY.md`.
 5. Play: upload → internal 100% → production 20% replacing vc45 (vc44 stays 80%). Ajay's go for today is given ("release today");
    still show him the track state before and after.

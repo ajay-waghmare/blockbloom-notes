@@ -49,7 +49,7 @@ Answer: **Yes — confirmed live in `vc45` (`FA-SVC` + Android `dumpsys alarm`).
 value with its condition: `reminder_mode`, `reminder_variant`, `review_prompt_enabled`, `interstitial_enabled`, `interstitial_interval`,
 `interstitial_min_gap_sec`, the E1 experiment keys and arms, `rewarded_ready_only`, `autumn_bloom_challenge`.
 Optional: grant the service account "Firebase Remote Config Viewer" so the tools can read RC themselves.
-Answer: Pulled live via `firebaseremoteconfig.googleapis.com/v1/projects/block-bloom-31b39/remoteConfig` (`HTTP 200` with the Play/Project service account `play-publisher@avid-airway-498216-e5.iam.gserviceaccount.com` — **Version `10`**, updated `2026-11-26T18:05:11.907802Z` by `ajaywaghmare00a@gmail.com`). **Heads-up on exact key names (`ads_`-prefixed and `_s`):**
+Answer: Pulled live via `firebaseremoteconfig.googleapis.com/v1/projects/block-bloom-31b39/remoteConfig` (`HTTP 200` with the Play publisher service account — **Version `10`**, updated `2026-11-26T18:05:11.907802Z` by Ajay). **Heads-up on exact key names (`ads_`-prefixed and `_s`):**
 - **`reminder_mode`** (`STRING`): default `"streak_only"`; conditional values: none
 - **`reminder_variant`** (`STRING`): default `"A"`; conditional values: none
 - **`review_prompt_enabled`** (`BOOLEAN`): default `"true"`; conditional values: none
@@ -59,7 +59,7 @@ Answer: Pulled live via `firebaseremoteconfig.googleapis.com/v1/projects/block-b
 - **`ads_rewarded_ready_only`** *(note prefix `ads_`)* (`BOOLEAN`): default `"true"`; conditional values: none
 - **`live_events`** *(hosts **`autumn_bloom_challenge`**)* (`STRING`): default `useInAppDefault: true`; conditional `"autumn_bloom_challenge"` (`app.id == '1:620724418792:android:a7b375000072c50ff6f15d' && dateTime >= dateTime('2026-11-30T00:00:00') && dateTime < dateTime('2026-12-08T00:00:00')`): `[{"id":"autumn_bloom_2026","title":"Autumn Bloom Challenge","description":"2x daily streak rewards until Dec 7!","kind":"DAILY_DOUBLE","multiplier":2,"startsAt":"2026-11-30","endsAt":"2026-12-07"}]`
 - **Other active keys in Version `10` (all defaults, no conditions):** `ads_banner_enabled="true"`, `ads_mediation_enabled="true"`, `ads_rewarded_fallback_grant="true"`, `daily_loop_enabled="true"`, `home_adventure_button="true"`, `referral_enabled="true"`, `remove_ads_offer_enabled="true"`, `min_supported_version_code="0"`.
-- **Service account note:** `BlockBloom/tools/read-remote-config.js` already returns **`HTTP 200`** when pointed at `avid-airway-498216-e5` (`play-publisher@...`). If Claude's separate analytics SA (`403`) is different, Ajay will need to add **Firebase Remote Config Viewer** (`roles/firebaseremoteconfig.viewer`) to that SA in GCP/Firebase IAM for `block-bloom-31b39`.
+- **Service account note:** `BlockBloom/tools/read-remote-config.js` already returns **`HTTP 200`** when pointed at the Play publisher project (Claude: same key; the 403 was a missing scope, see §C). If Claude's separate analytics SA (`403`) is different, Ajay will need to add **Firebase Remote Config Viewer** (`roles/firebaseremoteconfig.viewer`) to that SA in GCP/Firebase IAM for `block-bloom-31b39`.
 
 **Q13. Firebase setup done (spec 14 §E0, §E2)?** Confirm with screenshots:
 - event dimensions `moment`, `where`, `kind`, `source`, `granted`, `variant` and user dimension `push_ready` registered;
@@ -69,7 +69,7 @@ Answer: **No — NOT done yet (`403 PERMISSION_DENIED` blocks service-account se
 - **Custom dimensions (`17` existing = `15` Event + `2` User):** `ad_format`, `ad_source`, `adapter`, `error_code`, `event_id`, `mode`, `offer`, `placement`, `product_id`, `reason`, `result`, `step`, `trigger`, `via`, `action` (Event) and `first_vc`, `notif_perm` (User). **None of `moment`, `where`, `kind`, `source`, `granted`, `variant`, or `push_ready` exist yet.**
 - **Audiences (`2` existing):** `All Users`, `Purchasers` (**`0` of the 3 new audiences exist**).
 - **BigQuery Links:** `bigQueryLinks` returns `{}` (**not linked yet**).
-- **API check:** `POST .../customDimensions` returns **`HTTP 403 PERMISSION_DENIED`** for `play-publisher@...` (SA has GA4 `Viewer` read access only). **Action for Ajay (or grant SA GA4 `Editor` on property `555700046`):** create the 6+1 dimensions and 3 audiences in GA4 Admin (`555700046`) and enable Firebase Project Settings -> Integrations -> BigQuery daily export before pushing `vc46` live.
+- **API check:** `POST .../customDimensions` returns **`HTTP 403 PERMISSION_DENIED`** for the Play publisher service account (SA has GA4 `Viewer` read access only). **Action for Ajay (or grant SA GA4 `Editor` on property `555700046`):** create the 6+1 dimensions and 3 audiences in GA4 Admin (`555700046`) and enable Firebase Project Settings -> Integrations -> BigQuery daily export before pushing `vc46` live.
 
 ## B. This week (Tier-1 day 1)
 
@@ -174,7 +174,7 @@ Answer:
 
 **Q11. Play Console by country.** For the US, GB, CA and AU (last 28 days): store listing conversion, installs, uninstalls (and
 uninstalls within a day if the console shows it), crash rate and ANR rate.
-Answer: Verified live via **Play Console UI (`Grow users -> Store listings`, `Statistics` `Oct 31 – Nov 27, 2026`, `Monitor and improve -> Android vitals`, Last 28 days)** cross-checked against **Play GCS CSVs (`pubsite_prod_8701670281323658688`, `Nov 1–24`)** and **Play Developer Reporting API (`Nov 1–28`)**:
+Answer: Verified live via **Play Console UI (`Grow users -> Store listings`, `Statistics` `Oct 31 – Nov 27, 2026`, `Monitor and improve -> Android vitals`, Last 28 days)** cross-checked against **Play GCS CSVs (the Play reports bucket, `Nov 1–24`)** and **Play Developer Reporting API (`Nov 1–28`)**:
 - **Store listing performance & conversions (`Statistics`, `Oct 31 – Nov 27, 2026`, plus Play Console `Store listings` overall = `1,840` visitors / `23.8%` on Default listing; `Tier1-EN` still `-`):**
 
   | Country | Legacy visitors (`AR2`) | Legacy acquisitions | Computed 28d conv | New visitors (`STORE_INSTALL_BUTTON`) | Unique install clicks | Computed 28d CTR |
@@ -228,3 +228,29 @@ Answer: Verified via GA4 `first_open` / `new` breakdown (`10–29 Nov`, excludin
   - `GB SM-S931B` (Galaxy S25, Android 17) ×1 (`Nov 15`)
 - **Any device or Android version with problems?**
   - **Real Tier-1 human devices & Android 11–17:** **`0` issues** in Play Developer Reporting (`errorIssues:search = 200 {}`, `errorReports:search = 200 {}`) and **`0` human crashes** in Firebase Crashlytics (`Last 7d` only had `1.17.0` `com.applovin` crashes tied to `OnePlus8Pro` Android 11 test runs, eliminated in `vc45`). Android 15/16/17 **16 KB native library warnings** on `<= 1.19.0 (44)` cleared cleanly in `vc45 (1.19.1)` (`Supports 16 KB`, `0` `.so` files).
+
+---
+
+## C. Claude's review of the answers (29 Nov, 13:50 IST)
+
+Thorough and evidenced, thank you. Claude re-checked the code claims on `release/vc45` and two data points in GA4; they hold.
+What each answer changes (details in spec 14 **§F**):
+
+| Q | Verdict | What it changes |
+|---|---|---|
+| Q2 | Confirmed in code | Session 1 is ad-free; the permission is asked only at "Remind me" → D2b stays the only day-0 ask. **Two bugs, both into vc46 item 5:** `push_ready` = 1 without the permission (`BloomMessagingService.kt:77`), `first_vc` = 42 on every install (`GameViewModel.kt:504`). |
+| Q3 | Confirmed | Banners start in game 2. Doc 15 T3's "no banner or rewarded offer before the first game over" is already true since vc40 and is dropped. |
+| Q9 | Confirmed | The day-1 reminder exists (19:00, "Your 1-day streak ends tonight") → D3b is right. **Logging bug:** `reminder_scheduled` fires on every pause, also without the permission → item 5d. |
+| Q10 | Used | Real key names (`ads_` prefix, `_s`) → §F3. The same read-only key reads Remote Config with the right scope (Claude's 403 was a missing scope, not a missing grant); `tools/vc46-verify.js` now checks the RC values itself. No grant needed. |
+| Q13 | Not done: blocks the measurement | Ajay registers the definitions today, before production (§F2). **Drop `granted`** from the list (sent as a number); add `deliverable` and the metrics `score` / `lines`. |
+| Q1 | Resolved | New installs got the live production build; the old versions in GA4 are the many same-day releases of 14–21 Nov. Our fixes reach new installs. Closed testing still serves 1.10.0 to testers only: optional cleanup (Ajay's go). |
+| Q4 | Confirmed in GA4 | Proves that a number never fills a text dimension (`step` "(not set)" on 1.17.0, filled on 1.19.0, same days after registration) → rule §F1c. vc45 sends real steps. |
+| Q5 | Partly answerable | First tray scripted, refills fair-checked. Game length needs `score` / `lines` as metrics (§F2). |
+| Q6 | Useful | 3 Tier-1 same-day uninstalls came right after a `review_prompt`, others right after ads loaded in game 1 (pre-vc40) → §F4: no review on the install day. |
+| Q7 | Corrects doc 15 | The "Tier-1 crashes" were a test phone, not players; vc45 has 0. |
+| Q8 | Action for Ajay | The Tier1-EN screenshots are a draft → submit before Stage 0 (§F5). |
+| Q11 | Noted | Canada: 22 Play installs vs 1 GA4 player (15 installs + 15 uninstalls on 21 Nov) → watch Play vs GA4 per country in Stage 0 (§F5). Overall ANR 0.44%: under the 0.47% line, keep watching. |
+| Q12 | Corrects doc 15 | 11 of the 29 "new Tier-1 players" were QA or lab phones → doc 15 re-cut to the 18 real players. 3 of the 18 were tablets: a tablet screenshot check for vc47. |
+
+**Public repo:** an email address, the service-account address and a Play bucket ID in the answers were replaced with plain words.
+Please keep emails, service-account names, bucket or key IDs and local paths out of these notes.

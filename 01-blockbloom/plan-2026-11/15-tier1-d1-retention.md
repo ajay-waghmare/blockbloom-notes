@@ -8,6 +8,40 @@
 
 ## 1. Day 0 of new players, first session 10–29 Nov
 
+> **Correction (29 Nov 13:50, after Gemini's Q7/Q12): 11 of these 29 "Tier-1 players" were QA or Google lab phones** (no install
+> source, `(direct) / (none)`: Pixel 6 ×3, OnePlus 8 Pro ×3, Pixel 8a ×2, Pixel 9 Pro, Pixel 9 Pro XL, one Galaxy S25). Test Lab
+> devices are dark since vc44, but these ran older builds. **Real players only (this replaces the old table below):**
+
+| Day 0 (real players) | Tier-1 (n = 18) | Rest of world (n = 265) |
+|---|---|---|
+| Engaged minutes per player | **2.0** | 3.4 |
+| Sessions per player | **1.00** | 1.29 |
+| Finished the tutorial | 78% | 79% |
+| Cleared a first line | 72% | 66% |
+| Reached a first game over | 28% | 33% |
+| Watched a rewarded ad | **28%** | 3% |
+| Ad revenue per player on day 0 | **₹2.22** | ₹0.07 |
+| Got a review prompt on day 0 (old builds) | 39% | 38% |
+| Answered the notification dialog | 22% | 19% |
+| On Android 13+ | 83% | 59% |
+| **Uninstalled the same day** | **56%** (10 of 18) | 35% |
+| **Back on day 1 / day 2 / day 3 / day 7** | **0% / 0% / 5.6% / 6.3%** | 18.3% / 10.9% / 8.2% / 6.3% |
+
+All 18 were on 1.12–1.16: ads loaded during game 1 on those builds, and the first-session hook did not work until vc44.
+
+**What changes in the diagnosis:** Tier-1 players **do** get into the game (tutorial and first clear at the rest-of-world level). They
+leave after one short session: 1 session, about 2 minutes, more ads (rewarded watched 28% vs 3%, ad revenue about 30×), and more than
+half uninstall the same day. So §2 point 1 ("most never reach the fun") is withdrawn. The evidence now points at:
+- what the old builds did in session 1 (ads in game 1, a review prompt on day 0);
+- the listing and ad mismatch (Gemini Q8);
+- no reason and no permission to come back (the ask sits at the first game over, which 72% never reach; 83% are on Android 13+).
+
+vc46 addresses the third with D2b/D3b and keeps the review off day 0 (spec 14 §F4); the listing fix is Ajay's submit (§F5).
+Engagement minutes depend on the filter (Gemini measured 2.3 vs 2.3 minutes with another cut), so read them as uncertain. The
+uninstall and return gaps hold in both cuts.
+
+**Old table (includes the 11 test phones; kept for the record):**
+
 | Day 0 (the install day) | Tier-1 (n = 29) | Rest of world (n = 309) |
 |---|---|---|
 | Engaged minutes per player | **2.3** | 3.7 |
@@ -20,7 +54,7 @@
 | Saw a rewarded offer | 21% (3.5 offers each) | 4% |
 | Ad revenue per player on day 0 | **₹1.38** | ₹0.10 |
 | Answered the notification dialog | 14% | 18% |
-| App exception (crash mirrored from Crashlytics) | 2 players (both US, 1.17.0, 6 events) | 1 player |
+| App exception (crash mirrored from Crashlytics) | 2 "players" = one Google test phone on a US IP (Gemini Q7); vc45 has 0 | 1 player |
 | **Uninstalled the same day** (`app_remove`) | **45%** (13 of 29) | 35% |
 | On Android 13+ (needs the notification permission) | 69% | 63% |
 | **Back on day 1 / day 2 / day 3 / day 7** | **0% / 0% / 3.4% / 4.8%** | 18.8% / 11.5% / 8.8% / 6.0% |
@@ -67,8 +101,10 @@
 - **T3. Make session 1 reach the fun.**
   - Send `tutorial_step` with real step values.
   - Make the first game generous: the first trays always fit and clear, and the first game over comes after about 2–3 minutes, not 40 seconds.
-  - No rewarded offer and no banner before the first game over (the first daily reward is granted plainly).
-  - Target for Tier-1 day 0: tutorial ≥ 75%, first clear ≥ 65%, first game over ≥ 35%, same-day uninstall ≤ 30%.
+  - ~~No rewarded offer and no banner before the first game over~~: already true since vc40 (Gemini Q2/Q3). Open point instead: the first
+    Home visit offers "Double coins · Watch ad" on the daily reward; keep it unless vc46 Tier-1 data shows uninstalls right after it.
+  - Target for Tier-1 day 0: tutorial ≥ 75%, first clear ≥ 65%, first game over ≥ 35%, same-day uninstall ≤ 30%. Real players already
+    meet the first two; the ones to move are first game over, sessions per player (≥ 1.3) and same-day uninstall.
 - **T4. A visible reason to come back.** On Home at the end of session 1: "Tomorrow: Day 2 reward + a new Daily Challenge". The Daily
   Challenge is the natural daily habit; show tomorrow's goal as a teaser.
 - **T5. Ad and listing match the first minute.** The ads and the store video show exactly what session 1 delivers (store video `O-3`).
