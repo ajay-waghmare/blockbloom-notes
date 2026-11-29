@@ -63,6 +63,17 @@ earlier ask happened (`notifPermissionAsked`). Result (7-day Android 13+ actives
   `shown` / `accept` / `dismiss`.
 - **Tests:** day 1 never; day 2 with streak 1 → card; 2-card cap; 3-day spacing; system-ask cap 2; boolean migration.
 
+### D2b. (Proposed, waiting for Ajay's yes) The same card at the end of the FIRST session — the only change that acts on day 1
+From `15-tier1-d1-retention.md`: 83% of new Tier-1 players never reach a game over on day 0, and that is the only place the permission is
+asked today. On day 0, when a new player ends the first run (game over, **or** going Home after at least one line clear) and has not been
+asked, show the D2 card with tomorrow's reward (existing `hook_tomorrow_bonus`) → "Remind me" → system dialog (`source = day0_card`).
+Same caps as D2. Test: day 0 Home-after-clear → card; no clear → no card; cap shared with D2.
+
+### D3b. (Proposed, waiting for Ajay's yes) Day-1 reminder text for new players
+When `streak == 1`, the planned streak-guard notice uses the existing `notif_new_challenge_title` / `notif_new_challenge_text`
+("A new daily challenge is ready" / "Fresh 8×8 board, fresh goal"; already in 7 locales) instead of "Your 1-day streak ends tonight".
+Test: streak 1 → challenge text; streak ≥ 2 → streak text unchanged.
+
 ### D3. One lapsed-player reminder
 - New `reminder_mode` value **`streak_winback`** = `planV2` (streak guard, unchanged) **plus one `WIN_BACK` notice at day + 2** at the
   player's usual hour (clamped 9–21), with the existing `notif_winback_title` / `notif_winback_text` (already in all 7 locales:
