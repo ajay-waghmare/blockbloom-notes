@@ -5,7 +5,7 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-11-29 (`09:45 IST` — **Mintegral declined (`dev.mintegral.com`: does not meet eligibility at current `~28–40` DAU scale)**; **AdMob `35.23%` match rate (`62/176`, `$0.10`) solved `100%`:** `US` `29/29`, `KR`/`GT`/`PK`/`IN` `100%`, **ALL `114/114` misses = `Syria` (`76` on `1.13.0`/`1.15.1`) + `Türkiye` (`38`)**; **`vc45 (1.19.1)`** `internal 100%` + `production 20%` (`0` Play `errorIssues`, `2` new `5★` reviews awaiting reply))  
+> **Latest Updated:** 2026-11-29 (`10:03 IST` — **`P2` Google Ads organization disclosure + ID documents SUBMITTED (`Nov 29`, `1–10d` review SLA, only EU political ads `No` card left on Verification page)**; Mintegral declined at current `~28–40` DAU scale; **AdMob `35.23%` match rate (`62/176`, `$0.10`) = `SY` (`76`) + `TR` (`38`)** while `US` `29/29` `100%`; **`vc45 (1.19.1)`** `internal 100%` + `production 20%` (`0` Play `errorIssues`, `2` new `5★` reviews awaiting reply))  
 
 ---
 
