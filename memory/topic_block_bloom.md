@@ -5,7 +5,7 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-11-29 (`10:03 IST` — **`P2` Google Ads organization disclosure + ID documents SUBMITTED (`Nov 29`, `1–10d` review SLA, only EU political ads `No` card left on Verification page)**; Mintegral declined at current `~28–40` DAU scale; **AdMob `35.23%` match rate (`62/176`, `$0.10`) = `SY` (`76`) + `TR` (`38`)** while `US` `29/29` `100%`; **`vc45 (1.19.1)`** `internal 100%` + `production 20%` (`0` Play `errorIssues`, `2` new `5★` reviews awaiting reply))  
+> **Latest Updated:** 2026-11-29 (`11:13 IST` — **`vc45 (1.19.1)` PUBLISHED LIVE at `20%` (`Supports 16 KB` verified)**; **`P2` Google Ads verification complete (`1–10d` review, banner cleared)**; **`P4` Aurora PNGs & `P9` `CPI > ₹45 (3d)` rule already live (`62893350`)**; **`en-US` Aurora Showcase `In review` + `Tier1-EN` saved (`Submit 21 changes for review` ready)**; **both `5★` Play reviews replied (`HTTP 200`)**; `Autumn Bloom` RC condition verified for `Nov 30`; **only Landscape `16:9` / `O-3` gameplay video (`P4`/`P11`) left before `vc45` `100%` & Dec 3 `₹2,000` gate**)  
 
 ---
 

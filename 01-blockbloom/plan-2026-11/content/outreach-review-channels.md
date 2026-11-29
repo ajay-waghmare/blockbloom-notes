@@ -24,7 +24,7 @@
 >  
 > Quick facts:  
 > - **Modes:** Classic endless (Easy / Medium / Hard 1.5x), 25-level Adventure mode, and a Daily Challenge with streak shields.  
-> - **Offline & lightweight:** Plays fully offline (~21.6 MB AAB); ads + Purchases need network.  
+> - **Offline & lightweight:** Plays fully offline (~`8.6 MB` Play download / `15.0 MB` AAB on `1.19.1`); ads + IAP need network.  
 > - **Monetization (transparent):** Free to play with AdMob banner/interstitial/opt-in rewarded ads and a one-time Remove Ads IAP (`$1.99`).  
 > - **Upcoming Live Event (`Dec 14–21`):** *Winter Bloom* seasonal challenge unlocking a Frost theme.  
 >  
