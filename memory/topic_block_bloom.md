@@ -5,7 +5,7 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-11-29 (`08:40 IST` — **`Nov 28` full day:** `28` Real-Geo DAU, `4` new, `₹47.91` GA4 / Est AdMob `≈ ₹55.10`, `US 85.3%` incl. returning `B160V`; **`Nov 29` `08:40 IST`:** `6` Real-Geo DAU + `1` `US` Realtime + `1` `DE` new, `₹0.05`, `59/59` ad fails `SY`+`IR`; **`vc45 (1.19.1)`** `internal 100%` + `production 20%` (`0` Play `errorIssues`, `2` new `5★` reviews awaiting reply); earlier: `Winter Bloom 2026` SUBMITTED, `18%` GST synced, 5-card Play Showcase ready)  
+> **Latest Updated:** 2026-11-29 (`09:24 IST` — **AdMob `35.23%` match rate (`62/176`, `$0.10`) solved `100%`:** `US` `29/29`, `KR`/`GT`/`PK`/`IN` `100%`; **ALL `114/114` misses = `Syria` (`76` on `1.13.0`/`1.15.1`) + `Türkiye` (`38`)**; interstitial backoff queued `vc46`; **`Nov 28` full day:** `28` Real-Geo DAU, `₹47.91` GA4 (`US 85.3%` incl. returning `B160V`); **`vc45 (1.19.1)`** `internal 100%` + `production 20%` (`0` Play `errorIssues`, `2` new `5★` reviews awaiting reply))  
 
 ---
 
