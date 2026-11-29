@@ -5,7 +5,7 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-11-28 (`23:23 IST` — **`vc45` (`1.19.1`, `release/vc45`) UPLOADED & STAGED ON PLAY: `internal` `completed` (`100%`) & `production` `inProgress` (`20%`, retaining `vc44` `1.19.0` `completed`!)** — `0` `.so` libs = `100%` 16 KB + older-NDK clean, `15.02` MB `−6.66 MB`, `+50%%` fixed; `Winter Bloom 2026` SUBMITTED; `P3` + `P12` `18%` GST synced (`₹2,000` Dec 3 top-up); `O-9` expanded; 5-card `1080×1920` Play Showcase built in `content/play-showcase/`; remaining: publish/promote `vc45` → `100%` (`P1`), `P2` Ads Verification (`Dec 26`), `P4` static swap + `P9` CPA rule, `O-3`/Landscape video)  
+> **Latest Updated:** 2026-11-29 (`08:40 IST` — **`Nov 28` full day:** `28` Real-Geo DAU, `4` new, `₹47.91` GA4 / Est AdMob `≈ ₹55.10`, `US 85.3%` incl. returning `B160V`; **`Nov 29` `08:40 IST`:** `6` Real-Geo DAU + `1` `US` Realtime + `1` `DE` new, `₹0.05`, `59/59` ad fails `SY`+`IR`; **`vc45 (1.19.1)`** `internal 100%` + `production 20%` (`0` Play `errorIssues`, `2` new `5★` reviews awaiting reply); earlier: `Winter Bloom 2026` SUBMITTED, `18%` GST synced, 5-card Play Showcase ready)  
 
 ---
 
