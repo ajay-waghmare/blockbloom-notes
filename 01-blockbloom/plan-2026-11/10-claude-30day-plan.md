@@ -165,9 +165,15 @@ Every build: `:app:testReleaseUnitTest`, `:app:bundleRelease` (R8), `:app:lintVi
 5. **Google Ads:** advertiser-verification status and the account balance.
 
 ## 8. Decisions for Ajay
-1. **Go for the vc43 upload** (after your phone test).
-2. **Start Google Ads advertiser verification today.**
+1. **Go for the vc43 upload** (after your phone test). -> *Resolved (`Nov 27–29`): skipped `vc43` directly into `vc44` (`100%`) -> `vc45` (`20%` live).*
+2. **Start Google Ads advertiser verification today.** -> *Done (`Nov 29`): all 4 tasks completed, under `1–10d` review.*
 3. **Day-1 pass mark for 10 Dec:** ≥ 22% on all real new users (n ≥ 40) — or keep 25% on ≥ 60 (likely unreachable by 10 Dec at ~7 real installs a day).
-4. **Burst size at the gate:** B (₹3,500) or B-lite (₹1,500).
+4. **Burst size at the gate:** B (₹3,500) or B-lite (₹1,500). -> *Superseded by [`12-10k-month-plan.md`](12-10k-month-plan.md) Stage 0 `₹400/day` (`4–10 Dec`, `₹2,800` spend + `18%` GST).*
 5. **Starter pack:** decide on the 7 Dec gate with **human-only** taps (today 1 human; the robot did the rest) — likely "not yet".
-6. **E1:** end early or wait for 6 Dec.
+6. **E1:** end early or wait for 6 Dec. -> *Running (`Nov 29`: `n=120`, `+2,425%` rev `P=0.115`, ret `P=0.566`); decide Dec 3 or Dec 6.*
+
+---
+
+## 9. Live Sync (`2026-11-29 11:45 IST`)
+- **`§7` Data Pulls (1–5):** ✅ **ALL COMPLETED** (`AdMob` format×country, `E1` `n=120`, `Play 28d` + `Tier1-EN` + `Icon Test E3`, `Bot list` `IN2025` + `OnePlus8Pro`, `Google Ads` balance `₹1,309.22` + `P2` verification submitted).
+- **Release & Preflight:** `vc44 (1.19.0)` `100%` + `vc45 (1.19.1)` `20%` live (`Supports 16 KB`); see [`13-preflight-and-e1-audit.md`](13-preflight-and-e1-audit.md) & [`journal/2026-11-29.md`](../../journal/2026-11-29.md) for tonight's **`vc46`** Review Flow + `E-1` planning.

@@ -128,3 +128,17 @@ Assuming observed FX `₹93 / $1` (`$1–$3/day = ₹93–₹279/day`) and remov
    * Localize the remaining `53` in-game English strings across `de`, `ja`, `tr`, `pt-BR`, `ko`, `es` (zero untranslated UI on Play featured pushes).
    * Prepare branch/plan for **AGP 9 + Kotlin 2.x + GMA 24+ + Billing 8+** to make all `26` third-party `.so` libs **16 KB aligned (`node tools/check-16kb.js`)** cleanly in **Jan 2027** ahead of Google Play's **Feb 1, 2027** enforcement deadline.
 5. **Gate Mandate (Law 4 & Law 6):** Every release bump must pass `:app:testReleaseUnitTest`, `:app:bundleRelease` (R8 enabled), `:app:lintVitalRelease`, `read-remote-config.js` / R8 keep checks, and update `blockbloom-notes/journal/YYYY-MM-DD.md` + `memory/topic_block_bloom.md` + `BlockBloom/DAILY_ACTIVITY.md` cleanly on GitHub.
+
+---
+
+## 5. Live Execution Status (`2026-11-29 11:45 IST`)
+
+| Claude Track / Item | Current Status | Verified Proof / Notes |
+|---|---|---|
+| **Track A (30-Day Plan)** | ✅ **Done** | Delivered in [`10-claude-30day-plan.md`](10-claude-30day-plan.md) + superseded by funded money ladder [`12-10k-month-plan.md`](12-10k-month-plan.md) (`18%` GST synced `Nov 28`). |
+| **Track B · Task 1 (Ship `vc43`/`vc44`)** | ✅ **Done (`vc44 100%` + `vc45 20%`)** | `vc44 (1.19.0)` shipped & reached `100%` (`Nov 28`); `vc45 (1.19.1)` built (`−6.66 MB`, `0` `.so`) & **published live at `20%` (`Nov 29 10:50 AM IST`)**. |
+| **Track B · Task 2 (`vc44` Hook, Robots, Telemetry)** | ✅ **Done in `vc44` (`1.19.0`)** | First-session hook, `TestLab.kt`, `purchase_result` telemetry, `360×640` fit, `Growth` filters shipped cleanly. |
+| **Track B · Task 3 (`E-1` Pacing & `starter_pack`)** | 🟡 **`E-1` Audited · `vc46` Queued / `E-2` Gated** | `E-1` (`GameViewModel.kt:799+1715`) & interstitial backoff (`AdMobAdHost.kt:281-328,447`) audited for **`vc46` tonight**. `starter_pack` held for `Dec 7` human gate (`0/5` paid offer taps). |
+| **Track B · Task 4 (53 Strings & 16 KB)** | ✅ **Done (`vc44` Strings + `vc45` 16 KB)** | All `41/53` strings + `AllStringsTranslatedTest` shipped in `vc44`; `16 KB` solved early in `vc45` by dropping dead `pangle`/`applovin` (`Memory page size: Supports 16 KB`); AGP 9/Kotlin 2/GMA 24 deferred to Jan 2027. |
+| **§4 Non-Code Pending Items** | 🟡 **Mostly Done (Video Left)** | ✅ Landing page live, ✅ `Winter Bloom` submitted (`Nov 28`), ✅ `P2` Ads Verification submitted (`Nov 29`, `1–10d`), ✅ `5` Play Showcase cards + `5★` replies pushed (`Tier1-EN` needs 1 click `Submit 21 changes`), ✅ `P9` `CPI > ₹45` rule live (`62893350`), ❌ Mintegral declined; 🔴 **`O-3` + `P4` Landscape `16:9` gameplay video** still pending. |
+| **NEW Tonight (`vc46` Sprint)** | 🔴 **Queued for Claude Review** | Play In-App Review flow collapsed (`1` `requested` across `1.17.0..1.19.1`). Diagnostic & questions in [`journal/2026-11-29.md`](../../journal/2026-11-29.md) `## Review Wanted`. |

@@ -81,6 +81,8 @@ about ₹0 (+₹5.3k by 20 Feb). Revenue falls ~20% after Christmas: ad prices d
 Done on 22 Nov: interstitial test E1 started; every-day Weekend Cascade deleted; App-1 paused; Tier-1 campaign limited
 to 6 countries; honest Shop banner (V40-5).
 
+> **Task Status Sync (`2026-11-29 11:45 IST`):** `#1–#2, #4–#7, #10, #13–#17, #22–#23` resolved (`O-1` honest listing live; `vc44 100%` + `vc45 20%` published `Nov 29` skipping `Pangle`/`AppLovin` #18/#19/#20; `Winter Bloom` card submitted `Nov 28`; `Holiday Bloom` ready for Dec 9; `ad_shown` renamed; Managed Publishing ON). Only **Dec 2/6/10/23/Jan** items (`#24` Starter Pack, `#25` Arrow Bloom check, `#27–#30`) remain open — full live checklist in [`13-preflight-and-e1-audit.md`](13-preflight-and-e1-audit.md) & [`11-gemini-task-handoff.md`](11-gemini-task-handoff.md).
+
 **By Mon 23 Nov (Day 1)**
 1. Plan v2: organic first; ads only in 7-day bursts; ₹3,500 committed, ₹10,500 at most to 31 Dec [yes].
 2. Pause `BlockBloom-Tier1-EN` today; no top-up; both campaigns kept, not removed [yes].

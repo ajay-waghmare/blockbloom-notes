@@ -5,7 +5,7 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-11-29 (`11:13 IST` — **`vc45 (1.19.1)` PUBLISHED LIVE at `20%` (`Supports 16 KB` verified)**; **`P2` Google Ads verification complete (`1–10d` review, banner cleared)**; **`P4` Aurora PNGs & `P9` `CPI > ₹45 (3d)` rule already live (`62893350`)**; **`en-US` Aurora Showcase `In review` + `Tier1-EN` saved (`Submit 21 changes for review` ready)**; **both `5★` Play reviews replied (`HTTP 200`)**; `Autumn Bloom` RC condition verified for `Nov 30`; **only Landscape `16:9` / `O-3` gameplay video (`P4`/`P11`) left before `vc45` `100%` & Dec 3 `₹2,000` gate**)  
+> **Latest Updated:** 2026-11-29 (`11:45 IST` — **Synced ALL Claude GitHub handoff statuses (`00/06/09/10/11/12/13`) + Root-Caused Play Review Drop (`1` auto `requested` across `1.17.0..1.19.1`) in `## Review Wanted` for Claude / tonight's `vc46`**; `vc45 (1.19.1)` live `20%` (`Supports 16 KB`), `P2` Ads verification submitted (`1–10d`), `P4` PNGs & `P9` `CPI > ₹45` rule live, `en-US` Showcase `In review` + `Tier1-EN` ready at `Submit 21 changes`, `2/2` `5★` replies posted)  
 
 ---
 

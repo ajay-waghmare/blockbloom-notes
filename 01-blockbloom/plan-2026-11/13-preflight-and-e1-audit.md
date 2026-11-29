@@ -87,3 +87,24 @@ Reference: [`12-10k-month-plan.md` §3](12-10k-month-plan.md).
 1. Replace `val rewardedWatchedInRun = !_state.value.canRevive || _state.value.doubledThisGame` at `GameViewModel.kt:1715` with `rewardedWatchedThisRun` (eliminate false `rewarded_run` skip on Adventure `goHome()` AND honor `out_of_coins` rewarded opt-ins).
 2. Decide `E1` winner on Dec 3 (`12-10k-month-plan.md` `P10`); only after `vc44` retention & `E1` read are settled, decide whether `nextLevel()` / `retryLevel()` transitions should step `interstitialCountdown` with a generous cap (e.g., never on level 1–3 onboarding or after any rewarded ad).
 3. Keep GA4 geo/device filters (`growth-kpi.js`, `ga4-new-user-devices.js`) active permanently as defense-in-depth alongside `TestLab.kt` because physical Play crawler devices (`OnePlus8Pro` `countryId=""`) do not set `firebase.test.lab = "true"`.
+
+---
+
+## 4. Play Store Review Flow Root-Cause Audit (`2026-11-29 11:45 IST` — Queued for `vc46` Tonight)
+
+### A. Live GA4 Funnel Proof (`Nov 15–29` & `Nov 24–29`, Property `555700046`)
+- **`1.15.0` / `1.15.1` (pre-`vc40`):** `review_prompt` fired `46` (`22u` on `344` `game_over`) & `45` (`30u` on `171` `game_over`).
+- **After `V40-8` (`Nov 24–29` across `1.16.0` + `1.17.0` + `1.18.0` + `1.19.0` + `1.19.1`):**
+  - `1.17.0` (`135` `game_over`s / `47` `session_start` users / `594` `positive_moment`s / `1` `level_complete`): **ONLY `1` automatic `review_prompt(action="requested")` + `1` `flow_done` on `1` user (`24117RN76G` `PS`)**, plus `5` manual `direct_tap` clicks (`RMX3363 RU` `2`, `SM-A346N KR` `2`, `24117RN76G PS` `1`).
+  - `1.19.0` (`24` sessions, `6` `game_over`, `19` `positive_moment`): **`0` `review_prompt` events**.
+  - `1.16.0` (`40` `game_over`, `191` `positive_moment`): `5` legacy `(not set)` events (`3u`), `0` `requested`.
+
+### B. Exact `6` Code & UX Root Causes (`BlockBloom`)
+1. **`1500ms` Race Burns 30-Day Lockout Before Play Sheet Launches (`GameViewModel.kt:1549-1572`):** `markPromptShownToday()` locks out **`30` days** (`ReviewRules.MIN_DAYS_BETWEEN_PROMPTS = 30L`) **before** `Handler.postDelayed(..., 1500L)` checks `&& _state.value.isGameOver`. Tapping `Next Level`, `Retry`, `Play Again`, or `Home` within `1.5s` flips `isGameOver = false`, so `launchInAppReview` never runs while the player is silenced for 30 days.
+2. **Impossible Classic Trigger (`ReviewRules.kt:54-58` + `GameViewModel.kt:1483-1545`):** Requires Game Over (`!isFirstGameOver`, `prefs.gamesPlayed > 1`, `score > previousBest && previousBest > 0`) AND `!rewardedWatchedThisRun && !interstitialShownThisRun`. Beating a high score mid-run (`positiveMoment("new_best")` at `L1390`) then watching a Revive/Rewarded ad later in that same run **retroactively disqualifies** the review prompt at Game Over (`80%` of new Tier-1 users also quit before `first_game_over`).
+3. **Adventure & Daily Challenge Blocked Until `sessionCount >= 3` (`ReviewRules.kt:24, 60-64`):** New players clearing Adventure levels (`L888-893`) or Daily Challenge (`L2700`) in Sessions `1–2` are hard-blocked.
+4. **`goHome()` Never Evaluates Daily Challenge Win (`GameViewModel.kt:2700` vs `goHome`):** Winning a Daily Challenge sets `challengeWonThisRun = true` and shows a toast; unless the player fills the board to Game Over, exiting Home never invokes `checkReviewPromptOnGameOver`.
+5. **`fallbackToStore = false` + Silent Play Quota Drop (`ReviewPrompter.kt:90-118`, `GameViewModel.kt:1561`):** When Play In-App Review silently suppresses its bottom sheet (OS quota / OEM store / no UI guarantee), `fallbackToStore = false` shows nothing and burns the 30-day cooldown anyway, plus Play's in-app sheet yields fewer written Play comments than explicit store links (`direct_tap = 5` on `1.17.0`).
+6. **`SettingsScreen.kt:184-196` Bypasses `openRateStore()` (`GameViewModel.kt:2473`):** Settings `"Rate Block Bloom"` fires raw Intent directly without `markRated()` or `Analytics.REVIEW_PROMPT(action="direct_tap", where="settings")`.
+
+> **Design Gate:** Queued under **`## Review Wanted`** in [`journal/2026-11-29.md`](../../journal/2026-11-29.md) for **Claude** review today before coding **`vc46` tonight** (keeping strict compliance with Play policy: no star/opinion-gating and no incentivized ratings).

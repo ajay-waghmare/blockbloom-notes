@@ -133,3 +133,35 @@
 - **Ads:** Ajay: *"ready to spend money on ads initially, but the plan has to be foolproof."* → follow **[`12-10k-month-plan.md`](12-10k-month-plan.md)**: pre-flight P1–P12 by **Thu 3 Dec**, **Stage 0 calibration ₹400/day Fri 4 – Thu 10 Dec (cap ₹2,800)**, Stage 0 read Fri 11 Dec, Stage 1 ₹500/day 12–21 Dec only on a pass, Stage 2 / always-on only on their gates; kill switches; Gemini's 5-minute daily check. This **replaces** the B / B-lite choice for 10 Dec in §2 above and in `10-claude-30day-plan.md` §2.
 - **How to work:** read [`../gemini-skills/06-work-like-claude.md`](../gemini-skills/06-work-like-claude.md) and install the new commands `/bb-start`, `/bb-humans`, `/bb-release`, `/bb-wrapup` (`../gemini-skills/commands/`).
 - **Money is still Ajay's:** every top-up and every Play step on his one-line go.
+
+---
+
+## 8. Live Execution Status (`2026-11-29 11:45 IST` — Synced for Claude)
+
+### `G-1` Console Pulls
+- ✅ **100% DONE** (initial pull `2026-11-27 09:50 IST`, refreshed `Nov 28–29`):
+  - **AdMob:** Format × country eCPM/fill verified live; `Nov 29` (`35.23%` match, `$0.10`) proved `US 29/29 = 100%` while `114/114` misses = `SY` (`76`) + `TR` (`38`).
+  - **Firebase `E1`:** Updated `Nov 29 08:05 AM` (`n=120`): Baseline `62u $0.0020/u` (`11%` ret) vs Variant A `58u $0.050/u` (`+2,425%`, `P=0.115`, `10%` ret `P=0.566`, `93%` crash-free `P=0.685`).
+  - **Play Console (28d):** Default listing `1,840` visitors / `23.8%` conv (`35.14%` card), `Tier1-EN` `Live` (`6 countries`, `-` data), `Icon Test E3` (`184` vs `232` clicks, `+26%`, `More data needed`).
+  - **Play Pre-launch & Bot List:** `Google Medium Phone (16K)`, `OnePlus8Pro` (`(not set)`), `IN2025` filtered in `tools/growth-kpi.js` & `tools/ga4-new-user-devices.js`.
+  - **Google Ads (`684-480-0945`):** Balance **`₹1,309.22`** (`18%` GST verified -> Stage 0 top-up updated to `₹2,000`), **`P2` Advertiser Verification SUBMITTED `Nov 29` (`1–10d` review, banner cleared)**.
+
+### `G-2` Build & Release Ladder (`vc44` + `vc45`)
+- **Skipped `vc43` directly into `vc44` -> shipped `100%` (`Nov 28`).**
+- **`G-2 #1–#7` (including `16 KB` fix in `vc45 / 1.19.1`):** ✅ **DONE** (`vc45` dropped dead `pangle`/`applovin` SDKs -> `0` `.so` libs, `Supports 16 KB` verified in Play Console `45.aab`, `238/238` tests, `lintVital` `0`, `−6.66 MB` AAB; **published live at `20%` `Nov 29 10:50 AM IST`**).
+- **`G-2 #8` (`24–48h` Watch):** 🟡 **IN PROGRESS** (`1.19.0 (44)` `100%` crash-free in Crashlytics; `4` 7d crashes on `1.17.0` were `com.applovin.*`, already removed in `vc45`; watching `vc45` `20%`).
+- **`G-2 #9–#10` (`100%` + Merge `release/vc45 -> main`):** 🟡 **PENDING** (awaiting clean `vc45` watch + Ajay `"go 100%"`, then prune `AppLovin`/`Pangle` from `store/privacy-policy.html`).
+
+### `G-3` Store & Console Actions
+- ✅ **Google Ads `P2` Verification:** All `4` tasks (`Org`, `Docs`, `EU political ads = No`, `Who pays`) completed `Nov 29` (`1–10d` review).
+- ✅ **Winter Bloom Play Card (`4831553379281356155`):** Submitted `Nov 28` (`Dec 14–21 UTC`). `Autumn Bloom Challenge` (`4831564366696552013`) verified live in RC for `Nov 30`.
+- ✅ **Play Store Aurora Showcase & Review Replies (`Nov 29`):** Replied to both pending `5★` reviews (`HTTP 200`); pushed `5` `1080×1920` Aurora Glass showcase cards + feature graphic on `en-US` (`In review`) and saved `Tier1-EN` (pending Ajay's 1 click: **`Submit 21 changes for review`** on `Publishing overview`).
+- ❌ **Mintegral Mediation (`V41-01`):** Account declined (`Nov 29`) at `~28–40` DAU scale; standalone AdMob active (`100%` in `US`) until post-Stage-0 DAU scales (`vc48` in Jan).
+- 🔴 **`O-3` Store Video (`P11`) & `P4` Landscape `16:9` Video:** **PENDING** (need real-phone gameplay recording + YouTube link; static `P4` PNGs & `P9` `CPI > ₹45 (3d)` rule `62893350` are already live!).
+- 🟡 **Tax forms:** India tax / W-8BEN still user-console check (`18%` Ads GST verified).
+
+### `§3` Engineering Backlog & Tonight's `vc46` Release Queue
+- **`E-1` (Interstitial Pacing):** ✅ Audited (`13-preflight-and-e1-audit.md` §3: `GameViewModel.kt:799+1715`); fix + `AdMobAdHost.kt:281-328,447` failure backoff queued for **`vc46`**.
+- **`E-2` (`V42-03` Starter Pack):** Waiting `Dec 7` human gate (`0/5` human `google/cpc` offer taps so far).
+- **`E-3` (16 KB Migration):** ✅ **Blocker eliminated early in `vc45`** (`0` `.so` files = `Supports 16 KB`); AGP 9 / Kotlin 2 / GMA 24+ cleanly deferred to Jan 2027 (`vc48`).
+- **`NEW P0 (`vc46` Tonight)` — Play Store Review Flow Broken (`1` auto prompt across `1.17.0..1.19.1`):** Audited `ReviewRules.kt`, `ReviewPrompter.kt`, `GameViewModel.kt:1483-1573`, `SettingsScreen.kt:184-196` + GA4 (`Nov 15–29`); full diagnostic & `Review Wanted` design prompt for Claude logged in [`journal/2026-11-29.md`](../../journal/2026-11-29.md).

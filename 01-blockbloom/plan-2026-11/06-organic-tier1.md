@@ -51,6 +51,8 @@ paid from free installs (Google Ads link), so the week-1 number replaces the "ab
 | O-11 | **Keep players** (Play ranks what people keep): onboarding, rewarded readiness, push fix (vc40); daily loop and reminders (vc41); events (vc42). Already in `02-gemini-dev-specs.md`. | Gemini | vc40–vc42 | day-1 return 22% → 30% |
 | O-12 | Optional: **Arrow Bloom → Block Bloom card** (the mirror of V42-04), only if Arrow Bloom has Tier-1 players. Landing page (CP §9) on GitHub Pages. | Gemini | after 14 Dec | installs with `utm_source=arrowbloom` / `landing` |
 
+> **Live Status (`2026-11-29 11:45 IST`):** ✅ `O-1` honest `13`-locale listings live · ✅ `O-2` `Tier1-EN` live + Aurora Showcase saved (`Submit 21 changes for review` ready) & `en-US` Showcase `In review` · ✅ `O-4` `Icon Test E3` running (`184` vs `232` clicks, `+26%`, needs data) · ✅ `O-5` API review replies `2/2` posted (`Nov 29`), **in-app review prompt broken (`1` auto `requested` on `1.17.0..1.19.1`) -> queued for `vc46` tonight** · ✅ `O-6` `Autumn Bloom` RC verified (`Nov 30`) & `Winter Bloom` submitted (`4831553379281356155`) · ✅ `O-12` landing page live · 🟡 `O-3` store video & `O-7`/`O-8`/`O-9` creator outreach still active/pending.
+
 **Not allowed, ever** (Play policy; the app can be removed): paid or rewarded ratings, rating swaps, review farms,
 incentivised installs, install exchanges, competitor names in the listing (for example "Block Blast"), keyword lists in
 the description, "free", "best", "#1" or emoji in the title, screenshots or videos that are not real gameplay.

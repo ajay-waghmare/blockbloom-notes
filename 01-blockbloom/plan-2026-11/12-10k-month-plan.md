@@ -163,8 +163,16 @@ The whale (~₹30/day) is **excluded** everywhere — the plan must work without
 - **Claude:** reviews on request.
 
 ## 9. Decisions for Ajay (one line each)
-1. **Approve the money ladder** (Stage 0 ₹2,800 from 4 Dec; Stage 1 ₹5,000 only on the 11 Dec pass; Stage 2 and Stage 3 only on their gates; cap ₹10k/month).
-2. **Publish vc44** (Managed Publishing) and give the 100% go when clean — Stage 0 cannot start before it.
-3. **Start Google Ads advertiser verification today** (not started; deadline 26 Dec).
-4. **Check one invoice for GST** (cash × 1.18 if it applies).
-5. **E1 on 6 Dec** — interstitials for everyone if the rule in §6 holds.
+1. **Approve the money ladder** (Stage 0 ₹2,800 from 4 Dec; Stage 1 ₹5,000 only on the 11 Dec pass; Stage 2 and Stage 3 only on their gates; cap ₹10k/month). -> *Synced `Nov 28` with `18%` GST (`₹2,000` top-up on `Dec 3`).*
+2. **Publish vc44** (Managed Publishing) and give the 100% go when clean — Stage 0 cannot start before it. -> *✅ `vc44` shipped `100%`; `vc45 (1.19.1)` published live at `20%` (`Nov 29 10:50 AM` IST, `Supports 16 KB`).*
+3. **Start Google Ads advertiser verification today** (not started; deadline 26 Dec). -> *✅ Submitted `Nov 29` (`4/4` tasks done, `"Verify your identity"` banner cleared, `1–10d` review).*
+4. **Check one invoice for GST** (cash × 1.18 if it applies). -> *✅ Verified `18.00%` Integrated GST (`-₹563.12` on `₹3,128.42` Nov spend); balance `₹1,309.22`.*
+5. **E1 on 6 Dec** — interstitials for everyone if the rule in §6 holds. -> *🟡 Running (`Nov 29 8:05 AM`, `n=120`: `P=0.115` rev, `P=0.566` ret); review on Dec 3 / Dec 6.*
+
+---
+
+## 10. Live Execution Sync (`2026-11-29 11:45 IST`)
+- **Pre-Flight (`P1–P12`, full matrix in [`13-preflight-and-e1-audit.md`](13-preflight-and-e1-audit.md)):**
+  - ✅ **Done:** `P2` Verification submitted (`1–10d`), `P3` Campaign (`6` Tier-1 `Presence`), `P5` GA4↔Ads, `P6` AdMob↔GA4, `P7` `--source=` KPI, `P9` `CPI > ₹45 (3d)` rule (`62893350`), `P12` `18%` GST.
+  - 🟡 **Remaining before `Dec 3`:** `P1` (`vc45` `20% -> 100%` after `24–48h` clean watch), `P4` (needs Landscape `16:9` YouTube video; Aurora PNGs already live), `P8` (`₹2,000` UPI top-up on `Dec 3`), `P10` (`E1`), `P11` (click `Submit 21 changes for review` on `Tier1-EN` + upload `O-3` gameplay video).
+- **Ratings / Reviews (§7 `11 -> 100`) Blocked by `V40-8` Over-Gating:** Live audit (`Nov 29`) proved automatic `review_prompt(requested)` dropped to **1 total event across `1.17.0..1.19.1`** (`1.15.1` was `32` events/`21` users). Tonight's **`vc46`** sprint targets the Review Flow + `E-1` (`GameViewModel.kt:799+1715`) + `AdMobAdHost` interstitial backoff after Claude's review in [`journal/2026-11-29.md`](../../journal/2026-11-29.md).
