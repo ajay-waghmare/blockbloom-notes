@@ -214,7 +214,7 @@ approved or fixed.
 - vc40 at 100%; the listing is honest.
 - 1 Reddit post and 5 clips posted.
 
-> **Week-1 Actual Sync (`2026-11-29 11:45 IST`):** `₹0` ads (`Paused`); `vc40` -> **`vc44` (`100%`)** -> **`vc45 (1.19.1)` live at `20%` (`Supports 16 KB`)**; `O-1` honest listing live; Aurora Showcase `In review` (`en-US`) & saved on `Tier1-EN` (`Submit 21 changes for review` left); `Winter Bloom` card submitted (`Nov 28`); `P2` Ads Verification submitted (`Nov 29`, `1–10d`); `O-3` + `P4` Landscape video, `vc45 100%`, and tonight's `vc46` Review Flow + bug release queued (`journal/2026-11-29.md`).
+> **Week-1 Actual Sync (`2026-11-29 14:00 IST`):** `₹0` ads (`Paused`); `vc40` -> **`vc44` (`100%`)** -> **`vc45 (1.19.1)` live at `20%` (`Supports 16 KB`)**; `O-1` honest listing live; Aurora Showcase **`In review` on both `en-US` & `Tier1-EN`** (`Submit 21 changes for review` clicked `14:00 IST` — click `Publish changes` once approved); `Winter Bloom` card submitted (`Nov 28`); `P2` Ads Verification submitted (`Nov 29`, `1–10d`); `vc46` (`Review flow + D2/D2b + D3/D3b + E-1 + §F1`), `§F2` GA4 setup, and `O-3` + `P4` Landscape video active (`journal/2026-11-29.md`).
 
 ---
 

@@ -245,9 +245,9 @@ eligible. The E3 proof step moves to day +1.
 **F5. FCM campaign and Stage 0.**
 - D4: do not target by `push_ready` (today "1" everywhere). Keep Tier-1 + last engagement > 3 days. Firebase "sent" counts every
   token; Android 13+ shows the message only with the permission. Judge by `notification_receive` / `notification_open`.
-- **Stage 0 gate (4 Dec): the new Tier1-EN screenshots must be live first.** They are a saved draft. With Managed publishing on, Ajay
-  checks the pending list, clicks "Submit changes for review" in Publishing overview, then "Publish" after approval (Gemini Q8). Paying
-  for Tier-1 installs while the listing shows a "test ad" banner is the mismatch that loses them on day 0.
+- **Stage 0 gate (4 Dec): the new Tier1-EN screenshots must be live first.** Update (`29 Nov 14:00 IST`): Ajay clicked "Submit 21 changes for review"
+  in Publishing overview, so the `Tier1-EN` Aurora screenshots now sit in Play review alongside `en-US` — click **"Publish"** once Play approves them
+  (Managed publishing is on). Paying for Tier-1 installs while the listing shows a "test ad" banner is the mismatch that loses them on day 0.
 - During Stage 0, compare Play installs with GA4 first opens per country every day. Canada had 22 Play acquisitions in 28 days but 1
   GA4 player, including 15 installs and 15 uninstalls on 21 Nov (Gemini Q11). Installs that never open the app are not players; if it
   repeats, check the Google Ads placement report before paying for Canada again.
@@ -383,7 +383,7 @@ internal 100%. When vc45's 24–48 h are clean (Crashlytics ≥ 99.5%, no new si
 3. **Firebase Cloud Messaging campaign (no build, Ajay's go).** The app already has a messaging service. One console campaign for the
    Autumn Bloom Challenge (30 Nov – 8 Dec) to users inactive 3+ days. It reaches Android ≤ 12 players and anyone who granted. Measure with
    `reminder_opened` / session starts the next day.
-4. **Ratings → store conversion:** Part A. Plus the pending store items: "Submit 21 changes for review", the `O-3` video (it also covers the
+4. **Ratings → store conversion:** Part A. Plus the store items: `Tier1-EN` Aurora Showcase (`Submit 21 changes` done `29 Nov 14:00 IST`, awaiting Play approval -> click Publish) and the `O-3` video (it also covers the
    16:9 video `P4` needs).
 
 ### B3. Paid lever (Stage 0, 4–10 Dec, already planned)

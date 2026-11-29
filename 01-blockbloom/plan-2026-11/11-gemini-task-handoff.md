@@ -155,7 +155,7 @@
 ### `G-3` Store & Console Actions
 - ✅ **Google Ads `P2` Verification:** All `4` tasks (`Org`, `Docs`, `EU political ads = No`, `Who pays`) completed `Nov 29` (`1–10d` review).
 - ✅ **Winter Bloom Play Card (`4831553379281356155`):** Submitted `Nov 28` (`Dec 14–21 UTC`). `Autumn Bloom Challenge` (`4831564366696552013`) verified live in RC for `Nov 30`.
-- ✅ **Play Store Aurora Showcase & Review Replies (`Nov 29`):** Replied to both pending `5★` reviews (`HTTP 200`); pushed `5` `1080×1920` Aurora Glass showcase cards + feature graphic on `en-US` (`In review`) and saved `Tier1-EN` (pending Ajay's 1 click: **`Submit 21 changes for review`** on `Publishing overview`).
+- ✅ **Play Store Aurora Showcase & Review Replies (`Nov 29`):** Replied to both pending `5★` reviews (`HTTP 200`); pushed `5` `1080×1920` Aurora Glass showcase cards + feature graphic — **`en-US` & `Tier1-EN` both submitted for Play review** (`Submit 21 changes for review` clicked by Ajay `14:00 IST`; click `Publish changes` once approved).
 - ❌ **Mintegral Mediation (`V41-01`):** Account declined (`Nov 29`) at `~28–40` DAU scale; standalone AdMob active (`100%` in `US`) until post-Stage-0 DAU scales (`vc48` in Jan).
 - 🔴 **`O-3` Store Video (`P11`) & `P4` Landscape `16:9` Video:** **PENDING** (need real-phone gameplay recording + YouTube link; static `P4` PNGs & `P9` `CPI > ₹45 (3d)` rule `62893350` are already live!).
 - 🟡 **Tax forms:** India tax / W-8BEN still user-console check (`18%` Ads GST verified).
