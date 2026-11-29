@@ -6,6 +6,7 @@
 > Ajay added on 29 Nov: **"We also have to increase the DAU, not so happy with that at all"** → Part B.
 >
 > **Ajay's decisions (29 Nov 12:08 IST) are in §D and override §0, the A8 release order, B4 and the old §C.**
+> **Ajay 29 Nov: "make sure all of this is working, good analytics, Firebase configured well" → §E (setup audit, event dictionary, proof before and after release).**
 
 ---
 
@@ -37,7 +38,8 @@
   2. D2 notification ask.
   3. D3 lapsed-player reminder.
   4. E-1 (`GameViewModel.kt:1715` → `rewardedWatchedThisRun`) + interstitial retry backoff (A8).
-- Gate: `testReleaseUnitTest`, `lintVitalRelease` 0, `bundleRelease`, `check-16kb --strict` (expect 0 `.so`), `DAILY_ACTIVITY.md` entry.
+- Gate: `testReleaseUnitTest`, `lintVitalRelease` 0, `bundleRelease`, `check-16kb --strict` (expect 0 `.so`), `DAILY_ACTIVITY.md` entry,
+  **and the §E3 DebugView proof (every vc46 event seen with its parameters) before the production upload.**
   Phone check from the **internal track** (the Play review sheet only appears for Play-installed builds): play 3 games and beat the best
   → sheet appears or `review_prompt launched` is logged; Settings → Rate opens Play; Home card logic via unit tests (needs later days).
 - Play: upload → internal 100% → **production 20% replacing vc45; vc44 keeps 80%**. vc46 contains everything in vc45, so its watch also
@@ -92,6 +94,87 @@ earlier ask happened (`notifPermissionAsked`). Result (7-day Android 13+ actives
   (`growth-kpi.js --source=BlockBloom-Tier1-EN`; the campaign earlier leaked 16 of 22 installs outside Tier-1). Below 80% for 2 days →
   pause and fix the location setting.
 - vc46 (ratings → star score, day-2 ask, reminder) exists to keep the Tier-1 players that Stage 0 pays for.
+
+---
+
+## E. Analytics and Firebase setup: proving vc46 works
+
+### E0. Live setup audit (29 Nov, read-only Admin API)
+
+| Item | State today | Action |
+|---|---|---|
+| GA4 data retention | 14 months, reset on new activity | OK |
+| Firebase ↔ GA4 link, Google Ads link | both linked (Ads personalization on) | OK |
+| Data streams | release + a separate `.debug` stream | OK (tools also drop debug versions) |
+| Event custom dimensions | 15: action, ad_format, ad_source, adapter, error_code, event_id, mode, offer, placement, product_id, reason, result, step, trigger, via | **Register 6 more (event scope): `moment`, `where`, `kind`, `source`, `granted`, `variant`.** Not retroactive: do it **before** vc46 reaches production. |
+| User custom dimensions | first_vc, notif_perm | **Register `push_ready`** (the app sets it; not reportable today) |
+| Key events | first_open, tutorial_complete, purchase, in_app_purchase (+ 2 subscription defaults) | keep |
+| Audiences | only the defaults (All Users, Purchasers) | **create the 3 in E2** |
+| BigQuery export | not linked | **link it** (Firebase → Project settings → Integrations → BigQuery, daily export). Free in the BigQuery sandbox (tables expire after 60 days without billing). Raw events per user from the link day on, so a review or a reminder can be joined to that player's return days. Not retroactive. |
+| Google signals | off | leave off |
+| Remote Config | the analytics service account gets HTTP 403 (no read permission) | Gemini changes RC with its own access; optional: grant the service account "Remote Config Viewer" so tools can check RC values |
+| Crashlytics | crashes also reach GA4 as `app_exception` | the verify tool uses that; the Crashlytics console stays the source of truth |
+| App analytics wrapper | Booleans are sent as 0/1 numbers (so `granted` was never readable) | register `granted`, and send `result` = granted/denied too (E1) |
+
+### E1. vc46 event dictionary (build exactly this; no other new names)
+
+| Event | Parameters | Fires when |
+|---|---|---|
+| `review_prompt` | `action=eligible`, `moment` (new_best / level_win / daily_challenge) | a moment qualifies (A2) |
+| `review_prompt` | `action=deferred`, `moment` | the player left the calm screen before the launch |
+| `review_prompt` | `action=launched`, `moment` | `launchReviewFlow()` is called (the cooldown day is written here) |
+| `review_prompt` | `action=request_failed`, `reason` (error code) | `requestReviewFlow()` failed |
+| `review_prompt` | `action=flow_done` | the launch flow completed (Play does not say whether a review was written) |
+| `review_prompt` | `action=card_shown` / `card_rate` / `card_dismiss` | the Home card (A3) |
+| `review_prompt` | `action=direct_tap`, `where` = game_over / settings / home_card | the store listing opened from a tap |
+| `notif_card` | `action` = shown / accept / dismiss | the day-2 card (D2) |
+| `notification_permission` | `granted` (0/1), `result` (granted / denied), `source` (hook / day2_card) | the system dialog was answered |
+| `reminder_scheduled` | `kind`, `hour`, `variant`, `streak` (unchanged) | `kind` now includes `WIN_BACK` |
+| `reminder_shown` / `reminder_opened` | `kind` / `source`, `variant` (unchanged) | |
+
+Rules: names ≤ 40 characters, ≤ 25 parameters per event, string values ≤ 100 characters, no personal data. The old
+`action=requested` disappears in vc46 (the verify tool warns if it still shows up).
+
+### E2. Audiences (GA4 → Admin → Audiences; they fill from the day they are created)
+
+1. **Tier-1 players:** country ID in US, GB, CA, AU, NZ, IE; membership 540 days.
+2. **Notifications on:** user property `notif_perm` = granted.
+3. **Engaged, 3+ games:** event `game_over`, count ≥ 3.
+
+Used to compare these groups in GA4 reports, and later for FCM and Remote Config targeting.
+
+### E3. Proof before production (internal-track build, real Android 13+ phone, today)
+
+1. Install vc46 from the internal track. Turn on DebugView: `adb shell setprop debug.firebase.analytics.app com.aweagle.blockbloom`
+   (works on release builds), then Firebase → Analytics → DebugView.
+2. Walk through this and tick every event **with its parameters**:
+   - play 3 games and beat the best in game 3 → `review_prompt` eligible → launched → flow_done (Play decides whether the sheet
+     appears; `launched` must log either way);
+   - Settings → Rate → `direct_tap` where=settings, Play opens;
+   - move the phone date +1 day, reopen, claim the reward → `notif_card` shown → accept → system dialog → `notification_permission`
+     source=day2_card with `result`;
+   - send the app to the background → `reminder_scheduled` kind=WIN_BACK;
+   - close the app, move the date +2 days → the reminder appears (`reminder_shown`) → tap it (`reminder_opened`). Reset the date after.
+3. Write the ticked list in `DAILY_ACTIVITY.md`. **No production upload until every line is ticked.**
+
+### E4. After release: `node tools/vc46-verify.js`
+
+The tool is on `release/vc45`, so it is in `release/vc46` once that branch is cut. It is read-only and checks humans only.
+For each feature it prints PASS, WAIT (not enough players yet), WARN or FAIL, and INFO lines for numbers to read.
+It covers: reach, health (app_exception vs the base build), review moments → launch, store taps, the day-2 card, permission
+results, reminders scheduled → shown → opened, the FCM campaign (Firebase's automatic `notification_receive` / `notification_open`),
+and Tier-1 DAU (new and returning), ad ₹ per day and Tier-1 D1. It exits with code 1 on any FAIL.
+- **+2 h and +12 h:** `node tools/vc46-verify.js --realtime`. This shows which vc46 events fired in the last 30 minutes, plus the health line.
+- **Daily for 7 days:** a full run. A FAIL means fix it, or halt vc46 under the D1 halt rule. Put the summary in the journal.
+- **Checked on 29 Nov against 1.17.0:** it reports FAIL for today's review flow (23 players had a game over, nobody became eligible)
+  and FAIL for reminders (none scheduled). That is the old build behaving as diagnosed; on vc46 both must turn PASS.
+
+### E5. Who does what
+
+- **Gemini, today, before production:** E0 (register the 6 event dimensions + `push_ready`, link BigQuery), E2 audiences, E1 in code,
+  E3 proof.
+- **Ajay:** nothing extra unless Firebase asks to approve the BigQuery link.
+- **Claude:** wrote `tools/vc46-verify.js` (and `tools/ga4-paid-cohorts.js` for Tier-1 campaign cohorts); reviews the first runs when asked.
 
 ---
 
@@ -250,9 +333,11 @@ rule CPI > ₹12) if Ajay wants DAU for its own sake.
 
 1. Cut `release/vc46` from `origin/release/vc45`; build D1 items 1–4 (one commit each, tests with each); gate; `DAILY_ACTIVITY.md`.
 2. Remote Config: add `review_min_days` = 14; set `reminder_mode` = `streak_winback` (safe for old builds).
-3. GA4 console: register custom dimensions `moment`, `where`, `kind`.
-4. Play: upload → internal 100% → production 20% replacing vc45 (vc44 stays 80%). Ajay's go for today is given ("release today");
+3. Firebase / GA4 setup **before production** (§E0, §E2): register event dimensions `moment`, `where`, `kind`, `source`, `granted`,
+   `variant` and user dimension `push_ready`; create the 3 audiences; link BigQuery (daily export).
+4. §E3 DebugView proof on the internal-track build (every vc46 event with its parameters), written in `DAILY_ACTIVITY.md`.
+5. Play: upload → internal 100% → production 20% replacing vc45 (vc44 stays 80%). Ajay's go for today is given ("release today");
    still show him the track state before and after.
-5. FCM campaign (D4), scheduled for 30 Nov 19:00 recipient time, Tier-1 countries, lapsed 3+ days.
-6. Watch vc46 with the D1 halt rule. After 48 h: `review_prompt` by `action` / `moment`; `notification_permission` by `source`;
+6. FCM campaign (D4), scheduled for 30 Nov 19:00 recipient time, Tier-1 countries, lapsed 3+ days.
+7. Watch vc46 with the D1 halt rule and `node tools/vc46-verify.js` (§E4: `--realtime` at +2 h / +12 h, full run daily). After 48 h: `review_prompt` by `action` / `moment`; `notification_permission` by `source`;
    `reminder_*` by `kind`; Tier-1 DAU, D1, revenue per Tier-1 DAU. Then Ajay's go for 100% by Thu 3 Dec.
