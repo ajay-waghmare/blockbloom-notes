@@ -52,7 +52,7 @@
 
 ## 3. What to change
 
-### In vc46 (today), proposed. These are small and reuse existing UI and strings. **Ajay's yes needed** (spec 14 §D2b / §D3b).
+### In vc46 (today). **Approved by Ajay on 29 Nov ("Yes to both, add them to vc46")**: spec 14 §D2b / §D3b. Small; reuses existing UI and strings.
 
 - **T1. Ask at the end of the first session, not only at the first game over** (extends the D2 card). On day 0, when a new player ends their first
   run (game over, **or** going Home after at least one line clear), show the same card as D2: tomorrow's reward (existing

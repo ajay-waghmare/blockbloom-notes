@@ -29,14 +29,15 @@
 | 2 | Yes | Day-2 notification ask → D2 (it fixes the ask that **already exists**, it is not a new one) |
 | 3 | Yes | One lapsed-player reminder → D3 (reverses plan README item 22) |
 | 4 | Yes | Firebase Cloud Messaging campaign → D4 |
+| 6 | "Yes to both, add them to vc46" (29 Nov, after `15-tier1-d1-retention.md`) | D2b (the card also at the end of the first session) and D3b (day-1 reminder text) are **in vc46** |
 | 5 | "I don't want cheap installs just to increase the DAU. Good users who should enjoy the game, generate good revenue … we are targeting the Tier-1 market" | App-1 stays paused, no non-Tier-1 install buying; we steer by **Tier-1 DAU and Tier-1 D1/D7** → D5 |
 
 ### D1. Release today
 - Cut `release/vc46` from `origin/release/vc45` (`18764d5`). `versionCode 46`, `versionName "1.20.0"` (new player-facing features).
 - One commit per item, in this order. An item that is not green by the cut-off leaves the release; only item 1 is a must-have:
   1. Review flow A2–A6 + Settings `openRateStore` (A4) + delete the unused `rating_prompt_title/desc/rate_button/maybe_later/feedback_thanks` strings (7 locales).
-  2. D2 notification ask.
-  3. D3 lapsed-player reminder.
+  2. D2 notification ask **+ D2b** (the same card at the end of the first session).
+  3. D3 lapsed-player reminder **+ D3b** (day-1 reminder text for streak 1).
   4. E-1 (`GameViewModel.kt:1715` → `rewardedWatchedThisRun`) + interstitial retry backoff (A8).
 - Gate: `testReleaseUnitTest`, `lintVitalRelease` 0, `bundleRelease`, `check-16kb --strict` (expect 0 `.so`), `DAILY_ACTIVITY.md` entry,
   **and the §E3 DebugView proof (every vc46 event seen with its parameters) before the production upload.**
@@ -63,13 +64,13 @@ earlier ask happened (`notifPermissionAsked`). Result (7-day Android 13+ actives
   `shown` / `accept` / `dismiss`.
 - **Tests:** day 1 never; day 2 with streak 1 → card; 2-card cap; 3-day spacing; system-ask cap 2; boolean migration.
 
-### D2b. (Proposed, waiting for Ajay's yes) The same card at the end of the FIRST session — the only change that acts on day 1
+### D2b. **APPROVED for vc46 (Ajay, 29 Nov).** The same card at the end of the FIRST session; the only change that acts on day 1
 From `15-tier1-d1-retention.md`: 83% of new Tier-1 players never reach a game over on day 0, and that is the only place the permission is
 asked today. On day 0, when a new player ends the first run (game over, **or** going Home after at least one line clear) and has not been
 asked, show the D2 card with tomorrow's reward (existing `hook_tomorrow_bonus`) → "Remind me" → system dialog (`source = day0_card`).
 Same caps as D2. Test: day 0 Home-after-clear → card; no clear → no card; cap shared with D2.
 
-### D3b. (Proposed, waiting for Ajay's yes) Day-1 reminder text for new players
+### D3b. **APPROVED for vc46 (Ajay, 29 Nov).** Day-1 reminder text for new players
 When `streak == 1`, the planned streak-guard notice uses the existing `notif_new_challenge_title` / `notif_new_challenge_text`
 ("A new daily challenge is ready" / "Fresh 8×8 board, fresh goal"; already in 7 locales) instead of "Your 1-day streak ends tonight".
 Test: streak 1 → challenge text; streak ≥ 2 → streak text unchanged.
@@ -138,8 +139,8 @@ Test: streak 1 → challenge text; streak ≥ 2 → streak text unchanged.
 | `review_prompt` | `action=flow_done` | the launch flow completed (Play does not say whether a review was written) |
 | `review_prompt` | `action=card_shown` / `card_rate` / `card_dismiss` | the Home card (A3) |
 | `review_prompt` | `action=direct_tap`, `where` = game_over / settings / home_card | the store listing opened from a tap |
-| `notif_card` | `action` = shown / accept / dismiss | the day-2 card (D2) |
-| `notification_permission` | `granted` (0/1), `result` (granted / denied), `source` (hook / day2_card) | the system dialog was answered |
+| `notif_card` | `action` = shown / accept / dismiss, `source` = day0_card / day2_card | the card (D2b on day 0, D2 on a later day) |
+| `notification_permission` | `granted` (0/1), `result` (granted / denied), `source` (hook / day0_card / day2_card) | the system dialog was answered |
 | `reminder_scheduled` | `kind`, `hour`, `variant`, `streak` (unchanged) | `kind` now includes `WIN_BACK` |
 | `reminder_shown` / `reminder_opened` | `kind` / `source`, `variant` (unchanged) | |
 
@@ -162,8 +163,11 @@ Used to compare these groups in GA4 reports, and later for FCM and Remote Config
    - play 3 games and beat the best in game 3 → `review_prompt` eligible → launched → flow_done (Play decides whether the sheet
      appears; `launched` must log either way);
    - Settings → Rate → `direct_tap` where=settings, Play opens;
-   - move the phone date +1 day, reopen, claim the reward → `notif_card` shown → accept → system dialog → `notification_permission`
-     source=day2_card with `result`;
+   - fresh install, clear one line in the first game, go Home → `notif_card` shown source=day0_card → "Not now" (D2b);
+   - move the phone date +1 day, reopen, claim the reward → `notif_card` shown source=day2_card → accept → system dialog →
+     `notification_permission` source=day2_card with `result`;
+   - with streak 1, send the app to the background → `reminder_scheduled` kind=STREAK_GUARD; the notice text is "A new daily challenge
+     is ready" (D3b);
    - send the app to the background → `reminder_scheduled` kind=WIN_BACK;
    - close the app, move the date +2 days → the reminder appears (`reminder_shown`) → tap it (`reminder_opened`). Reset the date after.
 3. Write the ticked list in `DAILY_ACTIVITY.md`. **No production upload until every line is ticked.**
@@ -342,7 +346,8 @@ rule CPI > ₹12) if Ajay wants DAU for its own sake.
 
 ## C. Gemini checklist (today, 29 Nov, in order)
 
-1. Cut `release/vc46` from `origin/release/vc45`; build D1 items 1–4 (one commit each, tests with each); gate; `DAILY_ACTIVITY.md`.
+1. Cut `release/vc46` from `origin/release/vc45`; build D1 items 1–4, **including D2b and D3b** (one commit each, tests with each); gate;
+   `DAILY_ACTIVITY.md`.
 2. Remote Config: add `review_min_days` = 14; set `reminder_mode` = `streak_winback` (safe for old builds).
 3. Firebase / GA4 setup **before production** (§E0, §E2): register event dimensions `moment`, `where`, `kind`, `source`, `granted`,
    `variant` and user dimension `push_ready`; create the 3 audiences; link BigQuery (daily export).
