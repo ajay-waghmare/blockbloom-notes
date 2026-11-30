@@ -171,8 +171,8 @@ The whale (~₹30/day) is **excluded** everywhere — the plan must work without
 
 ---
 
-## 10. Live Execution Sync (`2026-11-29 11:45 IST`)
+## 10. Live Execution Sync (`2026-11-30 22:10 IST`)
 - **Pre-Flight (`P1–P12`, full matrix in [`13-preflight-and-e1-audit.md`](13-preflight-and-e1-audit.md)):**
-  - ✅ **Done:** `P2` Verification submitted (`1–10d`), `P3` Campaign (`6` Tier-1 `Presence`), `P5` GA4↔Ads, `P6` AdMob↔GA4, `P7` `--source=` KPI, `P9` `CPI > ₹45 (3d)` rule (`62893350`), `P12` `18%` GST.
-  - 🟡 **Remaining before `Dec 3`:** `P1` (`vc45`/`vc46` `100%` clean watch), `P4` (needs Landscape `16:9` YouTube video; Aurora PNGs already live), `P8` (`₹2,000` UPI top-up on `Dec 3`), `P10` (`E1`), `P11` (`Tier1-EN` `Submit 21 changes` done `Nov 29 14:00 IST` -> click `Publish` once Play review approves; upload `O-3` gameplay video).
-- **Ratings / Reviews (§7 `11 -> 100`) Blocked by `V40-8` Over-Gating:** Live audit (`Nov 29`) proved automatic `review_prompt(requested)` dropped to **1 total event across `1.17.0..1.19.1`** (`1.15.1` was `32` events/`21` users). Tonight's **`vc46`** sprint targets the Review Flow + `E-1` (`GameViewModel.kt:799+1715`) + `AdMobAdHost` interstitial backoff after Claude's review in [`journal/2026-11-29.md`](../../journal/2026-11-29.md).
+  - ✅ **Done:** `P1` (`vc47 (1.20.1)` `100%` `completed` on `production`, merged to `main`, `AppLovin`/`Pangle` pruned from privacy policy — `24–48h` telemetry watch running), `P2` Verification submitted (`1–10d`), `P3` Campaign (`6` Tier-1 `Presence`), `P5` GA4↔Ads, `P6` AdMob↔GA4, `P7` `--source=` KPI, `P9` `CPI > ₹45 (3d)` rule (`62893350`), `P12` `18%` GST.
+  - 🟡 **Remaining before `Dec 3`:** `P1` watch (`24–48h` on `1.20.1` via `vc46-verify.js`), `P4` (`≥ 1` Landscape `16:9` YouTube video; `4` Canva MP4 drafts staged locally in `store/videos/`), `P8` (`₹2,000` UPI top-up on `Dec 3`), `P10` (`E1`), `P11` (upload `O-3` gameplay video; `Tier1-EN` Showcase already `Live`).
+- **Ratings / Reviews (`vc46` + `vc47` Shipped Live):** Automatic review flow + `AuroraHomeRateCard` 3D upgrade + `MIN_FIRST_BEST_SCORE = 300`, `D2`/`D2b` notification cards, `D3`/`D3b` `streak_winback`, Session-1 warm-up, and Day-0 teaser are now rolled out at `100%` in `1.20.1 (47)` ahead of Stage 0 (`Dec 4`).
