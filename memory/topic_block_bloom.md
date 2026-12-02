@@ -5,11 +5,13 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-12-02 (`09:17 IST` — **`5` Fast-Hook `1080p 60fps` `O-3` & `P4` Video Cuts Built & Saved (`V1`–`V5` Across `16:9` & `9:16`); Ready for Ajay Selection + YouTube/invideo Upload Before `Dec 4` Stage 0:** [`journal/2026-12-02.md`](../journal/2026-12-02.md))
+> **Latest Updated:** 2026-12-02 (`09:59 IST` — **All `5` `O-3` & `P4` Promo/Ad Videos Uploaded & Published/Saved on YouTube Studio (`V1` `Public` `ZBfd66vnZbQ` + `V2`–`V5` `Unlisted`), Zero Notices; Ready for Ajay Selection + `"go"` to Attach in Play `O-3` & Google Ads `P4`:** [`journal/2026-12-02.md`](../journal/2026-12-02.md))
 
 ---
 
-## 0. ➡ Current Status (`vc48` `20%` Prod + `5` Fast-Hook `O-3`/`P4` Videos Ready; Liftoff Parked; Pre-Flight Active)
+## 0. ➡ Current Status (`vc48` `20%` Prod + `5` YouTube Promo/Ad Videos Live; Liftoff Parked; Pre-Flight Active)
+* **`5` `O-3` & `P4` Promo/Ad Videos Uploaded & Verified on YouTube Studio (`09:59 IST`, [`journal/2026-12-02.md`](../journal/2026-12-02.md), [`05-content-pack.md`](../01-blockbloom/plan-2026-11/05-content-pack.md)):**
+  * After `setInputFiles` was blocked on `studio.youtube.com` (`NAVIGATION_NEEDS_PERMISSION`), Ajay uploaded the `5` MP4s (`60fps` `1080p`) into Studio (`Ajay Waghmare`), and the Studio session verified each `Filename` 1-to-1, set honest descriptions, marked `No, it's not made for kids`, confirmed zero `Notices` / no channel monetization, and published/saved all `5`: **`V1`** (`16:9` `Public`, Play `O-3` + Ads `P4`) `https://youtu.be/ZBfd66vnZbQ`, **`V2`** (`16:9` `Unlisted`, Ads `P4`) `https://youtu.be/QsHrZ8h7D-A`, **`V3`** (`9:16` `Unlisted` Short, Ads `P4`) `https://youtube.com/shorts/UEg1GvTD2mA`, **`V4`** (`9:16` `Unlisted` Short, Ads `P4`) `https://youtube.com/shorts/zcnXcQ5c_bM`, **`V5`** (`16:9` `Unlisted`, Ads `P4`) `https://youtu.be/ZCsEfHJuJ4g`. Ready for Ajay selection + `"go"` to wire `O-3` & `P4`.
 * **`5` `O-3` & `P4` Promo/Ad Video Cuts Rendered & Saved (`09:17 IST`, [`journal/2026-12-02.md`](../journal/2026-12-02.md)):**
   * Inspected Nov 29 `Downloads` / Canva `store/videos/*.mp4` (`6–9s` frozen intros), recorded fresh `1.20.2` (`vc48`, `Pixel_8`, `adsRemoved=true`) `1080p` clips (`Combo x3->x5`, `Royal Best 727`, `Offline Daily 11/16`), and composited `5` `60fps` H.264+AAC cuts onto Canva's animated Aurora frames + music: `V1_HeroCombos_16x9_O3_P4.mp4` (`13.0s`), `V2_OfflineHook_16x9_P4.mp4` (`13.0s`), `V3_VerticalCombos_9x16_Ads.mp4` (`13.0s`), `V4_VerticalOffline_9x16_Ads.mp4` (`13.0s`), `V5_LargePhoneClean_16x9_Ads.mp4` (`12.5s`). Saved to `Downloads\BlockBloom_Dec4_Videos\`, `Downloads\`, and `BlockBloom/store/videos/`. `invideo` CLI installed (`auth login` awaiting user OAuth click if cloud/AI timeline polish desired).
 * **`Dec 2` Morning Baseline & Mediation Call (`07:29 IST`, [`journal/2026-12-02.md`](../journal/2026-12-02.md)):**

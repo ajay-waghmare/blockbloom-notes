@@ -111,6 +111,16 @@ Play on a phone held sideways is not possible if the game is portrait-only. **Ge
 
 Gemini: also make the 10 images Ads needs from the existing `store/screenshots/en-US` set and `store/ads_assets` (1200x628, 1080x1920, 1200x1200 exist). Re-shoot `02-playing` first.
 
+### Uploaded YouTube Video Assets (2 Dec 2026 — Studio verified, monetization N/A / off, not made for kids, zero notices)
+
+| ID | File (`BlockBloom/store/videos/`) | Ratio / Length | Visibility | YouTube URL | Intended Use |
+| :--- | :--- | :---: | :---: | :--- | :--- |
+| **V1** | `BlockBloom_V1_HeroCombos_16x9_O3_P4.mp4` | `16:9` · `0:14` | `Public` | https://youtu.be/ZBfd66vnZbQ | Play `O-3` (`en-US` + `Tier1-EN`) Hero Preview + Google Ads `P4` |
+| **V2** | `BlockBloom_V2_OfflineHook_16x9_P4.mp4` | `16:9` · `0:14` | `Unlisted` | https://youtu.be/QsHrZ8h7D-A | Google Ads `P4` Landscape #2 (`NO WI-FI? STILL PLAYS` hook) |
+| **V3** | `BlockBloom_V3_VerticalCombos_9x16_Ads.mp4` | `9:16` · `0:14` | `Unlisted` | https://youtube.com/shorts/UEg1GvTD2mA | Google Ads `P4` Vertical #1 (`x5 Combos`; toggle `Public` for Shorts) |
+| **V4** | `BlockBloom_V4_VerticalOffline_9x16_Ads.mp4` | `9:16` · `0:14` | `Unlisted` | https://youtube.com/shorts/zcnXcQ5c_bM | Google Ads `P4` Vertical #2 (Offline Daily; toggle `Public` for Shorts) |
+| **V5** | `BlockBloom_V5_LargePhoneClean_16x9_Ads.mp4` | `16:9` · `0:13` | `Unlisted` | https://youtu.be/ZCsEfHJuJ4g | Google Ads `P4` Landscape #3 (Clean board alt; or `O-3` alt) |
+
 ---
 
 ## 3. US/UK custom store listing
