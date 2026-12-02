@@ -5,11 +5,13 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-12-02 (`07:29 IST` — **`vc48 (1.20.2)` Live at `20%` Prod (`1` Human User, `0` Crashes); Liftoff Deferred (`Account Not Activated`); Pre-Flight `Dec 2–3` Queue Active:** [`journal/2026-12-02.md`](../journal/2026-12-02.md))
+> **Latest Updated:** 2026-12-02 (`09:17 IST` — **`5` Fast-Hook `1080p 60fps` `O-3` & `P4` Video Cuts Built & Saved (`V1`–`V5` Across `16:9` & `9:16`); Ready for Ajay Selection + YouTube/invideo Upload Before `Dec 4` Stage 0:** [`journal/2026-12-02.md`](../journal/2026-12-02.md))
 
 ---
 
-## 0. ➡ Current Status (`vc48` `20%` Prod (`1u`, `0` Crashes) + `100%` `internal`; `vc47` `80%` Prod; Liftoff Parked)
+## 0. ➡ Current Status (`vc48` `20%` Prod + `5` Fast-Hook `O-3`/`P4` Videos Ready; Liftoff Parked; Pre-Flight Active)
+* **`5` `O-3` & `P4` Promo/Ad Video Cuts Rendered & Saved (`09:17 IST`, [`journal/2026-12-02.md`](../journal/2026-12-02.md)):**
+  * Inspected Nov 29 `Downloads` / Canva `store/videos/*.mp4` (`6–9s` frozen intros), recorded fresh `1.20.2` (`vc48`, `Pixel_8`, `adsRemoved=true`) `1080p` clips (`Combo x3->x5`, `Royal Best 727`, `Offline Daily 11/16`), and composited `5` `60fps` H.264+AAC cuts onto Canva's animated Aurora frames + music: `V1_HeroCombos_16x9_O3_P4.mp4` (`13.0s`), `V2_OfflineHook_16x9_P4.mp4` (`13.0s`), `V3_VerticalCombos_9x16_Ads.mp4` (`13.0s`), `V4_VerticalOffline_9x16_Ads.mp4` (`13.0s`), `V5_LargePhoneClean_16x9_Ads.mp4` (`12.5s`). Saved to `Downloads\BlockBloom_Dec4_Videos\`, `Downloads\`, and `BlockBloom/store/videos/`. `invideo` CLI installed (`auth login` awaiting user OAuth click if cloud/AI timeline polish desired).
 * **`Dec 2` Morning Baseline & Mediation Call (`07:29 IST`, [`journal/2026-12-02.md`](../journal/2026-12-02.md)):**
   * **Telemetry (`07:28 IST`):** `vc48 (1.20.2)` has **`1` human user (`0/1` `app_exception`, `RC v11 PASS`, `WIN_BACK = 1u`)**; `vc47 (1.20.1)` has `5` human users (`0/5` `app_exception`, `0` FCM receives yet); `play-reviews.js` = `0` unanswered (`2/2` replied); `growth-kpi.js --days 7`: `85` Real-Geo DAU (`28` new), GA4 Ad = `₹172.39` (`Dec 1` final = `21` DAU, `2` Tier-1 new, `₹1.43`; `SM-S928U = ₹132.30` / `76.7%`).
   * **Mediation Parked for Now:** Confirmed AdMob Bidding (`Liftoff Monetize (Beta)`) only needs `Application ID` + `Placement Reference ID`, but `app.vungle.com/login/` showed `"account is not activated"` (`07:27 IST`). Per Ajay, deferred Liftoff alongside Meta (`2FA`) and Mintegral (`low DAU`) to focus on `Dec 2–3` pre-flight tasks ahead of **`Fri Dec 4` Stage 0**: (1) `O-3`/`P4` `16:9` gameplay video, (2) `P2`/India tax check, (3) `O-9` creator outreach, (4) `vc48` watch before `100%`, (5) `Dec 3` Reddit #2 & `₹2,000` UPI (`P8`).
