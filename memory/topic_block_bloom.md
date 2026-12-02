@@ -5,11 +5,14 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-12-01 (`22:56 IST` — **`vc48 (1.20.2)` Live at `100%` `internal` & `20%` `production` (`1.20.1 (47)` `80%` preserved); AdMob Mediation Ready for Liftoff:** [`journal/2026-12-01.md`](../journal/2026-12-01.md))
+> **Latest Updated:** 2026-12-02 (`07:29 IST` — **`vc48 (1.20.2)` Live at `20%` Prod (`1` Human User, `0` Crashes); Liftoff Deferred (`Account Not Activated`); Pre-Flight `Dec 2–3` Queue Active:** [`journal/2026-12-02.md`](../journal/2026-12-02.md))
 
 ---
 
-## 0. ➡ Current Status (`vc48` `20%` Staged Prod + `100%` `internal`; `vc47` `80%` Prod; AdMob Policy Clean)
+## 0. ➡ Current Status (`vc48` `20%` Prod (`1u`, `0` Crashes) + `100%` `internal`; `vc47` `80%` Prod; Liftoff Parked)
+* **`Dec 2` Morning Baseline & Mediation Call (`07:29 IST`, [`journal/2026-12-02.md`](../journal/2026-12-02.md)):**
+  * **Telemetry (`07:28 IST`):** `vc48 (1.20.2)` has **`1` human user (`0/1` `app_exception`, `RC v11 PASS`, `WIN_BACK = 1u`)**; `vc47 (1.20.1)` has `5` human users (`0/5` `app_exception`, `0` FCM receives yet); `play-reviews.js` = `0` unanswered (`2/2` replied); `growth-kpi.js --days 7`: `85` Real-Geo DAU (`28` new), GA4 Ad = `₹172.39` (`Dec 1` final = `21` DAU, `2` Tier-1 new, `₹1.43`; `SM-S928U = ₹132.30` / `76.7%`).
+  * **Mediation Parked for Now:** Confirmed AdMob Bidding (`Liftoff Monetize (Beta)`) only needs `Application ID` + `Placement Reference ID`, but `app.vungle.com/login/` showed `"account is not activated"` (`07:27 IST`). Per Ajay, deferred Liftoff alongside Meta (`2FA`) and Mintegral (`low DAU`) to focus on `Dec 2–3` pre-flight tasks ahead of **`Fri Dec 4` Stage 0**: (1) `O-3`/`P4` `16:9` gameplay video, (2) `P2`/India tax check, (3) `O-9` creator outreach, (4) `vc48` watch before `100%`, (5) `Dec 3` Reddit #2 & `₹2,000` UPI (`P8`).
 * **`vc48 (1.20.2)` Built, Verified & Staged on Play (`22:56 IST`, branch `release/vc48` from `main` `8a36007`):**
   * **Play Track State (`play-status.js`, `22:56 IST`):** Uploaded `vc48` (`sha256 bad294774e445403…`, `edit 07505011976516250547`), rolled `internal` to `100%` (`completed`, `edit 08840634021365937255`), validated `production` `--dry-run` (`edit 01167329597522994906`), and committed `production` **`20%`** (`inProgress`, `userFraction: 0.2`, `13` locales, `edit 14349056224863005794`) preserving **`1.20.1 (47)` `completed` (`80%`)**.
   * **Changes:** `BannerRules` + `PersistentBannerManager` + `BannerAd` + `GamePrefs` + `GameViewModel` + `GameScreen` (`30`-min persisted `banner_cooldown_until_ms` after `3` consecutive banner failures + `view.parent == null` `resume()` guard so off-screen/detached views stop firing `120s` requests + destroy on `remove_ads`); `ReviewRules.shouldShowHomeCard(blockingOverlayOpen)` (`vc47` QA rate-card overlap fix); `versionCode=48`, `versionName="1.20.2"`, `vc48.json` (`13` locales, `Max len: 184`).
