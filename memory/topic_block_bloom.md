@@ -5,11 +5,12 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-12-02 (`22:37 IST` — **Play `O-3` (`en-US` + `Tier1-EN`) & Google Ads `P4` (`BlockBloom-Tier1-EN`, Ad Strength `Good` `6/20` Videos) Submitted & In Review; `P2` Verified, `P8 = ₹1,311.47`, `vc48 100%` Waiting Publish:** [`journal/2026-12-02.md`](../journal/2026-12-02.md))
+> **Latest Updated:** 2026-12-03 (`07:37 IST` — **Gate Day Pre-Flight: India Tax Info Submitted (`07:32 IST`), Taiwan Tax N/A, USA `W-8BEN` Deferred to Pending List; Ready for `Dec 3` `O-3`/`P4` Review & `₹2,000` `P8` Gate:** [`journal/2026-12-03.md`](../journal/2026-12-03.md))
 
 ---
 
-## 0. ➡ Current Status (`vc48` Ready to Publish + `O-3` & `P4` Videos In Review + Analytics Bot-Free)
+## 0. ➡ Current Status (`vc48` Ready to Publish + `O-3` & `P4` Videos In Review + `India Tax` Done / `W-8BEN` Deferred)
+* **Tax & Billing Triage (`2026-12-03 07:37 IST`, [`journal/2026-12-03.md`](../journal/2026-12-03.md)):** Ajay submitted **India tax info** (`Unregistered individual` + `PAN`) directly in Chrome on `ads.google.com/aw/billing/taxcenter`; **Taiwan tax info** confirmed not required (no Taiwan VAT ID / tax letter); **USA tax info (`Form W-8BEN`)** kept on pending list for later per Ajay (does not block Google Ads `Dec 4 Stage 0`; needed later before AdMob/Play `$100` payout to avoid `24%–30%` US withholding).
 * **Play Store `O-3` + Google Ads `P4` Linked & Verified Live (`22:37 IST`, [`journal/2026-12-02.md`](../journal/2026-12-02.md)):**
   * **Play Store `O-3`:** Committed **`V1`** (`https://www.youtube.com/watch?v=ZBfd66vnZbQ`) to `Default store listing` (`en-US`) via Play API (`edit 09543518991445447221`, `play-listing.js` verified) AND added `V1` to **`Tier1-EN`** Custom Store Listing (`6` countries) in Play Console (`Submit 1 change` -> `Restart review`). Both `Change Video` edits are now in **`Changes in review`** under **Managed publishing ON**; **`Production 1.20.2 (48) — Start full rollout`** (`play-status.js`: `completed`) sits untouched in **`Changes ready to publish`**.
   * **Google Ads `P4` / `P2` / `P3` / `P8` (`684-480-0945`):** Attached **`V1`–`V5`** (`ZBfd66vnZbQ`, `QsHrZ8h7D-A`, `UEg1GvTD2mA`, `zcnXcQ5c_bM`, `ZCsEfHJuJ4g`) alongside existing `0:10` Portrait video = **`6/20` Videos** (`3` `16:9` + `3` `9:16`, `Under review, Campaign is paused`), boosting **Ad strength** `Average` → **`Good`** (`5/5` Headlines, `5/5` Descriptions, `3/20` Images). Verified campaign **`BlockBloom-Tier1-EN`** remains **`Paused`** (`₹400/day`, `tCPI ₹25`, `6` countries, `Presence`, `English`), **`P2` Advertiser Verification = `Verified`** (`Nov 29`), **`P8` Balance = `₹1,311.47`** (`Prepay`), while **India tax info** stays pending human submission inside Billing's cross-origin Payments iframe.
