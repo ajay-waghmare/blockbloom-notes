@@ -7,17 +7,17 @@
 > **Play Console Dashboard:** `https://play.google.com/console/u/0/developers/8701670281323658688/app/4972007048514376994/app-dashboard`  
 > **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (`release/2026-10-20-line-arrows`)  
 > **Notes Repository:** `https://github.com/ajay-waghmare/arrowbloom-notes.git` (`journal`)  
-> **Latest Updated:** 2026-11-25 (22:15 IST — Ajay locked Q1 multi-app Firebase architecture)
+> **Latest Updated:** 2026-12-03 (`23:44 IST` — **Verified Live: `12` testers opted in for `6` continuous days (`~8` days left to `Apply for production` ~Dec 11–12)**)
 
 ---
 
-## 1. Google Play Console Status (Verified Live Nov 25, 2026)
-* **Production Track:** `(no releases)` (`Inactive`) — **NOT published to production.** `Apply for production` disabled until Closed Testing gate clears.
+## 1. Google Play Console Status (`1.0.0 (4)` Closed Alpha · Verified Live Dec 3, 2026 `23:44 IST`)
+* **Production Track:** `(no releases)` (`Inactive`) — **NOT published to production.** `Apply for production` stays gated until the `14`-day continuous closed test finishes.
 * **Open Testing (Beta Track):** `(no releases)` (`Inactive`).
 * **Closed Testing (`Closed testing - Alpha`):**
-  - Release `1.0.0 (4)` (`vc4`): **`Available to testers on Google Play` / `Full rollout`** across `178 of 178` countries (live since Nov 25, 2026, 1:50 PM IST).
+  - Release `1.0.0 (4)` (`vc4`): **`completed`** (`play-status.js`, live across `178` countries).
   - Tester List: `"Block Bloom Testers"` (34 emails).
-  - **Currently Opted-In Testers:** **`9/12` testers opted-in** (**3 more needed** before the mandatory **14-day continuous clock** starts!).
+  - **Currently Opted-In Testers:** **`12` testers opted in for `6` continuous days** (*"Have at least 12 testers opted-in to your closed test"* marked completed; progressing toward `at least 14 days` → **`~8` days remaining, ~Dec 11–12 window**).
   - Opt-in URL: [`https://play.google.com/apps/testing/com.aweagle.arrowbloom`](https://play.google.com/apps/testing/com.aweagle.arrowbloom)
 * **Internal Testing Track:**
   - Release `1.0.0 (4)` (`vc4`): **`Available to internal testers` / `Full rollout`** (live Nov 25, 2026, 1:34 PM IST).
@@ -48,7 +48,7 @@
 ---
 
 ## 4. Path to Production & Immediate Next Steps
-1. **Unblock 14-Day Clock (`9/12` → `12/12`):** Share `https://play.google.com/apps/testing/com.aweagle.arrowbloom` with **3+ more testers** immediately.
+1. **Complete Remaining `~8` Continuous Days (`6/14` done as of Dec 3):** Keep Closed Alpha running smoothly through `~Dec 11–12` until the 14-day rule unlocks **`Apply for production`**.
 2. **Add Missing Store Media Before Production:** Add 7-inch & 10-inch tablet screenshots and promo video (short description + `ja-JP`/`ko-KR` mojibake + `ajay-waghmare.github.io` homepage are already fixed).
-3. **Await 14 Continuous Days (`12+` testers):** Then click `Apply for production` and answer Play Console questionnaire.
+3. **Apply for Production & Answer Questionnaire (~Dec 11–12):** Submit `1.0.0` for public release.
 4. **Post-`1.0.0` Approval (`1.1.0`):** Create dedicated `arrow-bloom` Firebase project under GA4 Account `409217568` + add AdMob app & updated Data Safety.
