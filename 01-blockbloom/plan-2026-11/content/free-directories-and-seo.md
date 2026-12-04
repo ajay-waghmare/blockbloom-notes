@@ -5,34 +5,20 @@
 
 ---
 
-## 1. Official Website Upgraded (Live at `ajay-waghmare.github.io`)
+## 1. Official Website Upgraded & Search Console Verified (`ajay-waghmare.github.io`)
 
 - **Game Landing Page:** `https://ajay-waghmare.github.io/blockbloom/` (`V1` `youtube-nocookie.com` gameplay trailer embed, `6` clean screenshot cards in WebP, OpenGraph/Twitter `1200x628` preview card, `MobileApplication` JSON-LD schema, tracked Play Store CTA).
-- **SEO Files Live:** `https://ajay-waghmare.github.io/robots.txt` + `https://ajay-waghmare.github.io/sitemap.xml`
-- **2-Minute Action for Ajay (`Google Search Console`):** Open `https://search.google.com/search-console`, add URL-prefix `https://ajay-waghmare.github.io/`, verify with the HTML file or DNS/GitHub method, and submit `sitemap.xml` so US/Tier-1 searches for `Block Bloom puzzle Android` index `/blockbloom/`.
+- **SEO Files Live:** `https://ajay-waghmare.github.io/robots.txt` + `https://ajay-waghmare.github.io/sitemap.xml` (`HTTP 200`, `application/xml`).
+- **Google Search Console (`https://search.google.com/search-console`):** **`Ownership verified`** via HTML meta tag (`1c32667`) and **`/sitemap.xml` submitted** (`Dec 4, 2026`). **1-click left for Ajay:** complete the reCAPTCHA on **`Request indexing`** for `https://ajay-waghmare.github.io/blockbloom/` in the open Search Console tab.
 
 ---
 
-## 2. YouTube Studio SEO & Clickable Links (`UCBZUj4KPehpaCozGzVB01eg`)
+## 2. YouTube Studio SEO & Comments (`UCBZUj4KPehpaCozGzVB01eg` — Tags, `Gaming` & `Public` Done)
 
-Studio audit on **Dec 3, 2026** confirmed all 3 Block Bloom uploads (`V1`, `V3`, `V4`) currently have empty `Tags (0/500)` and `0` pinned comments, `V4` is categorized under `People & Blogs` instead of `Gaming`, and YouTube requires a **one-time verification** before Description URLs become clickable.
+Completed on **Dec 4, 2026 (`V1` `ZBfd66vnZbQ`, `V3` `UEg1GvTD2mA`, `V4` `zcnXcQ5c_bM`):** added all `11` SEO tags (`230/500`), changed Category to **`Gaming`**, flipped **`V3` & `V4` (`Shorts`)** from `Unlisted` -> **`Public`**, and posted tracked Play Store comments (`v1_pin` / `v3_v4_pin`) on all `3`.
 
-1. **Enable External Link Clickability (1-Time Phone Verification):** In any video Details page in YouTube Studio, click the notice *"To make external links clickable, first complete a one-time verification."*
-2. **Paste Tags (`<= 500` chars) on `V1` (`ZBfd66vnZbQ`), `V3` (`UEg1GvTD2mA`), and `V4` (`zcnXcQ5c_bM`):**
-   ```text
-   block puzzle, block puzzle game android, offline puzzle game, 8x8 block puzzle, no wifi game, relaxing puzzle game, brain teaser android, free offline android game, block bloom, cozy puzzle game, daily challenge puzzle
-   ```
-3. **Fix Category on `V4` (`zcnXcQ5c_bM`):** Change Category from `People & Blogs` to **`Gaming`** (Game title: `Block Bloom` if prompted, or leave blank).
-4. **Add Tracked Pinned Comments (Replace bare description URL clicks):**
-   - **On `V1` (`ZBfd66vnZbQ` — Public):**
-     ```text
-     Play Block Bloom free on Android (works offline; contains ads + optional Remove Ads): https://play.google.com/store/apps/details?id=com.aweagle.blockbloom&referrer=utm_source%3Dyoutube%26utm_medium%3Dvideo%26utm_campaign%3Dv1_pin
-     ```
-   - **On `V3` (`UEg1GvTD2mA`) & `V4` (`zcnXcQ5c_bM`) once switched to `Public`:**
-     ```text
-     No timer, plays offline! Download free on Google Play (contains ads + optional Remove Ads): https://play.google.com/store/apps/details?id=com.aweagle.blockbloom&referrer=utm_source%3Dyoutube%26utm_medium%3Dshorts%26utm_campaign%3Dv3_v4_pin
-     ```
-5. **Shorts Cross-Post:** Upload the `9:16` files `V3_VerticalCombos_9x16_Ads.mp4` & `V4_VerticalOffline_9x16_Ads.mp4` (`BlockBloom/store/videos/`) to **Instagram Reels** and **TikTok** using captions in `clip-captions-week1.md` and bio link pointing to `https://ajay-waghmare.github.io/blockbloom/` (or `utm_source=reels`/`tiktok`).
+- **Remaining Human Verification (`~2 mins`, Ajay):** Complete YouTube's one-time **Advanced Features verification** (*6-sec selfie video* or *valid ID* under `"To make external links clickable, first complete a one-time verification"`), then click **`⋮ -> Pin`** on our 3 already-posted comments.
+- **Shorts Cross-Post:** Upload `V3_VerticalCombos_9x16_Ads.mp4` & `V4_VerticalOffline_9x16_Ads.mp4` (`BlockBloom/store/videos/`) to **Instagram Reels** and **TikTok** using captions in `clip-captions-week1.md` and bio link pointing to `https://ajay-waghmare.github.io/blockbloom/`.
 
 ---
 
