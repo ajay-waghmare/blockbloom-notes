@@ -5,11 +5,14 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-12-03 (`23:50 IST` — **Pre-Midnight Live Audit Complete (`Dec 3` GA4 `15u/₹4.72`, `vc46-verify no FAIL`, `0` unanswered Play reviews, Play Submission `#73` `13` locales `Ready to publish`, `P8 = ₹1,311.47`, `BlockBloom-Tier1-EN` `Paused`, Arrow Bloom `12` testers `6/14` continuous days!):** [`journal/2026-12-03.md`](../journal/2026-12-03.md))
+> **Latest Updated:** 2026-12-04 (`08:56 IST` — **`₹3,000` UPI Top-Up Added for `Stage 0` (`~₹4,311.47` Expected Wallet; `1.20.2` Confirmed Live & Ready) — Awaiting `BlockBloom-Tier1-EN` Enable + Play `#73` Publish:** [`journal/2026-12-04.md`](../journal/2026-12-04.md))
 
 ---
 
-## 0. ➡ Current Status (`vc48` `100%` Published on `main` · Website/Play Non-US ASO/Organic Kit Live · `release/vc49` Staged Off `main` · `BlockBloom-Tier1-EN` Ready `US` Only `Paused`)
+## 0. ➡ Current Status (`₹3,000` Added `Dec 4 08:55 IST` · `1.20.2 (48)` `100%` Live · Ready to Enable `BlockBloom-Tier1-EN`)
+* **`Stage 0` Launch Day (`2026-12-04 08:56 IST`, [`journal/2026-12-04.md`](../journal/2026-12-04.md)):**
+  * **Google Ads (`684-480-0945`):** `08:49 IST` Billing Summary showed `₹1,311.47`; Ajay added **`₹3,000`** (`08:55 IST`, expected wallet **`~₹4,311.47`** ≈ `₹3,654` ex-`18%`-GST). Because wallet exceeds `₹2,800` + GST (`₹3,304`), enforce explicit `7`-day/`₹2,800` pause check on `Dec 10–11` (`~₹854` carries to Stage 1 if passed). `App-1` stays **`Paused`**.
+  * **Telemetry (`08:48 IST`):** `Dec 3` final = `25` humans, `4` new, `43` sess, `426.0` mins, `₹6.44`; `Dec 4` AM = `6` humans, `₹11.80`; `v1.20.2` = `5` humans / **`0` crashes** (`0` unanswered Play reviews; `release/vc49` staged off `main`, not needed for Stage 0).
 * **Organic Growth & Virality Sprint (`2026-12-03 09:02–09:46 IST`, [`journal/2026-12-03.md`](../journal/2026-12-03.md)):**
   * **Website (`ajay-waghmare.github.io`, `f27c382` live):** Upgraded `/` & `/blockbloom/` with `V1` `youtube-nocookie` embed (`ZBfd66vnZbQ`), `6` clean WebP screenshots (`16–31 KB`), compressed `1200x628` `og-card.jpg`, OG/Twitter meta tags, `MobileApplication` JSON-LD, `robots.txt`, and `sitemap.xml`.
   * **Play Non-US ASO (`androidpublisher v3`, `edit 07187830402982375076` `HTTP 200`):** Attached `V1` (`ZBfd66vnZbQ`) to all `12` non-English locales (`ja-JP, es-419, es-ES, uk, id, pt-BR, ar, zh-TW, vi, tr-TR, ko-KR, de-DE`) + added **`fr-FR`** (`Block Bloom : Jeu de blocs`, `+ V1`) without touching `en-US`, `Tier1-EN`, or `1.20.2 (48)`; verified `14/14` locales read back cleanly. Held **`E3` Icon Test** (`Variant 1` `235` vs `Current` `191`, `+23.0%`, `More data needed`).
