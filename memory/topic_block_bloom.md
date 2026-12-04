@@ -5,14 +5,15 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-12-04 (`08:56 IST` — **`₹3,000` UPI Top-Up Added for `Stage 0` (`~₹4,311.47` Expected Wallet; `1.20.2` Confirmed Live & Ready) — Awaiting `BlockBloom-Tier1-EN` Enable + Play `#73` Publish:** [`journal/2026-12-04.md`](../journal/2026-12-04.md))
+> **Latest Updated:** 2026-12-04 (`09:14 IST` — **STAGE 0 LIVE! `BlockBloom-Tier1-EN` Enabled (`Eligible`, US-only `₹400/day`), Balance Verified `₹4,311.47` (`Prepay`), & Play Submission `#73` (`13` Non-US Locale Videos + `fr-FR`) `Published`:** [`journal/2026-12-04.md`](../journal/2026-12-04.md))
 
 ---
 
-## 0. ➡ Current Status (`₹3,000` Added `Dec 4 08:55 IST` · `1.20.2 (48)` `100%` Live · Ready to Enable `BlockBloom-Tier1-EN`)
-* **`Stage 0` Launch Day (`2026-12-04 08:56 IST`, [`journal/2026-12-04.md`](../journal/2026-12-04.md)):**
-  * **Google Ads (`684-480-0945`):** `08:49 IST` Billing Summary showed `₹1,311.47`; Ajay added **`₹3,000`** (`08:55 IST`, expected wallet **`~₹4,311.47`** ≈ `₹3,654` ex-`18%`-GST). Because wallet exceeds `₹2,800` + GST (`₹3,304`), enforce explicit `7`-day/`₹2,800` pause check on `Dec 10–11` (`~₹854` carries to Stage 1 if passed). `App-1` stays **`Paused`**.
-  * **Telemetry (`08:48 IST`):** `Dec 3` final = `25` humans, `4` new, `43` sess, `426.0` mins, `₹6.44`; `Dec 4` AM = `6` humans, `₹11.80`; `v1.20.2` = `5` humans / **`0` crashes** (`0` unanswered Play reviews; `release/vc49` staged off `main`, not needed for Stage 0).
+## 0. ➡ Current Status (`STAGE 0 LIVE` (`BlockBloom-Tier1-EN` `Eligible`) · `₹4,311.47` Wallet · `1.20.2 (48)` + `Submission #73` `Published`)
+* **`Stage 0` Launch Day (`2026-12-04 09:14 IST`, [`journal/2026-12-04.md`](../journal/2026-12-04.md)):**
+  * **Google Ads (`684-480-0945` — Verified Post-Reload):** Verified **`₹4,311.47`** available balance (`Prepay`, `₹1,311.47` + `₹3,000.00` manual UPI QR payment, auto top-up OFF; `~₹3,654` ex-`18%`-GST). Enabled **`BlockBloom-Tier1-EN`** (`Eligible`, `₹400/day`, **`United States (country)`** ONLY, `Presence`, `Ad group 1` `Enabled`/`Eligible`, `tCPI ₹25.00`, `Ad strength: Good` `5/5 H, 4/20 I, 5/5 D, 6/20 V`); verified **`App-1` `Paused`** (`₹200/day`). Enforce manual `Stage 0` review/pause on **`Dec 10–11`** at `₹2,800` spend (`~₹854` carries into Stage 1 if passed; rule **`62893350` `CPI > ₹45` 3d** active).
+  * **Play Console (`Submission #73` Published `Dec 4, 2026`):** Published `13` non-English listing changes (`fr-FR` new + `12` localized `V1` videos); `Changes ready to publish = 0`, `Changes in review = 0`, `1.20.2 (48)` + `en-US` + `Tier1-EN` `Live`.
+  * **Telemetry (`08:48 IST`):** `Dec 3` final = `25` humans, `4` new, `43` sess, `426.0` mins, `₹6.44`; `Dec 4` AM = `6` humans, `₹11.80`; `v1.20.2` = `5` humans / **`0` crashes** (`0` unanswered Play reviews; `release/vc49` staged off `main`, held past Stage 0 Day 1).
 * **Organic Growth & Virality Sprint (`2026-12-03 09:02–09:46 IST`, [`journal/2026-12-03.md`](../journal/2026-12-03.md)):**
   * **Website (`ajay-waghmare.github.io`, `f27c382` live):** Upgraded `/` & `/blockbloom/` with `V1` `youtube-nocookie` embed (`ZBfd66vnZbQ`), `6` clean WebP screenshots (`16–31 KB`), compressed `1200x628` `og-card.jpg`, OG/Twitter meta tags, `MobileApplication` JSON-LD, `robots.txt`, and `sitemap.xml`.
   * **Play Non-US ASO (`androidpublisher v3`, `edit 07187830402982375076` `HTTP 200`):** Attached `V1` (`ZBfd66vnZbQ`) to all `12` non-English locales (`ja-JP, es-419, es-ES, uk, id, pt-BR, ar, zh-TW, vi, tr-TR, ko-KR, de-DE`) + added **`fr-FR`** (`Block Bloom : Jeu de blocs`, `+ V1`) without touching `en-US`, `Tier1-EN`, or `1.20.2 (48)`; verified `14/14` locales read back cleanly. Held **`E3` Icon Test** (`Variant 1` `235` vs `Current` `191`, `+23.0%`, `More data needed`).
