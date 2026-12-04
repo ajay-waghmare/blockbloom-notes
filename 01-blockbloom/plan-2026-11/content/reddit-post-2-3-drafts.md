@@ -4,24 +4,10 @@
 
 ---
 
-## Reddit Post #2 — `r/IndieGaming` (Thu, Dec 3, 2026)
+## Reddit Post #2 — `r/IndieGaming` (✅ PUBLISHED `Fri Dec 4, 2026` — `14`-Day Cooldown Until `Dec 18`)
 
-* **Flair / Tag:** Check `r/IndieGaming` Dev/Feedback flair on Dec 3 (`Self-promotion` limits apply — check exact rule before submitting).
-* **Title:**
-  ```
-  I made a calm block puzzle on my own. What would make you come back to it tomorrow?
-  ```
-* **Body:**
-  ```
-  Solo dev here. Block Bloom is an 8x8 block puzzle with no timer. I tried to make it calm: soft music, glowing themes, no rush.
-
-  I know block puzzles are everywhere. My question is about the habit side: a daily challenge, a 7-day streak ladder with a one-time shield, and seasonal events now and then. Does that bring you back, or does it feel like pressure?
-
-  It is free, with ads and an optional Remove Ads purchase. Play Store link (only if rules allow; otherwise move to first comment):
-  https://play.google.com/store/apps/details?id=com.aweagle.blockbloom&referrer=utm_source%3Dreddit%26utm_medium%3Dsocial%26utm_campaign%3Dindiegaming_dec03
-
-  Happy to hear what you would change.
-  ```
+* **Live Post:** `https://www.reddit.com/r/IndieGaming/comments/1ycexg3/im_a_solo_dev_building_block_bloom_a_notimer_8x8/` (`0:13` native `V1` MP4 `BlockBloom_V1_HeroCombos_16x9_O3_P4.mp4`, compliant Rule 6 AI & ad/IAP disclosures, tracked `utm_campaign=indiegaming_dec04` Play link + `ajay-waghmare.github.io/blockbloom/` in OP first comment `comment/19tljh2ct6yxt/`).
+* **Account Hygiene Reminder (`u/Spirited-Air-916`):** Keep engaging honestly in replies on this thread and leave genuine comments on other indie games in `r/IndieGaming` / `r/AndroidGaming` to stay healthy under the 10% self-promotion ratio & Rule 1 posting history before Dec 14/18!
 
 ---
 
