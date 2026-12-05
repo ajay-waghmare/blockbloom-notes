@@ -5,13 +5,13 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-12-05 (`10:16 IST` — **`vc49 (1.20.3)` Staged (`internal 100%`, `production 20%` retaining `48` `80%`) · RC `v12` (`review_min_days=5`) · Review & Notification Fixes + Stage 0 `tCPI ₹32.00` (`1` US Install `₹20.36`):** [`journal/2026-12-05.md`](../journal/2026-12-05.md))
+> **Latest Updated:** 2026-12-05 (`10:30 IST` — **Global FCM Push `6373682248527204333` (`Active`) + `vc49 (1.20.3)` Staged (`internal 100%`, `production 20%`) · RC `v12` (`review_min_days=5`) + Stage 0 `tCPI ₹32.00` (`1` US Install `₹20.36`):** [`journal/2026-12-05.md`](../journal/2026-12-05.md))
 
 ---
 
-## 0. ➡ Current Status (`STAGE 0 DAY 2` + `vc49` AT `20%` PROD: Review & Notification Fixes Live in Rollout · `₹4,287.46` Wallet)
-* **`Sat Dec 5, 10:16 IST` `vc49 (1.20.3)` Review & Notification Release + Firebase Audit ([`journal/2026-12-05.md`](../journal/2026-12-05.md)):**
-  * **Firebase (`Config v12` + `Messaging` + `Crashlytics`):** Updated **`review_min_days` `14 -> 5`** (`v12`, `E1` untouched); audited `Autumn Bloom Challenge is here` (`4` sends / `1` received [`US 1.19.0`] / `0` opens — why Ajay in India got `0` FCM pushes) & Crashlytics `1.20.2 (48)` **`100%`/`100%`** (`0` issues).
+## 0. ➡ Current Status (`STAGE 0 DAY 2` + `vc49` `20%` PROD + GLOBAL FCM LIVE: Review/Notification Fixes Live · `₹4,287.46` Wallet)
+* **`Sat Dec 5, 10:30 IST` Global FCM Push (`6373682248527204333`) + `vc49 (1.20.3)` Review & Notification Release ([`journal/2026-12-05.md`](../journal/2026-12-05.md)):**
+  * **Firebase (`Config v12` + `Messaging` + `Crashlytics`):** Published global **`New Challenges Are Waiting! 🧩`** push (`Dec 5 Challenges Live Global`, **`ID 6373682248527204333`**, `Active` `Dec 5 10:28:35 AM IST`, all `com.aweagle.blockbloom` Android installs globally — `Send now`). Also updated **`review_min_days` `14 -> 5`** (`v12`, `E1` untouched); audited `Autumn Bloom Challenge is here` (`4` sends / `1` received [`US 1.19.0`] / `0` opens — why Ajay in India got `0` FCM pushes) & Crashlytics `1.20.2 (48)` **`100%`/`100%`** (`0` issues).
   * **Review & Written-Comment Boost (`release/vc49` `1.20.3`):** Added Day-`1+` `RETURNING_MILESTONE` (`games>=5, score>=200`), moved neutral `"Write a Review"` Home card above fold (`session>=2`, `5` shows / `3d` gap, `7` locales), added `LevelResultDialog` review button, and `45d` tap cooldown (`markRated`).
   * **Notification Reliability Fixes:** Shared `NotificationChannels.ensureAll()` (`"winback"` + `"news"`) at `BlockBloomApp.onCreate()`; upgraded `planStreakWinback` (`DAILY_CHALLENGE` for freeze-shielded / played-unclaimed players); added `WinBackBootReceiver` (`BOOT_COMPLETED` + `MY_PACKAGE_REPLACED`) + persisted mode/variant; `Settings` surfaces blocked Android notifications & immediately schedules on toggle.
   * **Gate 1/2/3 Proof:** `41` suites / `264` tests (`0` failures/skipped), `lintVitalRelease`, `15,254,368` B signed AAB (`jar verified`, `0 .so`, R8 keeps & merged manifest `vc=49` verified); Play **`internal 100%` (`COMPLETED`, `edit 14442064913964117407`)** & **`production 20%` (`INPROGRESS`, `edit 00194357870435386698`, `48` `COMPLETED` `80%`)**; `release/vc49` stays unmerged until `100%`.
