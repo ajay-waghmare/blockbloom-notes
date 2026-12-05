@@ -5,11 +5,15 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-12-04 (`22:22 IST` — **Stage 0 Day-1 Evening Check (`13h` Live): `5` US Impressions / `0` Clicks / `₹0.00` Spend (`Eligible (Learning)`, `₹4,311.47` Intact) · GA4 `14` DAU (`0` US New, `1.20.2` `9u / 0` Crashes, `vc46-verify no FAIL`):** [`journal/2026-12-04.md`](../journal/2026-12-04.md))
+> **Latest Updated:** 2026-12-05 (`08:20 IST` — **3-Day App Analytics (`Dec 2–4`: `47` DAU, `6` New, `₹120.63` / `Dec 3–5 AM`: `32` DAU, `₹25.25`; **`0` Tier-1 New Installs Yet** · `vc46-verify 1.20.2` `no FAIL` `11u`, `0` Crashes):** [`journal/2026-12-05.md`](../journal/2026-12-05.md))
 
 ---
 
-## 0. ➡ Current Status (`STAGE 0 DAY 1 EVENING`: `5` US Impr / `₹0.00` Spend · `₹4,311.47` Wallet · `vc46-verify no FAIL` (`9u`, `0` Crashes))
+## 0. ➡ Current Status (`STAGE 0 DAY 2 AM`: `Dec 2–4` `₹120.63` / `0` Tier-1 Paid Installs Yet · `1.20.2` `11u / 0` Crashes)
+* **`Sat Dec 5, 08:20 IST` 3-Day App Telemetry ([`journal/2026-12-05.md`](../journal/2026-12-05.md), Humans Only):**
+  * **3 Completed Days (`Dec 2–4`):** `47` unique DAU (`28` -> `25` -> `17`), `6` new installs (`1` -> `4` -> `1`; `0` Tier-1), `123` sess, `1,034.3m`, **`₹120.63` (`$1.31`) GA4 Ad** / Est. AdMob `₹138.73` (`₹46.24/day`; Tier-1 returning `2u = ₹106.01` = `87.9%`).
+  * **Rolling 3 Dates (`Dec 3–5 08:18 IST`):** `32` unique DAU, `5` new, `86` sess, `775.3m`, **`₹25.25`** (`Dec 3 = ₹6.44`, `Dec 4 = ₹18.17` [`US ₹11.67`, `KR ₹4.44`, `DK ₹1.37`], `Dec 5 AM = 5 DAU / 0 new / ₹0.63`).
+  * **Health & Reviews:** `vc46-verify 1.20.2` = **`no FAIL`** (`11u`, `0/11` `app_exception`, `Reminders: 18 sched / 3 shown`), `0` unanswered Play reviews, `0` Tier-1 new installs ahead of `09:00 IST` Google Ads check (`tCPI ₹25 -> ₹30–₹32` if flat).
 * **`Stage 0` Day-1 Evening (`2026-12-04 22:22 IST`, [`journal/2026-12-04.md`](../journal/2026-12-04.md)):**
   * **Google Ads (`684-480-0945` — `13h` Live, Read-Only Verified):** `BlockBloom-Tier1-EN` (`Enabled`, **`Eligible (Learning)`**, `₹400/day`, `United States` ONLY, `Target CPA ₹25.00`, `Ad strength Good`, `0` policy issues) served **`5` US impressions (`3` -> `5`), `0` clicks, `₹0.00` spend, `0` installs**; `App-1` `Paused`; balance untouched **`₹4,311.47`**. Nov baseline proof (`Nov 16–30`, `Avg. tCPI ₹29.90`) got `19` US installs (`54` clicks / `401` impr = `₹21.59` US CPI, `₹7.60` CPC); Watch US Friday evening (`22:30–09:30 IST`) and if `< ₹50` spend by **`Sat Dec 5, 09:00 IST`**, bump `tCPI ₹25 -> ₹30–₹32`.
   * **Telemetry (`22:05 IST`, Humans Only):** `Dec 4` = `14` DAU, `1` new (`ZA`), `22` sess, `187.4` mins, `₹17.31` GA4 Ad (`SM-S928U` US returning `₹11.7`); `vc46-verify 1.20.2`: **`no FAIL`** (`9` users, `0/9` crashes, **`Reminders: shown = PASS`**). (`Dec 3` final = `25` DAU, `4` new, `43` sess, `₹6.44`.)
