@@ -5,10 +5,10 @@
 > **Package Name:** `com.aweagle.arrowbloom`  
 > **Play Console App ID:** `4972007048514376994`  
 > **Play Console Dashboard:** `https://play.google.com/console/u/0/developers/8701670281323658688/app/4972007048514376994/app-dashboard`  
-> **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (`release/2026-10-20-line-arrows` frozen for `1.0.0 vc4` Closed Alpha · **`feat/v1.1-engagement-upgrade`** active for `v1.1` engagement sprint)  
+> **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (`release/2026-10-20-line-arrows` frozen for `1.0.0 vc4` Closed Alpha · **`feat/v1.1-engagement-upgrade`** `1.1.0 vc5` coded & verified)  
 > **Notes Repository:** `https://github.com/ajay-waghmare/arrowbloom-notes.git` (`journal`)  
 > **Master `v1.1` Engagement Plan:** [`arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md`](../../arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md)  
-> **Latest Updated:** 2026-12-05 (`14:40 IST` — **`v1.1` World-Class Engagement Sprint Started on `feat/v1.1-engagement-upgrade` (`vc4` Closed Alpha untouched at ~`8/14` continuous days -> `~Dec 11–12`)**)
+> **Latest Updated:** 2026-12-05 (`15:03 IST` — **`1.1.0 (vc5)` Built & Verified on `feat/v1.1-engagement-upgrade` (`2,000+` Levels, Multiple Ad Revives, Full Hub + AdMob/Billing/Firebase; `60/60` tests, `14.39 MB` R8 AAB, `0 .so`), Ready After `1.0.0 vc4` Clears Closed Alpha `~Dec 11–12`**)
 
 ---
 
@@ -48,9 +48,11 @@
 
 ---
 
-## 4. Path to Production & Immediate Next Steps (`Updated Dec 5, 2026`)
-1. **Protect `1.0.0 vc4` Through `14`-Day Closed Alpha (`~8/14` days done by Dec 5 -> `~Dec 11–12`):** Keep `release/2026-10-20-line-arrows` (`vc4`, offline/`VIBRATE`-only) **untouched**; never add `INTERNET`/ads/Firebase to `Closed testing - Alpha` before `Apply for production` clears.
-2. **Add Missing Store Media Before `Apply for production` (~Dec 11–12):** Capture `7"` & `10"` tablet screenshots (`tools/store-screenshots.js`) and promo video for `1.0.0` (short desc, `ja-JP`/`ko-KR`, & `ajay-waghmare.github.io` are already clean).
-3. **Build `v1.1` Engagement Overhaul Now on `feat/v1.1-engagement-upgrade` (`06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md`):**
-   - **Waves 1–3 (Offline-Safe Now):** `5`-tab Aurora Nav (`Home`, `Gardens`, `Calendar`, `Quests`, `Themes`), Living Gardens + Star Chests (`15/30/50★`), Monthly `DailyBloom` Calendar + replay, `FirstSession` guided 3-tap Minute-0 hook, Harmonic Combo Cascading Petals, Daily Quests, Achievements, Cosmetics & Share Card v2.
-   - **Waves 4–5 (Unlocked Post-`1.0.0` Prod Approval):** Dedicated **`arrow-bloom`** Firebase under GA4 Account **`409217568`**, Day-1 `vc49`-grade Reviews + `BootReceiver` Reminders, **Rewarded-first** AdMob (`Mintegral`/`Meta`/`AdMob` Bidding + `game_start` preload), & Play Billing IAP (`Remove Ads` / Bundles).
+## 4. Path to Production & Immediate Next Steps (`Updated Dec 5, 2026 · 15:03 IST`)
+1. **Protect `1.0.0 vc4` Through `14`-Day Closed Alpha (`~8/14` days done by Dec 5 -> `~Dec 11–12`):** Keep `release/2026-10-20-line-arrows` (`vc4`, offline/`VIBRATE`-only) **untouched** until `Apply for production` passes.
+2. **Add Missing Store Media Before `Apply for production` (~Dec 11–12):** Capture `7"` & `10"` tablet screenshots (`tools/store-screenshots.js`) and promo video for `1.0.0`.
+3. **`1.1.0 (vc5)` Code & Integrations COMPLETED & Gate-1/2 Verified (`feat/v1.1-engagement-upgrade`):**
+   - **2,000+ Levels & Toughness Progression:** `101` Gardens (`1..2,000` + Endless), `12` `Palettes`, `8` `BoardShape`s (+`LOTUS`/`CROWN`/`BUTTERFLY`), `Master`/`Grandmaster` depth tiers, `maxLength 3->18`, `inwardBias 0.60->0.92`, `cols <= 15`, async generation + next-level prefetch.
+   - **Engagement + Multiple Chances (`Rewarded`-First):** Up to `3×` Rewarded Revives (`+2 Hearts` each via Ad or `150` Coins), Out-of-Hints Video Offer (`+2` Hints), `2×` Win Coins, Hourly Lucky Chest, Daily Quests, `14` Achievements (to L2,000), `6` Arrow Ink Styles, `15/30/50/80/100★` Star Chests, 5-Tab Nav (`Home/Gardens/Calendar/Quests/Shop`), & Monthly Daily Calendar.
+   - **SDK Integrations & Proof:** `AdMob 23.2.0` (`game_start` preload + `Vungle/Mintegral/Meta` 16KB-clean adapters), `PlayBilling 8.0.0`, `Firebase 33.7.0` (`google-services.json`-guarded + `TestLab`), `ReviewPrompter` (`min_days=5`), `WinBackBootReceiver` + `BloomMessagingService`, `PlayInAppUpdateHost`. **`60/60` tests (+1 env-gated skip), `lintVitalRelease`, `14,393,576` B AAB, `0 .so` 16 KB, R8 adapter/receiver keeps verified.**
+4. **Post-`1.0.0` Prod Launch Steps for `1.1.0`:** Create `arrow-bloom` Firebase (`409217568`) + `google-services.json`, swap sample AdMob IDs for live `pub-1693732810683011` units + `Mintegral`/`Meta` Mediation, configure Play Console IAP & updated Data Safety / `arrow-bloom-privacy.html`, sign & ship!
