@@ -5,23 +5,23 @@
 > **Package Name:** `com.aweagle.arrowbloom`  
 > **Play Console App ID:** `4972007048514376994`  
 > **Play Console Dashboard:** `https://play.google.com/console/u/0/developers/8701670281323658688/app/4972007048514376994/app-dashboard`  
-> **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (`release/2026-10-20-line-arrows` frozen for `1.0.0 vc4` Closed Alpha · **`feat/v1.1-engagement-upgrade`** `1.1.0 vc5` coded & verified)  
+> **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (**`release/2026-10-20-line-arrows`** `1.0.1 vc5` offline-safe LIVE on `internal` + `alpha` · **`feat/v1.1-engagement-upgrade`** `b5c3f7f` full-SDK codebase ready for `1.1.0 vc6+`)  
 > **Notes Repository:** `https://github.com/ajay-waghmare/arrowbloom-notes.git` (`journal`)  
 > **Master `v1.1` Engagement Plan:** [`arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md`](../../arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md)  
-> **Latest Updated:** 2026-12-05 (`15:50 IST` — **Play Console Live Verified `7/14` Continuous Closed Alpha Days (`~Dec 12` Prod Unlock) + `1.1.0 vc5` Coded & Gate-1/2 Verified on `feat/v1.1-engagement-upgrade`**)
+> **Latest Updated:** 2026-12-05 (`16:25 IST` — **`1.0.1 (5)` Offline-Safe `2,000+`-Level Update Rolled Out `completed` to `internal` & `Closed testing - Alpha` (`edit 05820066935131908454`)** + Full-SDK `1.1.0` Ready for `vc6+` Post-`~Dec 12`)
 
 ---
 
-## 1. Google Play Console Status (`1.0.0 (4)` Closed Alpha · Verified Live Dec 5, 2026 `15:50 IST`)
-* **Production Track:** `(no releases)` (`Inactive`) — **NOT published to production.** `Apply for production` disabled (`7/14` days complete).
+## 1. Google Play Console Status (`1.0.1 (5)` Rolled Out Dec 5, 2026 `16:25 IST`)
+* **Production Track:** `(no releases)` (`Inactive`) — **NOT published to production.** `Apply for production` disabled (`7/14` continuous Closed Alpha days complete -> unlocks `~Dec 12`).
 * **Open Testing (Beta Track):** `(no releases)` (`Inactive`).
 * **Closed Testing (`Closed testing - Alpha`):**
-  - Release `1.0.0 (4)` (`vc4`): **`completed`** (`Available to testers on Google Play` / `Full rollout`, `178` countries, `85.71%` install base).
-  - Tester List: `"Block Bloom Testers"` (35 emails checked).
+  - Release **`1.0.1 (5)` (`vc5`, `sha256=23055a05acb87727...`)**: **`completed`** (`edit 05820066935131908454`, `1` `en-US` release note; upgraded cleanly from `1.0.0 (4)` per Ajay **Option B** with **`VIBRATE`-only offline manifest** so `App content: No data/No ads` stays 100% intact!).
+  - Tester List: `"Block Bloom Testers"` (`35` checked; `"Owner QA"` `1` unchecked on Alpha).
   - **Currently Opted-In Testers:** **`12` testers opted in for `7` continuous days** (`final_step_100.png`: `12/12` opted in complete, `7/14` continuous days -> **`~Dec 12` unlock**).
   - Opt-in URL: [`https://play.google.com/apps/testing/com.aweagle.arrowbloom`](https://play.google.com/apps/testing/com.aweagle.arrowbloom)
 * **Internal Testing Track:**
-  - Release `1.0.0 (4)` (`vc4`): **`Available to internal testers` / `Full rollout`** (live Nov 25, 2026, 1:34 PM IST).
+  - Release **`1.0.1 (5)` (`vc5`)**: **`completed`** (`edit 05820066935131908454`, live immediately for internal testers).
   - Internal Opt-in URL: [`https://play.google.com/apps/internaltest/4701488149397707358`](https://play.google.com/apps/internaltest/4701488149397707358)
 * **App Content, Vitals & Integrity (`Dec 5` Verified):**
   - `Managed publishing`: **Off**; `Policy status`: **No issues found**; `App content`: `10/10` complete (`No data collected / No ads / No AD_ID`).
@@ -49,11 +49,9 @@
 
 ---
 
-## 4. Path to Production & Immediate Next Steps (`Updated Dec 5, 2026 · 15:03 IST`)
-1. **Protect `1.0.0 vc4` Through `14`-Day Closed Alpha (`~8/14` days done by Dec 5 -> `~Dec 11–12`):** Keep `release/2026-10-20-line-arrows` (`vc4`, offline/`VIBRATE`-only) **untouched** until `Apply for production` passes.
-2. **Add Missing Store Media Before `Apply for production` (~Dec 11–12):** Capture `7"` & `10"` tablet screenshots (`tools/store-screenshots.js`) and promo video for `1.0.0`.
-3. **`1.1.0 (vc5)` Code & Integrations COMPLETED & Gate-1/2 Verified (`feat/v1.1-engagement-upgrade`):**
-   - **2,000+ Levels & Toughness Progression:** `101` Gardens (`1..2,000` + Endless), `12` `Palettes`, `8` `BoardShape`s (+`LOTUS`/`CROWN`/`BUTTERFLY`), `Master`/`Grandmaster` depth tiers, `maxLength 3->18`, `inwardBias 0.60->0.92`, `cols <= 15`, async generation + next-level prefetch.
-   - **Engagement + Multiple Chances (`Rewarded`-First):** Up to `3×` Rewarded Revives (`+2 Hearts` each via Ad or `150` Coins), Out-of-Hints Video Offer (`+2` Hints), `2×` Win Coins, Hourly Lucky Chest, Daily Quests, `14` Achievements (to L2,000), `6` Arrow Ink Styles, `15/30/50/80/100★` Star Chests, 5-Tab Nav (`Home/Gardens/Calendar/Quests/Shop`), & Monthly Daily Calendar.
-   - **SDK Integrations & Proof:** `AdMob 23.2.0` (`game_start` preload + `Vungle/Mintegral/Meta` 16KB-clean adapters), `PlayBilling 8.0.0`, `Firebase 33.7.0` (`google-services.json`-guarded + `TestLab`), `ReviewPrompter` (`min_days=5`), `WinBackBootReceiver` + `BloomMessagingService`, `PlayInAppUpdateHost`. **`60/60` tests (+1 env-gated skip), `lintVitalRelease`, `14,393,576` B AAB, `0 .so` 16 KB, R8 adapter/receiver keeps verified.**
-4. **Post-`1.0.0` Prod Launch Steps for `1.1.0`:** Create `arrow-bloom` Firebase (`409217568`) + `google-services.json`, swap sample AdMob IDs for live `pub-1693732810683011` units + `Mintegral`/`Meta` Mediation, configure Play Console IAP & updated Data Safety / `arrow-bloom-privacy.html`, sign & ship!
+## 4. Path to Production & Immediate Next Steps (`Updated Dec 5, 2026 · 16:25 IST`)
+1. **Monitor `1.0.1 (5)` (`release/2026-10-20-line-arrows`) Through `~Dec 12` Closed Alpha Unlock:** `1.0.1 (5)` (`2,000+` levels, `101` Gardens, `5`-tab hub, Star/Lucky chests, Quests, `14` Achievements, `6` Styles, `VIBRATE`-only offline, `0 .so` 16 KB, `2,362,892` B AAB, `60/60` tests + `1` dev skip) is now `completed` on `internal` + `alpha` (subject to Google's quick closed-track review while keeping `7/14` days running!).
+2. **Add Missing Store Media Before `Apply for production` (~Dec 12):** Capture `7"` & `10"` tablet screenshots (`tools/store-screenshots.js`) and `13s` promo video (`en-US` + key locales).
+3. **Full Monetized `1.1.0 (vc6+)` Code & Integrations (`feat/v1.1-engagement-upgrade` `b5c3f7f` — note `vc6+` required since `1.0.1` took `vc5`):**
+   - Already coded & Gate-1/2 verified: `AdMob 23.2.0` (`game_start` preload + `Vungle/Mintegral/Meta`), `PlayBilling 8.0.0`, `Firebase 33.7.0`, `ReviewPrompter` (`min_days=5`), `WinBackBootReceiver` + `BloomMessagingService`, `PlayInAppUpdateHost` (`14,393,576` B AAB, `60/60` tests + `1` env-gated skip).
+4. **Post-`~Dec 12` Prod Launch Steps for `1.1.0 (vc6+)`:** Bump `versionCode >= 6`, create `arrow-bloom` Firebase (`409217568`) + `google-services.json`, swap sample AdMob IDs for live `pub-1693732810683011` units + `Mintegral`/`Meta` Mediation, complete `6`-locale translations & `REMINDER_OPENED`/`InstallReferrer`, configure Play Console IAP & updated Data Safety / `arrow-bloom-privacy.html`, sign & ship!
