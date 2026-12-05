@@ -5,11 +5,16 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-12-05 (`08:37 IST` — **Stage 0 `tCPI ₹25 -> ₹32.00` + First US Install (`1.00`, `₹20.36`) · `₹4,287.46` Wallet · `Dec 2–4` `47` DAU / `₹120.63` · `1.20.2` `11u / 0` Crashes:** [`journal/2026-12-05.md`](../journal/2026-12-05.md))
+> **Latest Updated:** 2026-12-05 (`10:16 IST` — **`vc49 (1.20.3)` Staged (`internal 100%`, `production 20%` retaining `48` `80%`) · RC `v12` (`review_min_days=5`) · Review & Notification Fixes + Stage 0 `tCPI ₹32.00` (`1` US Install `₹20.36`):** [`journal/2026-12-05.md`](../journal/2026-12-05.md))
 
 ---
 
-## 0. ➡ Current Status (`STAGE 0 DAY 2 AM`: `tCPI ₹32.00` Live · First US Install `₹20.36` · `₹4,287.46` Wallet · `0` Crashes)
+## 0. ➡ Current Status (`STAGE 0 DAY 2` + `vc49` AT `20%` PROD: Review & Notification Fixes Live in Rollout · `₹4,287.46` Wallet)
+* **`Sat Dec 5, 10:16 IST` `vc49 (1.20.3)` Review & Notification Release + Firebase Audit ([`journal/2026-12-05.md`](../journal/2026-12-05.md)):**
+  * **Firebase (`Config v12` + `Messaging` + `Crashlytics`):** Updated **`review_min_days` `14 -> 5`** (`v12`, `E1` untouched); audited `Autumn Bloom Challenge is here` (`4` sends / `1` received [`US 1.19.0`] / `0` opens — why Ajay in India got `0` FCM pushes) & Crashlytics `1.20.2 (48)` **`100%`/`100%`** (`0` issues).
+  * **Review & Written-Comment Boost (`release/vc49` `1.20.3`):** Added Day-`1+` `RETURNING_MILESTONE` (`games>=5, score>=200`), moved neutral `"Write a Review"` Home card above fold (`session>=2`, `5` shows / `3d` gap, `7` locales), added `LevelResultDialog` review button, and `45d` tap cooldown (`markRated`).
+  * **Notification Reliability Fixes:** Shared `NotificationChannels.ensureAll()` (`"winback"` + `"news"`) at `BlockBloomApp.onCreate()`; upgraded `planStreakWinback` (`DAILY_CHALLENGE` for freeze-shielded / played-unclaimed players); added `WinBackBootReceiver` (`BOOT_COMPLETED` + `MY_PACKAGE_REPLACED`) + persisted mode/variant; `Settings` surfaces blocked Android notifications & immediately schedules on toggle.
+  * **Gate 1/2/3 Proof:** `41` suites / `264` tests (`0` failures/skipped), `lintVitalRelease`, `15,254,368` B signed AAB (`jar verified`, `0 .so`, R8 keeps & merged manifest `vc=49` verified); Play **`internal 100%` (`COMPLETED`, `edit 14442064913964117407`)** & **`production 20%` (`INPROGRESS`, `edit 00194357870435386698`, `48` `COMPLETED` `80%`)**; `release/vc49` stays unmerged until `100%`.
 * **`Sat Dec 5, 08:37 IST` Stage 0 `tCPI` Bump & 3-Day App Telemetry ([`journal/2026-12-05.md`](../journal/2026-12-05.md)):**
   * **Google Ads (`684-480-0945` — Post-Reload Verified):** `Dec 4` closed at `10` US impr (`₹0.00`). Today (`Dec 5` morning IST) delivered **`1.00` US install at `₹20.36` Cost** (`30` impr / `6` clicks `₹17.92` -> `₹20.36`, `14.29%` conv rate); wallet **`₹4,287.46`**. Bumped **`BlockBloom-Tier1-EN` `Ad group 1` `Target CPA` (`tCPI`) from `₹25.00` -> `₹32.00`** (`Enabled`, `Eligible (Learning)`, `₹400.00/day`, `United States (country)` ONLY `Presence`, **`App-1` `Paused`**).
   * **3 Completed Days (`Dec 2–4`):** `47` unique DAU (`28` -> `25` -> `17`), `6` new installs (`1` -> `4` -> `1`; `0` Tier-1), `123` sess, `1,034.3m`, **`₹120.63` (`$1.31`) GA4 Ad** / Est. AdMob `₹138.73` (`₹46.24/day`; Tier-1 returning `2u = ₹106.01` = `87.9%`).
