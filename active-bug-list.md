@@ -14,6 +14,7 @@
 | **`BB-BUG-03`** | **P1 (Major)** | Banner `NO_FILL` Churn (*Incident #003*) | Post-`vc48`, Türkiye Banner still logged `186` req (`Dec 3`, `4.3%`) & `112` req (`Dec 4`, `8.0%`) because `PersistentBannerManager.kt#L103-L115` resets cooldown after fixed `30m` & legacy `1.19.x` clients lack cooldown. **Fix:** Exponential backoff (`30m -> 2h -> 6h`) + client upgrade nudge. |
 | **`BB-BUG-04`** | **P1 (Watch)** | Full-Screen `CTR > 100%` | `2026-11-19` Brazil Rewarded `5` impr / `23` clicks (`460%`), France `200%`, KR Int `200%`, IN Int `166.7%`. **Fix:** Lock `adBusy` immediately on CTA tap + watch Invalid Traffic. |
 | **`BB-BUG-05`** | **P2 (Copy)** | Shop Copy vs `E1` | [`ShopScreen.kt#L288`](../BlockBloom/app/src/main/java/com/aweagle/blockbloom/ui/screens/ShopScreen.kt#L288) says `"No interstitials, ever"` while `E1` serves Interstitials (`$1.07` in CSV). **Fix:** Align copy across `7` locales to final `E1` decision. |
+| **`BB-BUG-06`** | **P1 (Major)** | Zero-Ad Users (`83.7%` Unmonetized AU) | `admob-report (1).csv`: only **`16.28%` (`102/602`) AU** & **`22.47%` (`9.9/39.5`) DAU** see any ad (`$0.010` ARPDAU vs `$0.0395` ARPDAV) due to `firstGameOverSeen` lock + `bannerEnabled=false` + `E1` `50%` holdout. **Fix:** Finalize `E1` (`Dec 6`) + improve Session-1 Game Over #1 completion. |
 
 *App file:* [`BlockBloom/active-bug-list.md`](../BlockBloom/active-bug-list.md) · *Incidents & Checklist:* [`BlockBloom/MAJOR_ISSUES_AND_GO_LIVE_CHECKLIST.md`](../BlockBloom/MAJOR_ISSUES_AND_GO_LIVE_CHECKLIST.md)
 
