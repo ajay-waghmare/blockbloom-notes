@@ -8,25 +8,26 @@
 > **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (`release/2026-10-20-line-arrows` frozen for `1.0.0 vc4` Closed Alpha · **`feat/v1.1-engagement-upgrade`** `1.1.0 vc5` coded & verified)  
 > **Notes Repository:** `https://github.com/ajay-waghmare/arrowbloom-notes.git` (`journal`)  
 > **Master `v1.1` Engagement Plan:** [`arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md`](../../arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md)  
-> **Latest Updated:** 2026-12-05 (`15:03 IST` — **`1.1.0 (vc5)` Built & Verified on `feat/v1.1-engagement-upgrade` (`2,000+` Levels, Multiple Ad Revives, Full Hub + AdMob/Billing/Firebase; `60/60` tests, `14.39 MB` R8 AAB, `0 .so`), Ready After `1.0.0 vc4` Clears Closed Alpha `~Dec 11–12`**)
+> **Latest Updated:** 2026-12-05 (`15:50 IST` — **Play Console Live Verified `7/14` Continuous Closed Alpha Days (`~Dec 12` Prod Unlock) + `1.1.0 vc5` Coded & Gate-1/2 Verified on `feat/v1.1-engagement-upgrade`**)
 
 ---
 
-## 1. Google Play Console Status (`1.0.0 (4)` Closed Alpha · Verified Live Dec 3, 2026 `23:44 IST`)
-* **Production Track:** `(no releases)` (`Inactive`) — **NOT published to production.** `Apply for production` stays gated until the `14`-day continuous closed test finishes.
+## 1. Google Play Console Status (`1.0.0 (4)` Closed Alpha · Verified Live Dec 5, 2026 `15:50 IST`)
+* **Production Track:** `(no releases)` (`Inactive`) — **NOT published to production.** `Apply for production` disabled (`7/14` days complete).
 * **Open Testing (Beta Track):** `(no releases)` (`Inactive`).
 * **Closed Testing (`Closed testing - Alpha`):**
-  - Release `1.0.0 (4)` (`vc4`): **`completed`** (`play-status.js`, live across `178` countries).
-  - Tester List: `"Block Bloom Testers"` (34 emails).
-  - **Currently Opted-In Testers:** **`12` testers opted in for `6` continuous days** (*"Have at least 12 testers opted-in to your closed test"* marked completed; progressing toward `at least 14 days` → **`~8` days remaining, ~Dec 11–12 window**).
+  - Release `1.0.0 (4)` (`vc4`): **`completed`** (`Available to testers on Google Play` / `Full rollout`, `178` countries, `85.71%` install base).
+  - Tester List: `"Block Bloom Testers"` (35 emails checked).
+  - **Currently Opted-In Testers:** **`12` testers opted in for `7` continuous days** (`final_step_100.png`: `12/12` opted in complete, `7/14` continuous days -> **`~Dec 12` unlock**).
   - Opt-in URL: [`https://play.google.com/apps/testing/com.aweagle.arrowbloom`](https://play.google.com/apps/testing/com.aweagle.arrowbloom)
 * **Internal Testing Track:**
   - Release `1.0.0 (4)` (`vc4`): **`Available to internal testers` / `Full rollout`** (live Nov 25, 2026, 1:34 PM IST).
   - Internal Opt-in URL: [`https://play.google.com/apps/internaltest/4701488149397707358`](https://play.google.com/apps/internaltest/4701488149397707358)
-* **App Content & Integrity:**
-  - `Managed publishing`: **Off**; `Policy status`: No issues found; `App content`: `10/10` complete for offline/no-ads `1.0.0`.
+* **App Content, Vitals & Integrity (`Dec 5` Verified):**
+  - `Managed publishing`: **Off**; `Policy status`: **No issues found**; `App content`: `10/10` complete (`No data collected / No ads / No AD_ID`).
+  - `Crashes & ANRs`: `0` (`Nov 7–Dec 5`); `Core value` (limited data): `DAU/MAU = 16.22%`, `Protected installs = 7 (100% Play)`.
   - **Play Integrity API:** `0/7` (**no Cloud project linked**). Pre-launch report: none generated yet.
-  - Non-blocking Android 15/16 advisories (`3`): Edge-to-edge (x2), resizability/orientation.
+  - Non-blocking Android 15/16 advisories (`3` on `vc4`): Edge-to-edge (x2), resizability/orientation.
 
 ---
 
