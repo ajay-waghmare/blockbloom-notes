@@ -72,11 +72,12 @@
 
 ## 🧭 Mandatory Memory & Handoff Rules (EVERY TASK — ALL AIs / ALL SESSIONS)
 
-1. **Read Before Acting (Session Bootstrap):** Every new session or AI assistant must read `blockbloom-notes/memory/MEMORY.md`, the relevant `topic_*.md` file(s), latest `blockbloom-notes/journal/YYYY-MM-DD.md` (plus `arrowbloom-notes/journal/YYYY-MM-DD.md` for Arrow Bloom), and `BlockBloom/DAILY_ACTIVITY.md` before proposing changes or touching tools.
+1. **Read Before Acting (Session Bootstrap):** Every new session or AI assistant must read `blockbloom-notes/memory/MEMORY.md`, the relevant `topic_*.md` file(s), latest `blockbloom-notes/journal/YYYY-MM-DD.md` (plus `arrowbloom-notes/journal/YYYY-MM-DD.md` for Arrow Bloom), `BlockBloom/DAILY_ACTIVITY.md`, **AND the 3 mandatory bug/go-live files** before proposing or coding changes: `<App>/MAJOR_ISSUES_AND_GO_LIVE_CHECKLIST.md`, `<App>/active-bug-list.md`, `<App>/bug-list.md`, plus studio [`active-bug-list.md`](../active-bug-list.md) & [`bug-list.md`](../bug-list.md).
 2. **Update Local + GitHub Memory After Every Task:** Before concluding ANY task, fix, audit, release, or strategy decision:
    - Update affected `blockbloom-notes/memory/*.md` topic file(s) and daily journal (`blockbloom-notes/journal/YYYY-MM-DD.md`), plus `arrowbloom-notes/` (`journal/` + `claude-memory/project_arrow_bloom.md`) for Arrow Bloom and `BlockBloom/DAILY_ACTIVITY.md` for Block Bloom.
+   - **Maintain Stacking Bug Trackers (`GEMINI.md` Law 7):** Add new bugs to `active-bug-list.md` + `bug-list.md` (and `MAJOR_ISSUES_AND_GO_LIVE_CHECKLIST.md` if major/blocking); remove fixed bugs from `active-bug-list.md` while keeping them stacked permanently as **`[FIXED in vcNN]`** in `bug-list.md` across both app repos and `blockbloom-notes`.
    - Always write **clean UTF-8** (avoid raw PowerShell `Add-Content` with `$` interpolation or ANSI encoding).
-   - Commit and push (`blockbloom-notes` -> `journal`, `arrowbloom-notes` -> `journal`, `BlockBloom` -> `main`, `ArrowBloom` -> active branch) and verify `git status` clean before replying.
+   - Commit and push (`blockbloom-notes` -> `journal`, `arrowbloom-notes` -> `journal`, `BlockBloom` -> active branch `release/vcNN` or `main` per Ajay, `ArrowBloom` -> active branch) and verify `git status` clean before replying.
 3. **Multi-AI Continuity:** Always record exact IDs, versionCodes, metrics, blockers, open questions waiting on Ajay, and the next concrete action so any fresh AI session can pick up seamlessly from step 1.
 4. **Dedicated Topic Files:** Spawn a new `topic_<name>.md` when a major initiative or cross-cutting audit warrants isolation; never merge unrelated domains into one giant file.
 5. **Ground Truth & Token Hygiene:** Only log verified numbers from raw logs/APIs/console screens (no assumptions). Keep one focused conversation per major sprint and prefer `BlockBloom/tools/*.js` API scripts over browser subagents whenever an API covers the check.
