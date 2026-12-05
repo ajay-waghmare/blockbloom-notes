@@ -49,9 +49,10 @@
 
 ---
 
-## 4. Path to Production & Immediate Next Steps (`Updated Dec 5, 2026 · 16:25 IST`)
+## 4. Path to Production & Immediate Next Steps (`Updated Dec 5, 2026 · 16:59 IST`)
 1. **Monitor `1.0.1 (5)` (`release/2026-10-20-line-arrows`) Through `~Dec 12` Closed Alpha Unlock:** `1.0.1 (5)` (`2,000+` levels, `101` Gardens, `5`-tab hub, Star/Lucky chests, Quests, `14` Achievements, `6` Styles, `VIBRATE`-only offline, `0 .so` 16 KB, `2,362,892` B AAB, `60/60` tests + `1` dev skip) is now `completed` on `internal` + `alpha` (subject to Google's quick closed-track review while keeping `7/14` days running!).
-2. **Add Missing Store Media Before `Apply for production` (~Dec 12):** Capture `7"` & `10"` tablet screenshots (`tools/store-screenshots.js`) and `13s` promo video (`en-US` + key locales).
-3. **Full Monetized `1.1.0 (vc6+)` Code & Integrations (`feat/v1.1-engagement-upgrade` `b5c3f7f` — note `vc6+` required since `1.0.1` took `vc5`):**
+2. **Queued Owner Feedback — UI Interactivity Overhaul (ON HOLD Pending Ajay Go-Ahead):** Ajay (`Dec 5, 16:59 IST`) tested `1.0.1 (5)`: *"UI doesn't look much interactive, we have to work on UI but not now — Later i will tell you."* Do **not** redesign UI yet; wait for Ajay's explicit signal & feedback details (before or alongside `1.1.0 vc6+`).
+3. **Add Missing Store Media Before `Apply for production` (~Dec 12):** Capture `7"` & `10"` tablet screenshots (`tools/store-screenshots.js`) and `13s` promo video (`en-US` + key locales).
+4. **Full Monetized `1.1.0 (vc6+)` Code & Integrations (`feat/v1.1-engagement-upgrade` `b5c3f7f` — note `vc6+` required since `1.0.1` took `vc5`):**
    - Already coded & Gate-1/2 verified: `AdMob 23.2.0` (`game_start` preload + `Vungle/Mintegral/Meta`), `PlayBilling 8.0.0`, `Firebase 33.7.0`, `ReviewPrompter` (`min_days=5`), `WinBackBootReceiver` + `BloomMessagingService`, `PlayInAppUpdateHost` (`14,393,576` B AAB, `60/60` tests + `1` env-gated skip).
-4. **Post-`~Dec 12` Prod Launch Steps for `1.1.0 (vc6+)`:** Bump `versionCode >= 6`, create `arrow-bloom` Firebase (`409217568`) + `google-services.json`, swap sample AdMob IDs for live `pub-1693732810683011` units + `Mintegral`/`Meta` Mediation, complete `6`-locale translations & `REMINDER_OPENED`/`InstallReferrer`, configure Play Console IAP & updated Data Safety / `arrow-bloom-privacy.html`, sign & ship!
+5. **Post-`~Dec 12` Prod Launch Steps for `1.1.0 (vc6+)`:** Bump `versionCode >= 6`, create `arrow-bloom` Firebase (`409217568`) + `google-services.json`, swap sample AdMob IDs for live `pub-1693732810683011` units + `Mintegral`/`Meta` Mediation, complete `6`-locale translations & `REMINDER_OPENED`/`InstallReferrer`, configure Play Console IAP & updated Data Safety / `arrow-bloom-privacy.html`, sign & ship!
