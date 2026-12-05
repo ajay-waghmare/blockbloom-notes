@@ -1,4 +1,6 @@
-# Open items (10 Oct 2026)
+# Open items (10 Oct 2026 — Superseded for Active Bugs by `08-active-bug-list.md`)
+
+> **Updated Dec 5, 2026:** Active monetization, vitals, and code bugs now live in [**`08-active-bug-list.md`**](08-active-bug-list.md) and [**`BlockBloom/MAJOR_ISSUES_AND_GO_LIVE_CHECKLIST.md`**](../../BlockBloom/MAJOR_ISSUES_AND_GO_LIVE_CHECKLIST.md). Active roadmap tasks live in [`plan-2026-11/00-README.md`](plan-2026-11/00-README.md).
 
 Owner: **A** = Ajay (console/account/business), **C** = Claude once asked.
 

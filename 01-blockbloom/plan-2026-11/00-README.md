@@ -17,6 +17,7 @@ folder; where the two differ, **this folder wins**.
 
 | File | What |
 |---|---|
+| **../08-active-bug-list.md** | **Dec 5 Active Bug List & `admob-report.csv` Audit:** `BB-BUG-01..05` (`82.5%` video preload waste `Incident #002`, unmapped AdMob SDK mediation, Türkiye exponential Banner backoff, `CTR > 100%` IVT watch, `ShopScreen` copy) + resolved `vc44–vc49` bugs; synced with **`BlockBloom/MAJOR_ISSUES_AND_GO_LIVE_CHECKLIST.md`** (`Incidents #001–#004` + upgraded Gates 1–4) |
 | **01-day-by-day.md** | **Start here.** The daily target table (39 days), every day's steps for Gemini and Ajay, the checks |
 | **06-organic-tier1.md** | The main engine: levers O-1…O-12 (honest listing, custom listing, store video, ratings, Play event cards, daily clips, Reddit, creators, referral), targets, Holiday Bloom, measurement |
 | **07-ad-bursts.md** | The ad money answer (₹3,500 committed, ₹10,500 at most to 31 Dec), why bursts, burst rules, set-up, measurement, the Burst 2 decision |
