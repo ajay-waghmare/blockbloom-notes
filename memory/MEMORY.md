@@ -81,3 +81,7 @@
 3. **Multi-AI Continuity:** Always record exact IDs, versionCodes, metrics, blockers, open questions waiting on Ajay, and the next concrete action so any fresh AI session can pick up seamlessly from step 1.
 4. **Dedicated Topic Files:** Spawn a new `topic_<name>.md` when a major initiative or cross-cutting audit warrants isolation; never merge unrelated domains into one giant file.
 5. **Ground Truth & Token Hygiene:** Only log verified numbers from raw logs/APIs/console screens (no assumptions). Keep one focused conversation per major sprint and prefer `BlockBloom/tools/*.js` API scripts over browser subagents whenever an API covers the check.
+
+## Session Sync (`2026-12-05 21:15 IST`)
+- **`BlockBloom 1.20.4 (vc50)` (`release/vc50`):** Rolled out `internal 100%` & `production 20%` (`inProgress`, `vc49` preserved at `80%`); awaits `24–48h` Gate 4 crash/ANR/show-rate check + tomorrow's `Sun Dec 6` `E1` verdict (`abt_1`) + optional `E3` Icon `Variant 1` `Apply`.
+- **`ArrowBloom` (`feat/v1.1-engagement-upgrade` `86c37cb` & `release/2026-10-20-line-arrows`):** Fixed `AB-BUG-01` (JIT `AdPreloadRules`, `BannerRules` `30m -> 2h -> 6h`, `!adBusy` CTAs, `isShowingFullScreenAd`) & `AB-BUG-03` i18n (`186/186` x `6` locales) + `[MissingPermission]` Lint errors (`:app:lintRelease` `0` errors).
