@@ -5,9 +5,10 @@
 > **Package Name:** `com.aweagle.arrowbloom`  
 > **Play Console App ID:** `4972007048514376994`  
 > **Play Console Dashboard:** `https://play.google.com/console/u/0/developers/8701670281323658688/app/4972007048514376994/app-dashboard`  
-> **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (`release/2026-10-20-line-arrows`)  
+> **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (`release/2026-10-20-line-arrows` frozen for `1.0.0 vc4` Closed Alpha · **`feat/v1.1-engagement-upgrade`** active for `v1.1` engagement sprint)  
 > **Notes Repository:** `https://github.com/ajay-waghmare/arrowbloom-notes.git` (`journal`)  
-> **Latest Updated:** 2026-12-03 (`23:44 IST` — **Verified Live: `12` testers opted in for `6` continuous days (`~8` days left to `Apply for production` ~Dec 11–12)**)
+> **Master `v1.1` Engagement Plan:** [`arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md`](../../arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md)  
+> **Latest Updated:** 2026-12-05 (`14:40 IST` — **`v1.1` World-Class Engagement Sprint Started on `feat/v1.1-engagement-upgrade` (`vc4` Closed Alpha untouched at ~`8/14` continuous days -> `~Dec 11–12`)**)
 
 ---
 
@@ -47,8 +48,9 @@
 
 ---
 
-## 4. Path to Production & Immediate Next Steps
-1. **Complete Remaining `~8` Continuous Days (`6/14` done as of Dec 3):** Keep Closed Alpha running smoothly through `~Dec 11–12` until the 14-day rule unlocks **`Apply for production`**.
-2. **Add Missing Store Media Before Production:** Add 7-inch & 10-inch tablet screenshots and promo video (short description + `ja-JP`/`ko-KR` mojibake + `ajay-waghmare.github.io` homepage are already fixed).
-3. **Apply for Production & Answer Questionnaire (~Dec 11–12):** Submit `1.0.0` for public release.
-4. **Post-`1.0.0` Approval (`1.1.0`):** Create dedicated `arrow-bloom` Firebase project under GA4 Account `409217568` + add AdMob app & updated Data Safety.
+## 4. Path to Production & Immediate Next Steps (`Updated Dec 5, 2026`)
+1. **Protect `1.0.0 vc4` Through `14`-Day Closed Alpha (`~8/14` days done by Dec 5 -> `~Dec 11–12`):** Keep `release/2026-10-20-line-arrows` (`vc4`, offline/`VIBRATE`-only) **untouched**; never add `INTERNET`/ads/Firebase to `Closed testing - Alpha` before `Apply for production` clears.
+2. **Add Missing Store Media Before `Apply for production` (~Dec 11–12):** Capture `7"` & `10"` tablet screenshots (`tools/store-screenshots.js`) and promo video for `1.0.0` (short desc, `ja-JP`/`ko-KR`, & `ajay-waghmare.github.io` are already clean).
+3. **Build `v1.1` Engagement Overhaul Now on `feat/v1.1-engagement-upgrade` (`06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md`):**
+   - **Waves 1–3 (Offline-Safe Now):** `5`-tab Aurora Nav (`Home`, `Gardens`, `Calendar`, `Quests`, `Themes`), Living Gardens + Star Chests (`15/30/50★`), Monthly `DailyBloom` Calendar + replay, `FirstSession` guided 3-tap Minute-0 hook, Harmonic Combo Cascading Petals, Daily Quests, Achievements, Cosmetics & Share Card v2.
+   - **Waves 4–5 (Unlocked Post-`1.0.0` Prod Approval):** Dedicated **`arrow-bloom`** Firebase under GA4 Account **`409217568`**, Day-1 `vc49`-grade Reviews + `BootReceiver` Reminders, **Rewarded-first** AdMob (`Mintegral`/`Meta`/`AdMob` Bidding + `game_start` preload), & Play Billing IAP (`Remove Ads` / Bundles).
