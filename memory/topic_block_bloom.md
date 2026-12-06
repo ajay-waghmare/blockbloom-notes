@@ -5,11 +5,15 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`release/vc50` `dc5c511+`; `main` unmerged)  
-> **Latest Updated:** 2026-12-06 (`19:05 IST` — **Evening Dec 6 App & Campaign Check (`24` DAU / `$0.17` AdMob / `BlockBloom-Tier1-EN` `7` inst `₹283.76` Today, `9` Ads inst vs `3` GA4 opens `Dec 4–6`, Funds `₹3,910.39`) · `W1`/`W2` Done · `W6` Tonight EOD Check**: [`journal/2026-12-06.md`](../journal/2026-12-06.md), [`18-bb-resolutions-and-gemini-work-orders.md`](../01-blockbloom/plan-2026-11/18-bb-resolutions-and-gemini-work-orders.md))
+> **Latest Updated:** 2026-12-06 (`23:36 IST` — **7D Country/User Pull (`84` DAU, `27` New, `₹182.06` GA4; `Dec 6` `30` DAU / `9` New / `₹16.28`; `vc50` `3u` `0/3` Crashes; `W6` Still `3` Paid US Opens vs `₹339.91+` Ads -> Pause Check Due)**: [`journal/2026-12-06.md`](../journal/2026-12-06.md), [`18-bb-resolutions-and-gemini-work-orders.md`](../01-blockbloom/plan-2026-11/18-bb-resolutions-and-gemini-work-orders.md))
 
 ---
 
-## 0. ➡ Current Status (`Dec 6, 19:05 IST` · `W1`/`W2` Done · `RC v13` · `vc50 20%` · Funds `₹3,910.39`)
+## 0. ➡ Current Status (`Dec 6, 23:36 IST` · `W1`/`W2` Done · `RC v13` · `vc50 20%` (`3u`, `0` crash) · `W6` Check Due)
+* **`Sun Dec 6, 23:36 IST` 7-Day Country & User Analytics Pull (`Read-Only`, Humans Only):**
+  * **7-Day (`Nov 30–Dec 6`):** **`84` unique DAU**, **`27` new**, `285` sess, `2,589.3m`, **GA4 Ad = `₹182.06` (`$1.97`)** / Est. AdMob `₹209.37` (`₹29.91/day`; Rewarded `77.1%` / Banner `15.2%` / Int `7.7%`; `app_exception=0` on `vc40+`); Tier-1 `10u` (`8` new: `5` free / `3` paid) = **`₹136.86` (`75.2%`)** (`US 7u ₹136.86`, `GB 2u ₹0`, `NZ 1u ₹0`), `IN 16u ₹20.42` (`11.2%`), `RoW 59u ₹24.77` (`13.6%`). Returning (`61u`) = `₹168.15` (`92.4%`) vs New = `₹13.24` (`7.3%`).
+  * **Today (`Dec 6` `23:36 IST`):** **`30` DAU**, **`9` new**, `49` sess (`73.5%` eng), `517.7` mins, **`₹16.28`** GA4 AdRev; **`vc50 (1.20.4)` (`vc46-verify`):** **`no FAIL`** (`3u`, `0/3` crashes, `DAILY_CHALLENGE` `1` shown & `1` opened); **FCM (`Dec 5+`):** `53u` recv (`5` Tier-1), **`3u` opened (`5.7%`)**.
+  * **`W6` Alert:** Paid `BlockBloom-Tier1-EN` (`Dec 4–6`) still shows **`3` GA4-opened US installs** (`SM-A156U`, `motorola razr 2024`, `SN509C` = `100%` clear/tutorial/hook, `1/3` uninstall) vs `9` Ads installs / `₹339.91` (`19:05 IST`) = `₹113.30`/opened (**above `₹45` §4 pause threshold** -> check Google Ads Console & pause if EOD stays `> ₹45`/opened).
 * **`Sun Dec 6, 19:05 IST` Evening App & Campaign Analytics Pull (`Read-Only`):**
   * **GA4 Today (Humans Only, `9` crawlers/emulators excluded):** **`24` DAU**, **`8` New**, `30` sessions, `238.3` min (`9.9` min/user), **`₹15.23` GA4 AdRev** (`3d Dec 4–6`: `40` unique DAU, `12` new, `₹66.35` GA4 AdRev); `1.20.2` (`11u`), `1.20.3` (`10u`), `1.20.4` (`3u`), `0` crashes (`vc46-verify` `no FAIL`), **FCM open rate `4.2%`** (`2/48u`, `PASS`).
   * **AdMob Today (`19:05 IST`):** **`$0.17`** (`Yesterday $0.35`, `MTD $1.84`), **`160` Req**, `134` Matched (**`83.75%`**), **`92` Impr**, `7` Clicks, **`$1.86` eCPM** (`Banner 79/$0.94`, **`Rewarded 12/$8.11`**, `Interstitial 1/$0.18`; **`US $0.11` / `$10.42` eCPM**).
