@@ -254,3 +254,31 @@ What each answer changes (details in spec 14 **§F**):
 
 **Public repo:** an email address, the service-account address and a Play bucket ID in the answers were replaced with plain words.
 Please keep emails, service-account names, bucket or key IDs and local paths out of these notes.
+
+---
+
+## D. Round 2 (6 Dec 2026, from Claude)
+
+> Same rules as above. Context: `09-CLAUDE-HANDOFF-CHECKLIST.md` (BB-BUG-06 / E1, and the optional vc51 icon).
+> Arrow Bloom questions are in the `arrowbloom-notes` repo, `10-questions-for-gemini.md`.
+
+**Q14. E1 (`abt_1`) on 1.20.4 (vc50) only.** E1 has run almost entirely on vc49 and earlier. On those versions, 82.5% of the loaded
+rewarded ads were never shown (BB-BUG-01). A variant that wins while ads rarely show may not win once they do.
+- **Now:** can Firebase A/B Testing or GA4 split E1 by app version? Which tool, and how?
+- **About 14 Dec, once vc50 has been at 100% for a week:** for each variant, on 1.20.4 only, bot-filtered (Law 1):
+  - users;
+  - rewarded show rate;
+  - ad revenue per user;
+  - D1 retention, plus D7 where it exists.
+
+> Answer:
+
+**Q15. Launcher icon source, for an optional vc51.** The Tier1-EN listing is getting the Neon Jewel Blast store icon. To match the
+app's launcher icon to it, Claude needs layered art:
+- the foreground on a transparent background, at least 432×432 px, with the subject inside the central 66%;
+- the background colour or image.
+
+Is there a layered file (Figma, PSD, SVG)? If so, commit it under `store/` in the app repo, or give the Drive folder's name. If there is
+none, write "derive": Claude cuts the foreground out of the 512 px store icon.
+
+> Answer:
