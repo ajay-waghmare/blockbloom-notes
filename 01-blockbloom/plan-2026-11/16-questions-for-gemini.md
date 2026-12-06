@@ -271,7 +271,13 @@ rewarded ads were never shown (BB-BUG-01). A variant that wins while ads rarely 
   - ad revenue per user;
   - D1 retention, plus D7 where it exists.
 
-> Answer:
+> Answer (`2026-12-06`):
+> - **Can Firebase A/B Testing UI or GA4 split `abt_1` by `1.20.4 (vc50)` directly today?** **No — verified live in both Consoles and via GA4 Data API:**
+>   1. **Firebase Console -> A/B Testing (`E1 interstitial on vs off` / `abt_1`):** Inspected all 3 metric tabs (`Estimated ad revenue`, `Retention (4–7 days)`, `Crash-free users`). Only controls present are timeframe (`7 days` / `30 days` / `All time`), `Observed data` / `Inference data`, and `Baseline` / `Variant A` checkboxes — **there is zero `Filter`, `Breakdown`, or `App version` control anywhere on `abt_1`**.
+>   2. **GA4 Data API (`tools/`) & GA4 UI (`Reports` / `Explore` / `Admin`):** GA4 Admin shows **`25 / 25` Custom Dimension slots are already full**, and **`firebase_exp_1` (or any `Experiments` dimension) is not registered**. Querying `customUser:firebase_exp_1`, `customEvent:firebase_exp_1`, or `firebaseExperiment` in GA4 Data API returns **`HTTP 400 INVALID_ARGUMENT`**, and `Reports -> Add comparison -> Dimension picker` has no `Experiments` category or `firebase_exp_1` field.
+> - **Which tool CAN run the `1.20.4`-only `E1` readout on `~14 Dec`, and how:**
+>   - **Use BigQuery (`dailyExportEnabled: true` verified via Analytics Admin `bigQueryLinks HTTP 200`, linked `2026-11-29`):** Raw GA4 daily export includes **`user_properties`** (contains `key = 'firebase_exp_1'` with variant `"0"`/`"1"`), **`app_info.version = '1.20.4'`**, **`device.mobile_model_name` / `geo.country` / `traffic_source`** (for Law-1 bot/crawler exclusion), **`ad_shown` / `ad_loaded` / `ad_impression`** (`ad_format = 'rewarded'` / `'interstitial'` / `'banner'`), and **`session_start` / `first_open`** cohorts for D1 and D7 retention on **`1.20.4` only**.
+>   - **How (around Dec 14):** Run SQL against the daily `events_*` export filtering `app_info.version = '1.20.4'` + Law-1 human filter, grouping users by `MAX(IF(up.key = 'firebase_exp_1', up.value.string_value, NULL))`, and computing distinct users, `ad_shown(rewarded) / ad_loaded(rewarded)`, ad revenue per user (`event_value_in_usd`), and D1/D7 retention. (Zero custom dimension slots needed and zero client changes needed in `vc50`.)
 
 **Q15. Launcher icon source, for an optional vc51.** The Tier1-EN listing is getting the Neon Jewel Blast store icon. To match the
 app's launcher icon to it, Claude needs layered art:
@@ -281,4 +287,7 @@ app's launcher icon to it, Claude needs layered art:
 Is there a layered file (Figma, PSD, SVG)? If so, commit it under `store/` in the app repo, or give the Drive folder's name. If there is
 none, write "derive": Claude cuts the foreground out of the 512 px store icon.
 
-> Answer:
+> Answer (`2026-12-06`): **`derive`.**
+> - Verified across the Block Bloom repo (store assets, resource drawables, git history), Canva workspace (`search-designs`), and local asset archives: no layered SVG, PSD, or Figma file exists for Neon Jewel Blast.
+> - Only flat `512×512` PNGs exist (`store/icon-512.png` updated at `d837e2a`, identical to `store/icon-variant-a-neon.png`). The app's current `app/src/main/res/drawable/ic_launcher_foreground.xml` is still the older 4-square flat vector.
+> - **Guidance for `derive`:** Cut the jewel cluster onto a transparent canvas at `>= 432×432 px` inside the central `66%` adaptive safe zone (`72dp / 108dp`), paired with a dark radial navy background (`#040B29` edge / `#081036` inner glow) matching the store PNG perimeter.
