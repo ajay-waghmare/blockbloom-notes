@@ -5,11 +5,15 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`release/vc50` `dc5c511+`; `main` unmerged)  
-> **Latest Updated:** 2026-12-06 (`12:25 IST` — **`W1` Live, `W2` `E1` Stopped (`RC v13` `ads_interstitial_enabled = false`), `W6` Mid-Day `Dec 4–6` Check (`₹316.86` / `8` Ads inst vs `2` GA4 opens -> Tonight EOD Check), & `BB-BUG-02` Deferred (`W11`)**: [`journal/2026-12-06.md`](../journal/2026-12-06.md), [`18-bb-resolutions-and-gemini-work-orders.md`](../01-blockbloom/plan-2026-11/18-bb-resolutions-and-gemini-work-orders.md))
+> **Latest Updated:** 2026-12-06 (`19:05 IST` — **Evening Dec 6 App & Campaign Check (`24` DAU / `$0.17` AdMob / `BlockBloom-Tier1-EN` `7` inst `₹283.76` Today, `9` Ads inst vs `3` GA4 opens `Dec 4–6`, Funds `₹3,910.39`) · `W1`/`W2` Done · `W6` Tonight EOD Check**: [`journal/2026-12-06.md`](../journal/2026-12-06.md), [`18-bb-resolutions-and-gemini-work-orders.md`](../01-blockbloom/plan-2026-11/18-bb-resolutions-and-gemini-work-orders.md))
 
 ---
 
-## 0. ➡ Current Status (`Dec 6, 12:25 IST` · `W1`/`W2` Done · `RC v13` · `vc50 20%` · Funds `₹3,976.30`)
+## 0. ➡ Current Status (`Dec 6, 19:05 IST` · `W1`/`W2` Done · `RC v13` · `vc50 20%` · Funds `₹3,910.39`)
+* **`Sun Dec 6, 19:05 IST` Evening App & Campaign Analytics Pull (`Read-Only`):**
+  * **GA4 Today (Humans Only, `9` crawlers/emulators excluded):** **`24` DAU**, **`8` New**, `30` sessions, `238.3` min (`9.9` min/user), **`₹15.23` GA4 AdRev** (`3d Dec 4–6`: `40` unique DAU, `12` new, `₹66.35` GA4 AdRev); `1.20.2` (`11u`), `1.20.3` (`10u`), `1.20.4` (`3u`), `0` crashes (`vc46-verify` `no FAIL`), **FCM open rate `4.2%`** (`2/48u`, `PASS`).
+  * **AdMob Today (`19:05 IST`):** **`$0.17`** (`Yesterday $0.35`, `MTD $1.84`), **`160` Req**, `134` Matched (**`83.75%`**), **`92` Impr**, `7` Clicks, **`$1.86` eCPM** (`Banner 79/$0.94`, **`Rewarded 12/$8.11`**, `Interstitial 1/$0.18`; **`US $0.11` / `$10.42` eCPM**).
+  * **Google Ads Today (`Dec 6`) / Stage 0 (`Dec 4–6`):** **`BlockBloom-Tier1-EN` Today:** `7.00` inst (`₹40.54` CPI), `123` impr, `23` clicks (`18.70%` CTR, `30.43%` CVR), **`₹283.76`**. **`Dec 4–6` Total:** **`9.00` inst**, **`₹37.77` CPI**, **`₹339.91` cost**, wallet **`₹3,910.39`**. **`W6` Note:** **`3` GA4-opened US installs** so far (`₹113.30`/opened vs `₹45` kill gate) — check at `~23:00 IST` tonight after US Sunday afternoon opens.
 * **`Sun Dec 6, 12:07–12:25 IST` Claude `W1`/`W2`/`W6` Execution & Tracker Updates ([`journal/2026-12-06.md`](../journal/2026-12-06.md), [`evidence/2026-12-06/`](../01-blockbloom/plan-2026-11/evidence/2026-12-06/)):**
   * **`W1` Done & Verified:** **`Tier1-EN`** Custom Store Listing (`icon-variant-a-neon.png`) confirmed **`Live`** (`100%`, `6` countries, `Changes ready to publish = 0`).
   * **`W2` Done & Verified:** Archived `All time / Observed data` screenshots across all 3 `E1 (abt_1)` tabs (`n=183`: Baseline `94u` `$1.24`/`$0.013` `20%` ret `96%` crash vs Variant A `89u` `$3.85`/`$0.043` `+228%` `P=0.193`, `17%` ret `P=0.720`, `96%` crash `P=0.532`). Stopped `abt_1` keeping **Baseline**; verified **`Config Version 13`** (`ads_interstitial_enabled = false`, `0` conditions) in Console & RC API. Verify `<= 2` interstitial imp/day on `Tue Dec 8`; re-test `E1b` in Jan (`>=1.20.4` via BigQuery).
