@@ -34,7 +34,7 @@
 ## 2. Store Listing & Console Audit Findings (Nov 25, 2026)
 * **Default Language:** `en-US` + 7 localized listings (`de-DE`, `es-ES`, `es-419`, `ja-JP`, `ko-KR`, `pt-BR`, `tr-TR`).
 * **Short Description Fixed (`2026-11-25 20:40 IST`):** Replaced `"Tap arrows to set them free..."` (`"free"` price-word warning) with **`"Tap arrows to clear the path. A calm logic puzzle with no timer. Plays offline."`** via Play API (`200 OK`). Also cleaned `\uFFFD` mojibake in `ja-JP` and `ko-KR` (`200 OK`, `fffd left: false`).
-* **Missing Assets:** `0` 7-inch tablet screenshots, `0` 10-inch tablet screenshots, `0` promo video *(S0/AB-BUG-04 built Dec 6 on `release/2026-10-20-line-arrows`: `4` x 7" `1080x1920` + `4` x 10" `1440x2560` framed + `--dry-run` `4/4+4/4` `HTTP 200` + `13.2s` `1080p60` promo MP4 ready; live Play commit awaits Ajay's `"go"` on contact sheets + YouTube link)*.
+* **Missing Assets:** `0` 7-inch tablet screenshots, `0` 10-inch tablet screenshots, `0` promo video *(S0/AB-BUG-04 fixes ready Dec 6 on `release/2026-10-20-line-arrows`: `"2,000 levels, then Infinite Bloom"` captions + balanced wrap, unclipped `7in 04-home`, `6/6 + 4/4 + 4/4` image & `en-US` listing dry-runs passing, `13.2s` `1080p60` promo MP4 ready; live commits await Claude re-check + Ajay's `"go"` on contact sheets + Public YouTube link)*.
 * **Studio Website (`https://ajay-waghmare.github.io`):** Updated & pushed (`bca6309`) to showcase **Arrow Bloom** + link `arrow-bloom-privacy.html`.
 * **Privacy Policy:** `https://ajay-waghmare.github.io/app-policy/arrow-bloom-privacy.html` (accurate for offline `1.0.0`).
 
