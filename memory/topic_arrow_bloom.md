@@ -5,10 +5,10 @@
 > **Package Name:** `com.aweagle.arrowbloom`  
 > **Play Console App ID:** `4972007048514376994`  
 > **Play Console Dashboard:** `https://play.google.com/console/u/0/developers/8701670281323658688/app/4972007048514376994/app-dashboard`  
-> **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (**`release/2026-10-20-line-arrows`** `1.0.1 vc5` offline-safe LIVE on `internal` + `alpha` with pure `AdPreloadRules`/`BannerRules`/`6`-locale parity mirrored · **`feat/v1.1-engagement-upgrade`** `86c37cb` full-SDK codebase ready for `1.1.0 vc6+`)  
+> **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (**`release/2026-10-20-line-arrows` `2e3c514`** `1.0.1 vc5` offline-safe LIVE + `S0` store media & promo video live · **`feat/v1.1-engagement-upgrade` `3a62c57`** `S1` Design System `A` + Comfort done)  
 > **Notes Repository:** `https://github.com/ajay-waghmare/arrowbloom-notes.git` (`journal`)  
-> **Master `v1.1` Engagement Plan:** [`arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md`](../../arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md)  
-> **Latest Updated:** 2026-12-06 (`10:30 IST` — **Claude Handoff Ready ([`09-CLAUDE-HANDOFF-CHECKLIST.md`](../09-CLAUDE-HANDOFF-CHECKLIST.md)): All `14` End-to-End Flows + Whole-App UI/UX Redesign (`WP-1..WP-5`, `AB-BUG-02` Unlocked on `feat/v1.1`) + `AB-BUG-05` Logged · `1.0.1 (5)` Alpha Protected Through `~Dec 12`**)
+> **Master `v1.1` Engagement Plan:** [`arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md`](../../arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md) · **1.1.0 Build Specs:** [`arrowbloom-notes/specs-1.1.0/00-README.md`](../../arrowbloom-notes/specs-1.1.0/00-README.md)  
+> **Latest Updated:** 2026-12-06 (`22:55 IST` — **`S0` Store Media & YouTube Video LIVE · `S1` Design System `A` + Comfort Done & Self-Checked (`3a62c57`) · `1.0.1 (5)` Alpha Protected Through `~Dec 12`**)
 
 ---
 
