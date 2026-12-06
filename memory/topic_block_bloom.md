@@ -4,12 +4,17 @@
 > **App Title:** Block Bloom: Block Puzzle Game  
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
-> **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`release/vc50` `d837e2a`; `main` unmerged)  
-> **Latest Updated:** 2026-12-06 (`10:30 IST` — **`09-CLAUDE-HANDOFF-CHECKLIST.md` + Play `Tier1-EN` `Publish 1 change` Pending + `vc50` `20%` Gate-4 Hold + Dec 5/6 AM Ads/AdMob/GA4/E1 Check**: [`journal/2026-12-06.md`](../journal/2026-12-06.md))
+> **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`release/vc50` `dc5c511+`; `main` unmerged)  
+> **Latest Updated:** 2026-12-06 (`12:25 IST` — **`W1` Live, `W2` `E1` Stopped (`RC v13` `ads_interstitial_enabled = false`), `W6` Mid-Day `Dec 4–6` Check (`₹316.86` / `8` Ads inst vs `2` GA4 opens -> Tonight EOD Check), & `BB-BUG-02` Deferred (`W11`)**: [`journal/2026-12-06.md`](../journal/2026-12-06.md), [`18-bb-resolutions-and-gemini-work-orders.md`](../01-blockbloom/plan-2026-11/18-bb-resolutions-and-gemini-work-orders.md))
 
 ---
 
-## 0. ➡ Current Status (`Dec 6, 10:30 IST` · `vc50 20%` + `vc49 80%` · `Tier1-EN` Icon Ready to Publish · Funds `₹4,089.24`)
+## 0. ➡ Current Status (`Dec 6, 12:25 IST` · `W1`/`W2` Done · `RC v13` · `vc50 20%` · Funds `₹3,976.30`)
+* **`Sun Dec 6, 12:07–12:25 IST` Claude `W1`/`W2`/`W6` Execution & Tracker Updates ([`journal/2026-12-06.md`](../journal/2026-12-06.md), [`evidence/2026-12-06/`](../01-blockbloom/plan-2026-11/evidence/2026-12-06/)):**
+  * **`W1` Done & Verified:** **`Tier1-EN`** Custom Store Listing (`icon-variant-a-neon.png`) confirmed **`Live`** (`100%`, `6` countries, `Changes ready to publish = 0`).
+  * **`W2` Done & Verified:** Archived `All time / Observed data` screenshots across all 3 `E1 (abt_1)` tabs (`n=183`: Baseline `94u` `$1.24`/`$0.013` `20%` ret `96%` crash vs Variant A `89u` `$3.85`/`$0.043` `+228%` `P=0.193`, `17%` ret `P=0.720`, `96%` crash `P=0.532`). Stopped `abt_1` keeping **Baseline**; verified **`Config Version 13`** (`ads_interstitial_enabled = false`, `0` conditions) in Console & RC API. Verify `<= 2` interstitial imp/day on `Tue Dec 8`; re-test `E1b` in Jan (`>=1.20.4` via BigQuery).
+  * **`W6` Mid-Day Check (`Dec 4–6`, Read-Only):** `BlockBloom-Tier1-EN` (`Enabled/Eligible`, `₹400/d`, `tCPI ₹32`, `0` policy issues, `App-1 Paused`, funds **`₹3,976.30`**): `Dec 4 ₹0`, `Dec 5 ₹56.15 (2 Ads inst)`, `Dec 6 ₹260.71 (6 Ads inst, ₹43.45, 33.33% CVR)` = `₹316.86` / `8` Ads inst (`₹39.61`), vs **`2` GA4 opened installs so far (`1` Dec 5, `1` Dec 6 = `₹158.43`/opened)**. Re-check tonight (`~23:00 IST`) after US Sunday opens; if 3-day `Dec 4–6` closes **`> ₹45`/GA4 opened**, trigger §4 pause.
+  * **Trackers Updated:** `BB-BUG-02` -> **`P3 Deferred (W11)`**; `BB-BUG-06` -> **`W2` E1 stopped / `W10` `vc50` BigQuery reach (`Dec 11–13`)**.
 * **`Sun Dec 6, 09:02–10:30 IST` Live Play/Firebase/AdMob/Ads Check & Claude Handoff (`09-CLAUDE-HANDOFF-CHECKLIST.md`, [`journal/2026-12-06.md`](../journal/2026-12-06.md)):**
   * **Play Console (`vc50 1.20.4`):** `internal = completed (100%)`, `production = inProgress (20%, 66 available users, 0.00% install base yet)` + `1.20.3 (49) = completed (80%)`; Crashlytics **`100%` (`0` issues)**; Pre-launch **`0` issues** (`16K` Android 16 Arm); GA4 `1` user (`0/1` crash, `617ms` start); AdMob Dec 5 `1.20.4` = `3/3` matched/shown (`100%`, `$1.63` eCPM). Hold `20%` until **`Dec 7`** (`15–20+` users) before `100%` + `main` merge.
   * **Play `/publishing` Blocker:** `Default store listing` + `Stop experiment` (`Variant 1` Neon icon) published Dec 5, **but `Tier1-EN` (`Change app icon`) is sitting in `Changes ready to publish` (`Publish 1 change`)** — click ASAP so Tier-1 ads show the Neon icon!

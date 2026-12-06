@@ -19,12 +19,12 @@
 
 | # | Item | Decision | Type | Who | When |
 |---|---|---|---|---|---|
-| W1 | Tier1-EN icon waiting in "Publish 1 change" | Publish it | Play Console | **Ajay** (one click) | **today** |
-| W2 | E1 interstitial test (`abt_1`) | **Stop it and keep interstitials OFF.** Re-test cleanly (E1b) in January | Firebase A/B + Remote Config | Gemini, after Ajay's go | **today** |
+| **W1 [DONE Dec 6]** | Tier1-EN icon waiting in "Publish 1 change" | Published & verified `Live` | Play Console | **Ajay** -> Gemini verified | **Dec 6 ✓** |
+| **W2 [DONE Dec 6]** | E1 interstitial test (`abt_1`) | **Stopped keeping Baseline (`false`, RC v13).** Re-test cleanly (`E1b`) Jan | Firebase A/B + Remote Config | Gemini, after Ajay's go | **Dec 6 ✓** (`Tue 8` imp check) |
 | W3 | vc50 Gate 4 (closes BB-BUG-01, 03, 04, 05) | Promote to 100% if the pass marks hold | Play + analytics | Gemini reads; Ajay gives the go and merges | Mon 7 Dec |
 | W4 | The autumn event expires | `live_events`: Winter Bloom 7–23 Dec, Holiday Bloom 24 Dec – 3 Jan | Remote Config | Gemini | Mon 7 Dec |
 | W5 | vc51: the launcher icon should match the store icon | Build as specified below (icon only) | **Code** | Gemini; Ajay's go at each Play step | build Tue 8 Dec, 100% by Fri 11 Dec |
-| W6 | Tier1-EN cost-per-install spike | No change. Apply the daily kill switches | Google Ads | Gemini | daily until Thu 10 Dec |
+| **W6 [WATCH · EOD Dec 6]** | Tier1-EN cost-per-install spike | No bid/budget edit (`₹400/d`). Dec 6 12:20 checkpoint: `₹316.86` / `8` Ads inst vs `2` GA4 opens — re-check `~23:00 IST` for `> ₹45` §4 pause | Google Ads + GA4 | Gemini | daily until Thu 10 Dec |
 | W7 | Holiday Bloom Play card | Submit it | Play Console | Gemini, after Ajay's go | Wed 9 Dec |
 | W8 | Morning/evening push test | Read it with the rule set below | FCM + analytics | Gemini | Fri 11 Dec |
 | W9 | Stage 0 gate | Read it with the §4 pass marks, plus the small-sample rule below | Google Ads + analytics | Gemini; Ajay tops up | Fri 11 Dec |
