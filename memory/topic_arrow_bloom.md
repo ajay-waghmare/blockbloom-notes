@@ -8,7 +8,7 @@
 > **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (**`release/2026-10-20-line-arrows`** `1.0.1 vc5` offline-safe LIVE on `internal` + `alpha` with pure `AdPreloadRules`/`BannerRules`/`6`-locale parity mirrored · **`feat/v1.1-engagement-upgrade`** `86c37cb` full-SDK codebase ready for `1.1.0 vc6+`)  
 > **Notes Repository:** `https://github.com/ajay-waghmare/arrowbloom-notes.git` (`journal`)  
 > **Master `v1.1` Engagement Plan:** [`arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md`](../../arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md)  
-> **Latest Updated:** 2026-12-05 (`21:11 IST` — **`1.0.1 (5)` Live on `internal` + `alpha` · `AB-BUG-01` & `AB-BUG-03` `6`-Locale Translations + Lint `[MissingPermission]` Fixed & Gate-Verified on `feat/v1.1-engagement-upgrade` (`86c37cb`) + Mirrored Safely to `release/2026-10-20-line-arrows`**)
+> **Latest Updated:** 2026-12-06 (`10:30 IST` — **Claude Handoff Ready ([`09-CLAUDE-HANDOFF-CHECKLIST.md`](../09-CLAUDE-HANDOFF-CHECKLIST.md)): All `14` End-to-End Flows + Whole-App UI/UX Redesign (`WP-1..WP-5`, `AB-BUG-02` Unlocked on `feat/v1.1`) + `AB-BUG-05` Logged · `1.0.1 (5)` Alpha Protected Through `~Dec 12`**)
 
 ---
 
@@ -51,7 +51,7 @@
 
 ## 4. Path to Production & Immediate Next Steps (`Updated Dec 5, 2026 · 16:59 IST`)
 1. **Monitor `1.0.1 (5)` (`release/2026-10-20-line-arrows`) Through `~Dec 12` Closed Alpha Unlock:** `1.0.1 (5)` (`2,000+` levels, `101` Gardens, `5`-tab hub, Star/Lucky chests, Quests, `14` Achievements, `6` Styles, `VIBRATE`-only offline, `0 .so` 16 KB, `2,362,892` B AAB, `60/60` tests + `1` dev skip) is now `completed` on `internal` + `alpha` (subject to Google's quick closed-track review while keeping `7/14` days running!).
-2. **Queued Owner Feedback — UI Interactivity Overhaul (ON HOLD Pending Ajay Go-Ahead):** Ajay (`Dec 5, 16:59 IST`) tested `1.0.1 (5)`: *"UI doesn't look much interactive, we have to work on UI but not now — Later i will tell you."* Do **not** redesign UI yet; wait for Ajay's explicit signal & feedback details (before or alongside `1.1.0 vc6+`).
+2. **Whole-App UI/UX Overhaul (`AB-BUG-02` Unlocked for Claude Sprint + `AB-BUG-05` Logged Dec 6):** Read [`09-CLAUDE-HANDOFF-CHECKLIST.md`](../09-CLAUDE-HANDOFF-CHECKLIST.md) (`§D–§E`) for all `14` end-to-end flows and `WP-1..WP-5` UI redesign specs. Build UI overhaul on **`feat/v1.1-engagement-upgrade`** (do NOT push SDKs onto `release/2026-10-20-line-arrows` before `~Dec 12` Prod unlock unless shipping a strictly verified offline UI-only patch with Ajay's approval).
 3. **Add Missing Store Media Before `Apply for production` (~Dec 12):** Capture `7"` & `10"` tablet screenshots (`tools/store-screenshots.js`) and `13s` promo video (`en-US` + key locales).
 4. **Full Monetized `1.1.0 (vc6+)` Code & Integrations (`feat/v1.1-engagement-upgrade` `86c37cb` — note `vc6+` required since `1.0.1` took `vc5`):**
    - Already coded & Gate-1/2 verified (`Dec 5 21:09 IST`): `AdMob 23.2.0` + `Vungle/Mintegral/Meta`, `PlayBilling 8.0.0`, `Firebase 33.7.0`, `ReviewPrompter` (`min_days=5`), `WinBackBootReceiver` + `BloomMessagingService` (`[MissingPermission]` Lint fixed), `PlayInAppUpdateHost`, **plus `AB-BUG-01` JIT `AdPreloadRules` (zero `game_start`/`resume_board`/`after_show`), `BannerRules` exponential `30m -> 2h -> 6h`, `isShowingFullScreenAd` lock, `!adBusy` UI CTAs, and `AB-BUG-03` `186/186` `6`-locale translations (`AllStringsTranslatedTest`)** (`65/66` unit tests + `1` skip, `:app:lintRelease` `0` errors, `14,459,765` B AAB, `0 .so` 16 KB clean).

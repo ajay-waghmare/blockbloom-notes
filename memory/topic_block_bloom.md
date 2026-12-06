@@ -4,12 +4,17 @@
 > **App Title:** Block Bloom: Block Puzzle Game  
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
-> **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main`)  
-> **Latest Updated:** 2026-12-05 (`19:08 IST` — **AdMob CSV Deep Audit -> [`08-active-bug-list.md`](../01-blockbloom/08-active-bug-list.md) + `BlockBloom/MAJOR_ISSUES_AND_GO_LIVE_CHECKLIST.md` (`Incidents #002–#004` + Upgraded Gates 1–4)** · Earlier `17:20 IST`: `BlockBloom-Tier1-EN` `₹21.08` / `1` US install + 5-Day Morning/Night FCM Test (`Dec 5–10`) + `vc49` `20%` Prod: [`journal/2026-12-05.md`](../journal/2026-12-05.md))
+> **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`release/vc50` `d837e2a`; `main` unmerged)  
+> **Latest Updated:** 2026-12-06 (`10:30 IST` — **`09-CLAUDE-HANDOFF-CHECKLIST.md` + Play `Tier1-EN` `Publish 1 change` Pending + `vc50` `20%` Gate-4 Hold + Dec 5/6 AM Ads/AdMob/GA4/E1 Check**: [`journal/2026-12-06.md`](../journal/2026-12-06.md))
 
 ---
 
-## 0. ➡ Current Status (`STAGE 0 DAY 2` + `vc49` `20%` PROD + ACTIVE BUG LIST `BB-BUG-01..05` · `₹4,286.61` Wallet)
+## 0. ➡ Current Status (`Dec 6, 10:30 IST` · `vc50 20%` + `vc49 80%` · `Tier1-EN` Icon Ready to Publish · Funds `₹4,089.24`)
+* **`Sun Dec 6, 09:02–10:30 IST` Live Play/Firebase/AdMob/Ads Check & Claude Handoff (`09-CLAUDE-HANDOFF-CHECKLIST.md`, [`journal/2026-12-06.md`](../journal/2026-12-06.md)):**
+  * **Play Console (`vc50 1.20.4`):** `internal = completed (100%)`, `production = inProgress (20%, 66 available users, 0.00% install base yet)` + `1.20.3 (49) = completed (80%)`; Crashlytics **`100%` (`0` issues)**; Pre-launch **`0` issues** (`16K` Android 16 Arm); GA4 `1` user (`0/1` crash, `617ms` start); AdMob Dec 5 `1.20.4` = `3/3` matched/shown (`100%`, `$1.63` eCPM). Hold `20%` until **`Dec 7`** (`15–20+` users) before `100%` + `main` merge.
+  * **Play `/publishing` Blocker:** `Default store listing` + `Stop experiment` (`Variant 1` Neon icon) published Dec 5, **but `Tier1-EN` (`Change app icon`) is sitting in `Changes ready to publish` (`Publish 1 change`)** — click ASAP so Tier-1 ads show the Neon icon!
+  * **`Dec 5` Final / `Dec 6` AM Metrics:** `Dec 5` = `18` GA4 DAU (`3` new), `₹32.84` GA4 / **`$0.35` AdMob** (`6/34=17.65%` Rew), `BlockBloom-Tier1-EN` `₹56.15` (`2` inst = `₹28.08` CPI); `Dec 6` AM = `10` DAU (`4` new), **`$0.08` AdMob** (`$1.74` MTD), `BlockBloom-Tier1-EN` `₹173.71` (`3` inst = `₹57.90` CPI vs `₹32` tCPI, funds `₹4,089.24`).
+  * **`E1` (`abt_1`, `Dec 6 08:23 AM`, `183u`):** `Baseline` (`94u`) `$1.24` (`$0.013/u`) vs `Variant A` (`89u`) `$3.85` (`$0.043/u`, `+228%`, `P=0.193`), 4–7d ret `20%` vs `17%` (`P=0.720`), `96%` vs `96%` crash-free (`Results not statistically significant`).
 * **`Sat Dec 5, 19:08 IST` AdMob CSV Audit (`admob-report.csv`), Active Bug List & Go-Live Checklist Upgraded ([`08-active-bug-list.md`](../01-blockbloom/08-active-bug-list.md), [`BlockBloom/MAJOR_ISSUES_AND_GO_LIVE_CHECKLIST.md`](../../BlockBloom/MAJOR_ISSUES_AND_GO_LIVE_CHECKLIST.md)):**
   * Logged **`BB-BUG-01..05`** (`82.5%` Rewarded preload waste = `1,071` wasted matches / `128` US Rewarded & `55` US Interstitials; `0` active Mintegral/Meta mediation groups despite compiled SDKs; Türkiye Banner `NO_FILL` loops; `CTR > 100%` Brazil `460%` IVT watch; `ShopScreen` `"No interstitials, ever"` copy) plus resolved **`vc44–vc49`** incidents (`#003` crawlers/16KB/Banner, `#004` reviews/notifications) into the Incident Register and Gates 1–4 Pre-Go-Live Checklist.
 * **`Sat Dec 5, 10:40 IST` 5-Day Morning & Night Recurring FCM Test (`Dec 5–10` — `Option A`):**
