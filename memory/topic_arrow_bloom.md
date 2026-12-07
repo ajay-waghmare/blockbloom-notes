@@ -63,3 +63,8 @@
   - `S4` (`d32fb90`), `S5` (`b1d2de1`), `S6` (`78c8f09`), `S7` (`13683cd`), `S8` (`f9cda74`).
   - `S8 @ f9cda74`: `159` unit tests (`158` pass, `0` fail, `1` pre-existing skip in `PuzzleGeneratorTest`), Lint `0` errors, R8 APK `10,149,442` B, `check-spec-strings.js` `S1..S8` pass (`1` WARN on `de cel_chip_level`), `A13_CLEAN`, `dexdump -d` verified `0` custom edge-to-edge calls & `LockedOrientationActivity` removed.
 - **Deferred Live Verification Handed to Claude (`arrowbloom-notes/journal/2026-12-07.md` & `reviews/S{2..8}-self-check.md`):** SwiftShader AVD captures (`Pixel_8`, `Pixel Tablet`, `Pixel Fold`, split-screen, cutout, Chromebook mouse), `sample-{a,b,c}.ogg` voice choice, and `S8 §8` Compose UI test (`ui-test-junit4`/`robolectric`) queued before post-`~Dec 12` `vc6+` release prep (`AB-BUG-03`/`AB-BUG-04`).
+
+
+## `1.0.2 (vc6)` Play `internal` Preview Live (`2026-12-07`, `internal/v1.0.2-vc6` @ `0f429ae`)
+- Deployed offline-safe `S1–S8` preview **`1.0.2 (6)`** (`VIBRATE`-only, zero Ads/Firebase/Billing/`AD_ID` SDKs per `Incident #AB-001`) to Play **`internal`** ONLY (`edit 13145757902643737491`, **`completed`**, `sha256=097c9b6bc32a20bc…`, `3,995,548` B AAB, `158` pass / `1` skip in `PuzzleGeneratorTest`, `:app:lintRelease` `0` errors, `0 .so` 16 KB clean).
+- **`Closed testing - Alpha` remains untouched at `1.0.1 (5)`** (`12` testers, `~Dec 12` Prod gate). Post-`~Dec 12` full-SDK `1.1.0` (`feat/v1.1-engagement-upgrade`) must bump to **`vc7+`**.
