@@ -95,3 +95,7 @@
 ## Session Sync (`2026-12-05 21:15 IST`)
 - **`BlockBloom 1.20.4 (vc50)` (`release/vc50`):** Rolled out `internal 100%` & `production 20%` (`inProgress`, `vc49` preserved at `80%`); awaits `24–48h` Gate 4 crash/ANR/show-rate check + tomorrow's `Sun Dec 6` `E1` verdict (`abt_1`) + optional `E3` Icon `Variant 1` `Apply`.
 - **`ArrowBloom` (`feat/v1.1-engagement-upgrade` `86c37cb` & `release/2026-10-20-line-arrows`):** Fixed `AB-BUG-01` (JIT `AdPreloadRules`, `BannerRules` `30m -> 2h -> 6h`, `!adBusy` CTAs, `isShowingFullScreenAd`) & `AB-BUG-03` i18n (`186/186` x `6` locales) + `[MissingPermission]` Lint errors (`:app:lintRelease` `0` errors).
+
+## Session Sync (`2026-12-07 · ArrowBloom S1–S8 Code Complete`)
+- **`ArrowBloom feat/v1.1-engagement-upgrade` (`f9cda74`):** All `specs-1.1.0` (`S1–S8`) code-complete & pushed (`S4 @ d32fb90`, `S5 @ b1d2de1`, `S6 @ 78c8f09`, `S7 @ 13683cd`, `S8 @ f9cda74`). Latest `S8 @ f9cda74`: `159` unit tests (`158` pass, `0` fail, `1` skip), Lint `0` errors, R8 APK `10,149,442` B, `check-spec-strings.js` `S1..S8` pass (`1` WARN `de cel_chip_level`), `dexdump` verified `0` custom edge-to-edge calls & removed `LockedOrientationActivity` (`release/2026-10-20-line-arrows` Alpha `1.0.1 vc5` untouched).
+- **Deferred to Claude & Ajay (`arrowbloom-notes/journal/2026-12-07.md`):** `sample-{a,b,c}.ogg` voice audition, live `S2–S8` emulator/tablet/foldable captures (skipped local SwiftShader AVDs per Ajay), `S8 §8` Compose UI test, plus post-`~Dec 12` `vc6+` pre-release wiring (`AB-BUG-03`/`AB-BUG-04`).
