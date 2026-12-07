@@ -5,10 +5,10 @@
 > **Package Name:** `com.aweagle.arrowbloom`  
 > **Play Console App ID:** `4972007048514376994`  
 > **Play Console Dashboard:** `https://play.google.com/console/u/0/developers/8701670281323658688/app/4972007048514376994/app-dashboard`  
-> **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (**`release/2026-10-20-line-arrows` `2e3c514`** `1.0.1 vc5` offline-safe LIVE + `S0` store media & promo video live · **`feat/v1.1-engagement-upgrade` `3b747e7`** `S1` Design System `A` + `S2` Sound/Haptics/Praise/Samples done, `S3` starting)  
+> **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (**`release/2026-10-20-line-arrows` `2e3c514`** `1.0.1 vc5` offline-safe LIVE + `S0` store media & promo video live · **`feat/v1.1-engagement-upgrade` `c84b677`** `S1`–`S3` done, `S4` starting)  
 > **Notes Repository:** `https://github.com/ajay-waghmare/arrowbloom-notes.git` (`journal`)  
 > **Master `v1.1` Engagement Plan:** [`arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md`](../../arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md) · **1.1.0 Build Specs:** [`arrowbloom-notes/specs-1.1.0/00-README.md`](../../arrowbloom-notes/specs-1.1.0/00-README.md)  
-> **Latest Updated:** 2026-12-07 (`07:15 IST` — **`S2` Code/Tests/Samples Pushed (`3b747e7`) · S2 Live Emulator Proof Deferred to Claude · Starting `S3` ASAP**)
+> **Latest Updated:** 2026-12-07 (`07:29 IST` — **`S2` (`3b747e7`) & `S3` (`c84b677`) Pushed · Emulator Backlog Handed to Claude · Starting `S4` ASAP**)
 
 ---
 
