@@ -5,11 +5,15 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`release/vc50` `dc5c511+`; `main` unmerged)  
-> **Latest Updated:** 2026-12-06 (`23:36 IST` — **7D Country/User Pull (`84` DAU, `27` New, `₹182.06` GA4; `Dec 6` `30` DAU / `9` New / `₹16.28`; `vc50` `3u` `0/3` Crashes; `W6` Still `3` Paid US Opens vs `₹339.91+` Ads -> Pause Check Due)**: [`journal/2026-12-06.md`](../journal/2026-12-06.md), [`18-bb-resolutions-and-gemini-work-orders.md`](../01-blockbloom/plan-2026-11/18-bb-resolutions-and-gemini-work-orders.md))
+> **Latest Updated:** 2026-12-08 (`09:05 IST` — **`vc50 (1.20.4)` `100%` Prod Confirmed · `Dec 7` (`24` DAU, `5` New, `₹28.18` GA4 / `92%` Tier-1, `0` crashes) & `Dec 8` AM (`7` DAU, `1` New, `₹0.73`) Detailed Pull · `BlockBloom-Tier1-EN` `6` Opens / `0%` D1 (`n=3`) / `₹34` Rev**: [`journal/2026-12-08.md`](../journal/2026-12-08.md))
 
 ---
 
-## 0. ➡ Current Status (`Dec 6, 23:36 IST` · `W1`/`W2` Done · `RC v13` · `vc50 20%` (`3u`, `0` crash) · `W6` Check Due)
+## 0. ➡ Current Status (`Dec 8, 09:05 IST` · `vc50 100%` Prod · `Dec 7` `₹28.18` (`88.7%` `vc50`) · `0` Crashes)
+* **`Mon Dec 8, 09:05 IST` Detailed Dec 7 + Dec 8 AM Pull ([`journal/2026-12-08.md`](../journal/2026-12-08.md)):**
+  * **Play Production & Vitals:** **`1.20.4 (50)`** = **`completed` (`100%`)** (`play-status.js`); Play Vitals (`Dec 1–7`) = **`0` crash/ANR rows**; `play-reviews.js` = `{}`. `vc46-verify` (`Dec 6–8`): **`no FAIL`** (`12u` on `1.20.4` vs `12u` on `1.20.3`, **`0/12` `app_exception`**, FCM `3.0%` `2/66u`, `RC v13`).
+  * **Yesterday (`Dec 7`, `0` bots):** **`24` DAU**, **`5` new**, `32` sess (`93.8%`), `411.4m`, **GA4 Ad = `₹28.18`** (Est AdMob `₹32.40`): Tier-1 `6u / 4 new / ₹25.92` (`US SM-A546U` paid = `₹23.54`, `razr` `₹2.39`), `IN` `5u ₹1.24`, RoW `13u ₹1.01`. **`v1.20.4`** = **`₹25.00` (`88.7%`)** (`Rewarded 21 imp ₹25.23`, `Banner 52 imp ₹2.95`, `Interstitial 0`), `notification_receive=113 (61u)`, `app_remove=6` (`2` US same-day new installs on `1.20.4`).
+  * **Today (`Dec 8` AM partial, `0` bots):** **`7` DAU**, **`1` new** (`BR` `1.20.4`), `11` sess, `49.3m`, **`₹0.73` GA4** (`100%` on `1.20.4`: `KR ₹0.68`, `IN ₹0.04`), Realtime `1` `US` active. Paid `BlockBloom-Tier1-EN` (`Dec 4–8`): `6` opens (`0%` D1 on `n=3`, `₹34` rev).
 * **`Sun Dec 6, 23:36 IST` 7-Day Country & User Analytics Pull (`Read-Only`, Humans Only):**
   * **7-Day (`Nov 30–Dec 6`):** **`84` unique DAU**, **`27` new**, `285` sess, `2,589.3m`, **GA4 Ad = `₹182.06` (`$1.97`)** / Est. AdMob `₹209.37` (`₹29.91/day`; Rewarded `77.1%` / Banner `15.2%` / Int `7.7%`; `app_exception=0` on `vc40+`); Tier-1 `10u` (`8` new: `5` free / `3` paid) = **`₹136.86` (`75.2%`)** (`US 7u ₹136.86`, `GB 2u ₹0`, `NZ 1u ₹0`), `IN 16u ₹20.42` (`11.2%`), `RoW 59u ₹24.77` (`13.6%`). Returning (`61u`) = `₹168.15` (`92.4%`) vs New = `₹13.24` (`7.3%`).
   * **Today (`Dec 6` `23:36 IST`):** **`30` DAU**, **`9` new**, `49` sess (`73.5%` eng), `517.7` mins, **`₹16.28`** GA4 AdRev; **`vc50 (1.20.4)` (`vc46-verify`):** **`no FAIL`** (`3u`, `0/3` crashes, `DAILY_CHALLENGE` `1` shown & `1` opened); **FCM (`Dec 5+`):** `53u` recv (`5` Tier-1), **`3u` opened (`5.7%`)**.
