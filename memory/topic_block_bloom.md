@@ -5,11 +5,15 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`release/vc50` `dc5c511+`; `main` unmerged)  
-> **Latest Updated:** 2026-12-08 (`09:05 IST` — **`vc50 (1.20.4)` `100%` Prod Confirmed · `Dec 7` (`24` DAU, `5` New, `₹28.18` GA4 / `92%` Tier-1, `0` crashes) & `Dec 8` AM (`7` DAU, `1` New, `₹0.73`) Detailed Pull · `BlockBloom-Tier1-EN` `6` Opens / `0%` D1 (`n=3`) / `₹34` Rev**: [`journal/2026-12-08.md`](../journal/2026-12-08.md))
+> **Latest Updated:** 2026-12-08 (`22:11 IST` — **Full 5-Platform Audit Complete (`BB-BUG-05` Fixed; `BB-BUG-07..09` Logged): `vc50 (1.20.4)` `100%/100%` Crashlytics + `44.74%` Rew Show + `33.33%` TR Banner, BUT Google Ads `₹838.46` Spend -> `7` GA4 Opens (`₹120`/open, `0` Auto Rules = P0 Cash Bleed), `69%` Churn, Expired `live_events`, `0` Promo Video, `21%` R8 Advisory**): [`journal/2026-12-08.md`](../journal/2026-12-08.md))
 
 ---
 
-## 0. ➡ Current Status (`Dec 8, 09:05 IST` · `vc50 100%` Prod · `Dec 7` `₹28.18` (`88.7%` `vc50`) · `0` Crashes)
+## 0. ➡ Current Status (`Dec 8, 22:11 IST` · `vc50 100%` Prod Clean · Google Ads P0 Bleed & LiveOps/Funnel Gaps Flagged)
+* **`Mon Dec 8, 22:11 IST` Full 5-Platform Audit ([`journal/2026-12-08.md`](../journal/2026-12-08.md), [`active-bug-list.md`](../active-bug-list.md)):**
+  * **P0 — Google Ads (`BB-BUG-07`):** `BlockBloom-Tier1-EN` (`₹400/d`, `tCPI ₹32`) spent **`₹838.46`** (`Dec 4–8` AM, `28` Ads inst @ `₹29.94`, `₹368` Dec 7, `₹93.51` Dec 8 AM) vs **`7` GA4 human opens (`₹119.78`/open vs `₹45` kill gate, `4.4%` ROAS, `0` In-app actions, `33.3%` D1 `n=3`)** and **`0` active automated rules** (`₹3,322.15` left).
+  * **Firebase (`100%/100%` Crashlytics):** `1.20.4`/`1.20.3`/`1.20.2` have **`0` crashes/ANRs** (all 5 30d issues belong to `1.15.0`/`1.15.1`/`1.17.0`); RC `autumn_bloom_challenge` **expired `Dec 7`/`Dec 8 12 AM`**, `ads_rewarded_fallback_grant=true`, FCM `34.87%` recv / `1.5%` open, Perf `config.ads.vungle.com` `0%` success (`0` mappings), BigQuery Sandbox **`60d` TTL**.
+  * **AdMob (`$2.16` Dec 1–8) & Play (`vc50 15%` install base):** `1.20.4` Rewarded show rate rose to **`44.74%`** (`17/38`), Türkiye Banner **`33.33%`** match (`24` req vs `1.20.1` `366` req / `4.37%`), `0` `>100%` CTR rows (`0` mappings across 6 mediation networks; Payments W-8BEN blocked by iframe). Play flags `0.44%` 28d ANR (`1` pre-vc48 session), `28.3` acq vs `20.3` loss, **`video=NONE`** (`14` locales), **`0` Promo Card Dec 8–13** (`Winter Bloom` Dec 14–21), `R8 Low 21%` / deprecated bar API advisories, `1` unreplied `Oct 22` review, and unmerged `release/vc50 -> main`.
 * **`Mon Dec 8, 09:05 IST` Detailed Dec 7 + Dec 8 AM Pull ([`journal/2026-12-08.md`](../journal/2026-12-08.md)):**
   * **Play Production & Vitals:** **`1.20.4 (50)`** = **`completed` (`100%`)** (`play-status.js`); Play Vitals (`Dec 1–7`) = **`0` crash/ANR rows**; `play-reviews.js` = `{}`. `vc46-verify` (`Dec 6–8`): **`no FAIL`** (`12u` on `1.20.4` vs `12u` on `1.20.3`, **`0/12` `app_exception`**, FCM `3.0%` `2/66u`, `RC v13`).
   * **Yesterday (`Dec 7`, `0` bots):** **`24` DAU**, **`5` new**, `32` sess (`93.8%`), `411.4m`, **GA4 Ad = `₹28.18`** (Est AdMob `₹32.40`): Tier-1 `6u / 4 new / ₹25.92` (`US SM-A546U` paid = `₹23.54`, `razr` `₹2.39`), `IN` `5u ₹1.24`, RoW `13u ₹1.01`. **`v1.20.4`** = **`₹25.00` (`88.7%`)** (`Rewarded 21 imp ₹25.23`, `Banner 52 imp ₹2.95`, `Interstitial 0`), `notification_receive=113 (61u)`, `app_remove=6` (`2` US same-day new installs on `1.20.4`).
