@@ -4,12 +4,16 @@
 > **App Title:** Block Bloom: Block Puzzle Game  
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
-> **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`release/vc50` `dc5c511+`; `main` unmerged)  
-> **Latest Updated:** 2026-12-08 (`22:11 IST` — **Full 5-Platform Audit Complete (`BB-BUG-05` Fixed; `BB-BUG-07..09` Logged): `vc50 (1.20.4)` `100%/100%` Crashlytics + `44.74%` Rew Show + `33.33%` TR Banner, BUT Google Ads `₹838.46` Spend -> `7` GA4 Opens (`₹120`/open, `0` Auto Rules = P0 Cash Bleed), `69%` Churn, Expired `live_events`, `0` Promo Video, `21%` R8 Advisory**): [`journal/2026-12-08.md`](../journal/2026-12-08.md))
+> **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main` synced with `release/vc50`)  
+> **Latest Updated:** 2026-12-08 (`22:50 IST` — **Immediate Audit Actions Shipped: `BlockBloom-Tier1-EN` Paused (`₹3,271.34` Saved) · Firebase `RC v14` (`Winter Bloom 2026`, `0` Conditions) Published · Play `O-3` Video Verified Live (`14` Locales + `Tier1-EN`) · `Oct 22` Review Replied · Tanzania VAT Checked · `release/vc50 -> main` Merged**): [`journal/2026-12-08.md`](../journal/2026-12-08.md))
 
 ---
 
-## 0. ➡ Current Status (`Dec 8, 22:11 IST` · `vc50 100%` Prod Clean · Google Ads P0 Bleed & LiveOps/Funnel Gaps Flagged)
+## 0. ➡ Current Status (`Dec 8, 22:50 IST` · `vc50 100%` Prod on `main` · Ads Bleed Paused · `RC v14` Winter Bloom Live)
+* **`Mon Dec 8, 22:50 IST` Immediate Audit Fixes Executed ([`journal/2026-12-08.md`](../journal/2026-12-08.md), [`active-bug-list.md`](../active-bug-list.md)):**
+  * **Google Ads Paused (`BB-BUG-07` Mitigated):** Paused **`BlockBloom-Tier1-EN`** cleanly (`App-1` `Paused`, `"None of your ads are running"`). Settled `Dec 4–8` spend closed at **`₹886.87` / `29.00` Ads inst (`₹30.58` CPI; `Dec 8` closed `₹141.92` / `4` inst)** preserving **`₹3,271.34` wallet** (`Dec` net cost `₹1,040.13`); unrelated `cryptocurrency` alert is for `blockbloom.com`. Root-cause GDN `21/29` install-to-open loss + add automated rule before any Stage 1 resume.
+  * **Firebase `RC v14` Live & API-Verified (`BB-BUG-08` LiveOps Cleared):** Deleted `autumn_bloom_challenge` and `BlockBloom Android E1` (`0` conditions), published **`winter_bloom_2026`** (`2026-12-14`..`2026-12-21`, `COIN_BOOST 1.5x`, `theme: "winter"`, `7` locales, `LINES` `30/300` -> `80/10` -> `150/frost` verified in `Skins.kt`).
+  * **Play Console Cleared & `release/vc50 -> main` Merged (`BB-BUG-08`/`09`):** Play API + UI proved **`O-3` `ZBfd66vnZbQ` IS ALREADY LIVE** across all **`14` main locales + `Tier1-EN`** (`fetch-live-listings.js` merely omits `.video`); replied to `Oct 22` review (`Tanmay Bagal`, live `22:43`); Tanzania VAT alert confirmed auto-handled by Google (`Dec 1, 2026`); `Publishing overview` (`Managed publishing on`, `Last published Dec 6`, `0` in review, `0` ready); merged **`release/vc50 -> main`**. Remaining manual direct check: AdMob Payments `W-8BEN` (`X-Frame-Options`).
 * **`Mon Dec 8, 22:11 IST` Full 5-Platform Audit ([`journal/2026-12-08.md`](../journal/2026-12-08.md), [`active-bug-list.md`](../active-bug-list.md)):**
   * **P0 — Google Ads (`BB-BUG-07`):** `BlockBloom-Tier1-EN` (`₹400/d`, `tCPI ₹32`) spent **`₹838.46`** (`Dec 4–8` AM, `28` Ads inst @ `₹29.94`, `₹368` Dec 7, `₹93.51` Dec 8 AM) vs **`7` GA4 human opens (`₹119.78`/open vs `₹45` kill gate, `4.4%` ROAS, `0` In-app actions, `33.3%` D1 `n=3`)** and **`0` active automated rules** (`₹3,322.15` left).
   * **Firebase (`100%/100%` Crashlytics):** `1.20.4`/`1.20.3`/`1.20.2` have **`0` crashes/ANRs** (all 5 30d issues belong to `1.15.0`/`1.15.1`/`1.17.0`); RC `autumn_bloom_challenge` **expired `Dec 7`/`Dec 8 12 AM`**, `ads_rewarded_fallback_grant=true`, FCM `34.87%` recv / `1.5%` open, Perf `config.ads.vungle.com` `0%` success (`0` mappings), BigQuery Sandbox **`60d` TTL**.
