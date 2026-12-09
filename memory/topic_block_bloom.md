@@ -5,11 +5,15 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main` @ `vc50` `ef3c0df`; `release/vc51` live on Play `internal 100%` + `production 20%` `Changes in review`)  
-> **Latest Updated:** 2026-12-09 (`09:08 IST` — **`1.20.5 (vc51)` LIVE on Play `internal` (`100%`) & `production` (`20%` `Changes in review`, `Managed publishing on`, `vc50 80%`) · `$0.99` `starter_pack` SKU `ACTIVE` · `Winter Bloom` `Not started` · `Holiday Bloom` `Draft` (`4829010637288612257`) · AdMob `0` Tax Alerts · `Dec 7–9` Pull `39` DAU / `₹49.60`**: [`journal/2026-12-09.md`](../journal/2026-12-09.md))
+> **Latest Updated:** 2026-12-09 (`21:31 IST` — **Evening 3-Day `Dec 7–9` Pull: `44` DAU / `11` New / `₹55.44` GA4 · `Dec 9` `15` DAU / `₹7.13` · `vc50` `Health PASS 0/23` Crashes · `vc51` `20%` `Changes in review`**: [`journal/2026-12-09.md`](../journal/2026-12-09.md))
 
 ---
 
-## 0. ➡ Current Status (`Dec 9, 09:08 IST` · `vc51` `Internal 100%` + `Prod 20%` `Changes in review` · `$0.99` `starter_pack` `ACTIVE` · `Holiday Bloom` `Draft`)
+## 0. ➡ Current Status (`Dec 9, 21:31 IST` · `vc51` `Internal 100%` + `Prod 20%` `Changes in review` · `vc50 23u` `Health PASS` · `Dec 7–9` `₹55.44`)
+* **`Wed Dec 9, 21:31 IST` 3-Day (`Dec 7–9`) Country & User Pull (`Read-Only`, Humans Only):**
+  * **3-Day Totals (`Dec 7–9`):** `44` unique DAU (`Dec 7: 24`, `Dec 8: 22`, `Dec 9: 15`), `11` new, `92` sess, `1,001.7m`, **GA4 Ad `₹55.44` (`$0.60`, Est. AdMob `₹63.76` / `₹21.25/day`; `Dec 7 ₹28.18`, `Dec 8 ₹20.14`, `Dec 9 ₹7.13`)**; Rewarded **`₹44.48` (`80.2%`)**, Banner `₹10.97` (`19.8%`), Interstitial `₹0.00`.
+  * **Geos & Users:** Tier-1 `13u` (`8` new: `6` paid / `2` free) = **`₹48.62` (`87.7%`**, `US 11u ₹48.62`, `NZ 1u ₹0`, `GB 1u ₹0`), `IN 6u ₹3.06` (`5.5%`), `RoW 25u ₹3.77` (`6.8%`). Returning (`35u`) = `₹31.53` (`56.9%`) vs New (`11`, `SM-A546U ₹23.54`) = `₹23.89` (`43.1%`). Tier-1 `Dec 6` `D1 = 2/3 (67%)`, `Dec 7` `D2 = 1/4 (25%)`; `vc40+` `tutorial_complete = 7/10 (70.0%)`, `offer_tap = 0/13`, `app_exception = 0`.
+  * **`vc50 (1.20.4)` / `vc51 (1.20.5)` (`vc46-verify` `21:31 IST`):** **`1.20.4`** = `25u` / `₹51.20` (`92.3%` of 3d rev), **`no FAIL`** (`23` filtered humans **`Health PASS 0.0%` crashes**, `RC v14 PASS`, `notif_card` `1/5` `20%`, `Reminders` `6` shown / `1` opened, `FCM Dec 9` `64u` recv [`8` T1] / `0u` open / `8u` dismiss); **`1.20.5 (vc51)`** = `0` human users yet.
 * **`Wed Dec 9, 09:08 IST` `vc51 (1.20.5)` Deployed to Play `internal` (`100%`) & `production` (`20%` `Changes in review`):**
   * **Play Developer API + Console (`8265b072`, `final_step_26.png`):** Uploaded `app-release.aab` (`14,346,272` B, `sha256 ef8765a2ef342eb9…`, `edit 14708229436070510422`), committed **`internal` `100%` (`completed`, `edit 17808693794816719767`, `Available to internal testers`, opt-in `https://play.google.com/apps/internaltest/4701608355403318435`)**, and validated + committed **`production` `20%` (`inProgress`, `0.2`, `edit 11765501481265777077`, `14` locales)** preserving `1.20.4 (50)` (`completed` `80%`).
   * **`Publishing overview` (`Managed publishing on`, `Last published Dec 6`):** `Changes ready to publish = 0`; **`Changes in review`** holds **`Production -> 1.20.5 (51) | Start staged rollout at 20%`** (`Running quick checks`). Once approved, click **`Publish changes`**; note `1.20.5 (51)` still surfaces `3` Play advisories (`Edge-to-edge`, `Deprecated bar APIs`, `R8 optimization`).
