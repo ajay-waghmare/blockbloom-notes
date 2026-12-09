@@ -4,12 +4,17 @@
 > **App Title:** Block Bloom: Block Puzzle Game  
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
-> **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main` synced with `release/vc50`)  
-> **Latest Updated:** 2026-12-09 (`08:15 IST` — **3-Day `Dec 7–9` Country & User Pull: `39` DAU / `10` New / `₹49.60` GA4; Tier-1 `86.7%`; `vc50` `91.4%` Rev & `0` Crashes; `Dec 8` Final `₹20.14`**: [`journal/2026-12-09.md`](../journal/2026-12-09.md))
+> **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main` @ `vc50` `ef3c0df`; `release/vc51` built & Gate 1–3 verified)  
+> **Latest Updated:** 2026-12-09 (`08:15 IST` — **`release/vc51 (1.20.5)` Built & Verified (`271/271`, `14.35 MB` `-908 KB`, `0 .so`, Neon Icon + Step-1 Fix + `$0.99` `starter_pack` SKU `ACTIVE` via Play API + R8 Tightened + Vungle Removed) + `Dec 7–9` 3D GA4 Pull (`39` DAU / `₹49.60`, `vc50 91.4%` Rev, `0` Crashes) · `Winter Bloom` Card `Not started` · `Holiday Bloom` Blocked on Upload (`MODEL_PLACEHOLDER_M530`)`**: [`journal/2026-12-09.md`](../journal/2026-12-09.md))
 
 ---
 
-## 0. ➡ Current Status (`Dec 9, 08:15 IST` · `vc50 100%` Prod · Ads Paused · `RC v14` Winter Bloom · `release/vc51` WIP)
+## 0. ➡ Current Status (`Dec 9, 08:15 IST` · `vc51` Built & Verified Locally · `$0.99` `starter_pack` `ACTIVE` · Awaiting Play Internal Go & Holiday Upload)
+* **`Tue Dec 9, 08:15 IST` `vc51 (1.20.5)` Build, Play `$0.99` `starter_pack` SKU & `Holiday` Promo Status ([`journal/2026-12-09.md`](../journal/2026-12-09.md), [`active-bug-list.md`](../active-bug-list.md)):**
+  * **Play Billing `$0.99` `starter_pack` SKU LIVE (`ACTIVE`):** Created & activated directly via `androidpublisher/v3` `onetimeproducts` (`USD $0.99` / `INR ₹49`, `174` regions, `8` languages), verified `ACTIVE` on read-back!
+  * **`release/vc51 (1.20.5)` Built & Gate 1–3 Passed:** Neon Jewel Blast WebP adaptive icon (`W5`) + `themes.xml` splash parity, Day-0 Step-1 onboarding (`800ms` ghost guide + silhouette + repeat tap + `7`-locale `hint_coach_step1`), `starter_pack` (`100` Gems/`1,000` Coins/`3` each Lifeline) in `PlayBillingHost`/`GameViewModel`/`ShopScreen` (`HeroPromoBanner`), R8 wildcard tightening (`GameViewModel -> s5.l`) + `optimizedResourceShrinking=true`, unmapped `Vungle` removal (`0` AAB/map entries), and `tools/release-notes/vc51.json` (`14` locales). **`43` suites / `271` tests `0` failures, `lintVitalRelease` clean, `app-release.aab` = `14,346,272` B (`-908 KB`), `jarsigner` OK, `0 .so` (`16 KB`), Crashlytics mapping uploaded.**
+  * **Play Promotional Content:** **`Winter Bloom 2026`** (`ID 4831553379281356155`, `Dec 14–21`) is already approved/scheduled (`Not started`). **`Holiday Bloom 2026`** (`Dec 24–Jan 3`) paused at Step 3 Asset Library upload (`setInputFiles` blocked + `f67c74c3` hit `MODEL_PLACEHOLDER_M530` server error after restart).
+  * **Waiting / Next:** (1) Ajay go to upload `vc51` to `internal 100%`, (2) Holiday Bloom 16:9 image upload choice, (3) Direct `admob.google.com/v2/payments` `W-8BEN` check, (4) **`Fri Dec 11`** `W8` FCM verdict & `W10` post-`100%` `vc50` CSV.
 * **`Wed Dec 9, 08:15 IST` 3-Day (`Dec 7–9`) Country & User Pull (`Read-Only`, Humans Only):**
   * **3-Day Totals (`Dec 7–9`):** `39` unique DAU (`Dec 7: 24`, `Dec 8: 22`, `Dec 9 AM: 5`), `10` new, `75` sess, `881.9m`, **GA4 Ad `₹49.60` (`$0.53`, Est. AdMob `₹57.04` / `₹19.01/day`; `Dec 7 ₹28.18`, `Dec 8 ₹20.14`, `Dec 9 AM ₹1.28`)**; Rewarded **`₹44.43` (`89.6%`)**, Banner `₹5.16`, Interstitial `₹0.00`.
   * **Geos & Users:** Tier-1 `13u` (`8` new: `5` paid / `3` free) = **`₹42.98` (`86.7%`**, `US 11u ₹42.98`, `NZ 1u ₹0`, `GB 1u ₹0`), `IN 6u ₹3.05` (`6.1%`), `RoW 20u ₹3.57` (`7.2%`). Returning (`31u`) = `₹25.60` (`51.6%`) vs New (`10`, `SM-A546U ₹23.54`) = `₹23.89` (`48.2%`). Tier-1 `Dec 6` `D1 = 2/3 (67%)`, `Dec 7` `D2 = 1/4 (25%)`; `vc40+` `tutorial_complete = 6/9 (66.7%)`, `offer_tap = 0/12`, `app_exception = 0`.
