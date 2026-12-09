@@ -8,7 +8,7 @@
 > **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (**`release/2026-10-20-line-arrows` `2e3c514`** `1.0.1 vc5` offline-safe LIVE + `S0` store media & promo video live · **`feat/v1.1-engagement-upgrade` `c84b677`** `S1`–`S3` done, `S4` starting)  
 > **Notes Repository:** `https://github.com/ajay-waghmare/arrowbloom-notes.git` (`journal`)  
 > **Master `v1.1` Engagement Plan:** [`arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md`](../../arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md) · **1.1.0 Build Specs:** [`arrowbloom-notes/specs-1.1.0/00-README.md`](../../arrowbloom-notes/specs-1.1.0/00-README.md)  
-> **Latest Updated:** 2026-12-07 (`07:29 IST` — **`S2` (`3b747e7`) & `S3` (`c84b677`) Pushed · Emulator Backlog Handed to Claude · Starting `S4` ASAP**)
+> **Latest Updated:** 2026-12-09 (`09:16 IST` — **`1.0.2 (6)` Offline `S1–S8` Promoted to `Closed testing - Alpha` (`edit 15682180012447280031`, `In review`, `Managed publishing off`) Preserving `12 Testers / 11 of 14 Continuous Days` · `Owner QA` (`1`) Unchecked on Both `internal` & `alpha` (`Block Bloom Testers` `35` Checked)`)
 
 ---
 
@@ -65,6 +65,7 @@
 - **Deferred Live Verification Handed to Claude (`arrowbloom-notes/journal/2026-12-07.md` & `reviews/S{2..8}-self-check.md`):** SwiftShader AVD captures (`Pixel_8`, `Pixel Tablet`, `Pixel Fold`, split-screen, cutout, Chromebook mouse), `sample-{a,b,c}.ogg` voice choice, and `S8 §8` Compose UI test (`ui-test-junit4`/`robolectric`) queued before post-`~Dec 12` `vc6+` release prep (`AB-BUG-03`/`AB-BUG-04`).
 
 
-## `1.0.2 (vc6)` Play `internal` Preview Live (`2026-12-07`, `internal/v1.0.2-vc6` @ `0f429ae`)
-- Deployed offline-safe `S1–S8` preview **`1.0.2 (6)`** (`VIBRATE`-only, zero Ads/Firebase/Billing/`AD_ID` SDKs per `Incident #AB-001`) to Play **`internal`** ONLY (`edit 13145757902643737491`, **`completed`**, `sha256=097c9b6bc32a20bc…`, `3,995,548` B AAB, `158` pass / `1` skip in `PuzzleGeneratorTest`, `:app:lintRelease` `0` errors, `0 .so` 16 KB clean).
-- **`Closed testing - Alpha` remains untouched at `1.0.1 (5)`** (`12` testers, `~Dec 12` Prod gate). Post-`~Dec 12` full-SDK `1.1.0` (`feat/v1.1-engagement-upgrade`) must bump to **`vc7+`**.
+## `1.0.2 (vc6)` Play `internal` Preview Live (`2026-12-07`) & Promoted to `Closed testing - Alpha` (`2026-12-09 09:16 IST`)
+- **Offline Safety Verified Before Alpha Push (`internal/v1.0.2-vc6` @ `0f429ae`):** Manifest keeps `<uses-permission android:name="android.permission.VIBRATE" />` ONLY with `ADS_ENABLED`/`ANALYTICS_ENABLED`/`BILLING_ENABLED = false` and `0` third-party SDKs (`Incident #AB-001` compliant).
+- **`internal` (`Dec 7`):** **`1.0.2 (6)`** (`edit 13145757902643737491`, `completed`, `sha256=097c9b6bc32a20bc…`, `3,995,548` B AAB, `158` pass/`1` skip, `:app:lintRelease` `0` err, `0 .so` 16 KB clean) — **`Available to internal testers`** (`https://play.google.com/apps/internaltest/4701488149397707358`).
+- **`Closed testing - Alpha` (`Dec 9, 09:13–09:16 IST`):** Dry-run validated (`HTTP 200`) and committed **`1.0.2 (6)` (`completed`, `edit 15682180012447280031`)** onto `alpha` (`178` countries, `18,483` devices). Play Console (`f420f175`, `final_step_24.png`) confirms **`Managed publishing off`** (`1.0.2 (6)` `In review • Start full rollout`, running quick checks `Up to 14 minutes remaining`; `1.0.1 (5)` stays `Available to selected testers` until review finishes and auto-publishes), **`12 testers opted in for 11 days continuously`** (`Apply for production` disabled until day `14`), and **`Block Bloom Testers` (`35`) CHECKED / `Owner QA` (`1`) UNCHECKED** on both `alpha` (`https://play.google.com/apps/testing/com.aweagle.arrowbloom`) and `internal`. Post-`~Dec 12` full-SDK `1.1.0` (`feat/v1.1-engagement-upgrade`) still targets **`vc7+`**.
