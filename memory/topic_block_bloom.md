@@ -5,11 +5,15 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (`main` synced with `release/vc50`)  
-> **Latest Updated:** 2026-12-08 (`22:50 IST` — **Immediate Audit Actions Shipped: `BlockBloom-Tier1-EN` Paused (`₹3,271.34` Saved) · Firebase `RC v14` (`Winter Bloom 2026`, `0` Conditions) Published · Play `O-3` Video Verified Live (`14` Locales + `Tier1-EN`) · `Oct 22` Review Replied · Tanzania VAT Checked · `release/vc50 -> main` Merged**): [`journal/2026-12-08.md`](../journal/2026-12-08.md))
+> **Latest Updated:** 2026-12-09 (`08:15 IST` — **3-Day `Dec 7–9` Country & User Pull: `39` DAU / `10` New / `₹49.60` GA4; Tier-1 `86.7%`; `vc50` `91.4%` Rev & `0` Crashes; `Dec 8` Final `₹20.14`**: [`journal/2026-12-09.md`](../journal/2026-12-09.md))
 
 ---
 
-## 0. ➡ Current Status (`Dec 8, 22:50 IST` · `vc50 100%` Prod on `main` · Ads Bleed Paused · `RC v14` Winter Bloom Live)
+## 0. ➡ Current Status (`Dec 9, 08:15 IST` · `vc50 100%` Prod · Ads Paused · `RC v14` Winter Bloom · `release/vc51` WIP)
+* **`Wed Dec 9, 08:15 IST` 3-Day (`Dec 7–9`) Country & User Pull (`Read-Only`, Humans Only):**
+  * **3-Day Totals (`Dec 7–9`):** `39` unique DAU (`Dec 7: 24`, `Dec 8: 22`, `Dec 9 AM: 5`), `10` new, `75` sess, `881.9m`, **GA4 Ad `₹49.60` (`$0.53`, Est. AdMob `₹57.04` / `₹19.01/day`; `Dec 7 ₹28.18`, `Dec 8 ₹20.14`, `Dec 9 AM ₹1.28`)**; Rewarded **`₹44.43` (`89.6%`)**, Banner `₹5.16`, Interstitial `₹0.00`.
+  * **Geos & Users:** Tier-1 `13u` (`8` new: `5` paid / `3` free) = **`₹42.98` (`86.7%`**, `US 11u ₹42.98`, `NZ 1u ₹0`, `GB 1u ₹0`), `IN 6u ₹3.05` (`6.1%`), `RoW 20u ₹3.57` (`7.2%`). Returning (`31u`) = `₹25.60` (`51.6%`) vs New (`10`, `SM-A546U ₹23.54`) = `₹23.89` (`48.2%`). Tier-1 `Dec 6` `D1 = 2/3 (67%)`, `Dec 7` `D2 = 1/4 (25%)`; `vc40+` `tutorial_complete = 6/9 (66.7%)`, `offer_tap = 0/12`, `app_exception = 0`.
+  * **`vc50 (1.20.4)` (`vc46-verify` `Dec 6–9`):** **`19u` / `₹45.35` (`91.4%` of 3d rev)**, **`no FAIL`** (`0/18` crashes, `RC v14 PASS`, `review_prompt` `1/4` launched, `notif_card` `1/4` `25%`, `Reminders` `4` shown / `1` opened, **FCM `73u` recv [`9` T1] / `2u` open `2.7%`**).
 * **`Mon Dec 8, 22:50 IST` Immediate Audit Fixes Executed ([`journal/2026-12-08.md`](../journal/2026-12-08.md), [`active-bug-list.md`](../active-bug-list.md)):**
   * **Google Ads Paused (`BB-BUG-07` Mitigated):** Paused **`BlockBloom-Tier1-EN`** cleanly (`App-1` `Paused`, `"None of your ads are running"`). Settled `Dec 4–8` spend closed at **`₹886.87` / `29.00` Ads inst (`₹30.58` CPI; `Dec 8` closed `₹141.92` / `4` inst)** preserving **`₹3,271.34` wallet** (`Dec` net cost `₹1,040.13`); unrelated `cryptocurrency` alert is for `blockbloom.com`. Root-cause GDN `21/29` install-to-open loss + add automated rule before any Stage 1 resume.
   * **Firebase `RC v14` Live & API-Verified (`BB-BUG-08` LiveOps Cleared):** Deleted `autumn_bloom_challenge` and `BlockBloom Android E1` (`0` conditions), published **`winter_bloom_2026`** (`2026-12-14`..`2026-12-21`, `COIN_BOOST 1.5x`, `theme: "winter"`, `7` locales, `LINES` `30/300` -> `80/10` -> `150/frost` verified in `Skins.kt`).
