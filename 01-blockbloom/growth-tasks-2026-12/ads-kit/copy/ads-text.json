@@ -1,0 +1,177 @@
+{
+  "_about": "Google Ads App campaign text. Headlines max 30 characters, descriptions max 90. 'en' = English for low-cost markets (India, Philippines, Nigeria...), 'en-tier1' = US/GB/CA/AU/NZ/IE. Arrow Bloom ads start only after its production launch. 'seasonal' rows run only during the event dates.",
+  "arrowBloom": {
+    "en": {
+      "headlines": [
+        "Every arrow blooms a flower",
+        "Calm arrow puzzle, no timer",
+        "Tap arrows out, grow a garden",
+        "One daily board for everyone",
+        "Free to play, plays offline"
+      ],
+      "descriptions": [
+        "Tap an arrow and it slides out along its path. Find the right order to clear the board.",
+        "Every escape opens a flower on the rim. Clear boards and watch your garden grow.",
+        "No timer, no rush. Thousands of levels across colourful gardens, then Infinite Bloom.",
+        "Daily Bloom: one board a day, the same for everyone. Keep a gentle streak going.",
+        "Free to play and plays offline. Hints light the way when a board gets tricky."
+      ]
+    },
+    "en-tier1": {
+      "headlines": [
+        "A calm puzzle for your evening",
+        "Arrows out, flowers bloom",
+        "No timer. Plays offline.",
+        "One board a day, for everyone",
+        "Free to play logic puzzle"
+      ],
+      "descriptions": [
+        "Unwind with a calm logic puzzle: tap arrows out in the right order, watch flowers bloom.",
+        "No timer, no rush. Think at your own pace and grow a garden, one board at a time.",
+        "A Daily Bloom each day, the same board for everyone. Share your stars, not spoilers.",
+        "Thousands of levels across colorful gardens, from Meadow to Moonlight Cove.",
+        "Free to play. Plays offline on a flight, a commute or a quiet night in."
+      ]
+    },
+    "es-419": {
+      "headlines": [
+        "Cada flecha se vuelve flor",
+        "Puzzle de flechas sin tiempo",
+        "Toca, desliza y haz florecer",
+        "Un tablero diario para todos",
+        "Juego gratis y sin conexión"
+      ],
+      "descriptions": [
+        "Toca una flecha y se desliza por su camino. Busca el orden correcto y despeja el tablero.",
+        "Cada salida abre una flor en el borde. Despeja tableros y mira crecer tu jardín.",
+        "Sin cronómetro ni prisas. Miles de niveles en jardines de colores y Flor infinita.",
+        "Flor diaria: un tablero al día, el mismo para todos. Mantén tu racha con calma.",
+        "Gratis para jugar y funciona sin conexión. Las pistas te ayudan cuando lo necesitas."
+      ]
+    },
+    "pt-BR": {
+      "headlines": [
+        "Cada seta vira uma flor",
+        "Jogo de setas sem cronômetro",
+        "Toque, deslize e floresça",
+        "Um desafio diário para todos",
+        "Grátis e funciona offline"
+      ],
+      "descriptions": [
+        "Toque numa seta e ela sai pelo próprio caminho. Ache a ordem certa e limpe o tabuleiro.",
+        "Cada saída abre uma flor na borda. Limpe tabuleiros e veja seu jardim crescer.",
+        "Sem cronômetro, sem pressa. Milhares de níveis em jardins coloridos e a Flor infinita.",
+        "Flor do dia: um tabuleiro por dia, o mesmo para todo mundo. Mantenha sua sequência.",
+        "Grátis para jogar e funciona offline. Dicas ajudam quando o tabuleiro aperta."
+      ]
+    },
+    "id": {
+      "headlines": [
+        "Setiap panah jadi bunga",
+        "Puzzle panah tanpa timer",
+        "Ketuk panah, kebun mekar",
+        "Satu papan harian untuk semua",
+        "Gratis dimainkan, bisa offline"
+      ],
+      "descriptions": [
+        "Ketuk panah dan ia meluncur keluar. Temukan urutan yang tepat untuk mengosongkan papan.",
+        "Setiap panah yang lolos membuka bunga di tepi papan. Lihat kebunmu tumbuh.",
+        "Tanpa timer, tanpa buru-buru. Ribuan level di taman-taman penuh warna.",
+        "Daily Bloom: satu papan sehari, sama untuk semua pemain. Jaga runtunanmu dengan santai.",
+        "Gratis dimainkan dan bisa offline. Petunjuk siap membantu saat papan terasa sulit."
+      ]
+    }
+  },
+  "blockBloom": {
+    "en": {
+      "headlines": [
+        "Calm 8x8 block puzzle",
+        "Fill a row, watch it bloom",
+        "No timer, no wifi needed",
+        "Free to play block puzzle",
+        "A fresh daily challenge"
+      ],
+      "descriptions": [
+        "Drag blocks onto an 8x8 grid. Fill a row or column and it clears with a soft bloom.",
+        "Clear lines together to build combos. One piece can clear a row and a column at once.",
+        "No timer and no rush. Play offline on a flight, a commute or a quiet break.",
+        "A daily challenge with its own goal, and a streak shield once you reach seven days.",
+        "Free to play. Classic and Adventure modes, with Hammer, Undo and Shuffle helpers."
+      ],
+      "seasonal": {
+        "dates": "24 Dec - 3 Jan (Holiday Bloom)",
+        "headlines": ["Holiday Bloom: double coins"],
+        "descriptions": ["Holiday Bloom runs 24 Dec to 3 Jan: coins count double while you play."]
+      }
+    },
+    "en-tier1": {
+      "headlines": [
+        "A calm block puzzle break",
+        "8x8 puzzle, no timer",
+        "Plays offline, anywhere",
+        "Clear lines, build combos",
+        "Free to play brain game"
+      ],
+      "descriptions": [
+        "Unwind with a classic 8x8 block puzzle. Place pieces, clear lines, keep the board tidy.",
+        "No timer, no wifi needed. A relaxing logic break on a flight or a quiet evening.",
+        "Five glowing board themes, color-blind patterns and gentle sound settings.",
+        "A daily challenge with its own goal, and a streak shield once you reach seven days.",
+        "Free to play. Classic and Adventure modes, with Hammer, Undo and Shuffle helpers."
+      ],
+      "seasonal": {
+        "dates": "24 Dec - 3 Jan (Holiday Bloom)",
+        "headlines": ["Holiday Bloom: double coins"],
+        "descriptions": ["Holiday Bloom runs Dec 24 to Jan 3: coins count double while you play."]
+      }
+    },
+    "es-419": {
+      "headlines": [
+        "Puzzle de bloques 8x8",
+        "Llena una fila y florece",
+        "Sin tiempo y sin wifi",
+        "Juego gratis de bloques",
+        "Un desafío cada día"
+      ],
+      "descriptions": [
+        "Arrastra bloques a una cuadrícula de 8x8. Llena una fila o columna y desaparece.",
+        "Limpia varias líneas a la vez para hacer combos y mantener el tablero despejado.",
+        "Sin cronómetro ni prisas. Juega sin conexión en el bus, el metro o un descanso.",
+        "Un desafío diario con su propia meta y un escudo de racha al llegar a siete días.",
+        "Gratis para jugar. Modos Clásico y Aventura, con ayudas cuando el tablero se llena."
+      ]
+    },
+    "pt-BR": {
+      "headlines": [
+        "Quebra-cabeça de blocos 8x8",
+        "Complete a linha e floresça",
+        "Sem tempo e sem wi-fi",
+        "Jogo de blocos grátis",
+        "Um desafio todo dia"
+      ],
+      "descriptions": [
+        "Arraste blocos para a grade 8x8. Complete uma linha ou coluna e ela some.",
+        "Limpe várias linhas de uma vez para fazer combos e manter o tabuleiro livre.",
+        "Sem cronômetro, sem pressa. Jogue offline no ônibus, no metrô ou numa pausa.",
+        "Um desafio diário com meta própria e um escudo de sequência ao chegar a sete dias.",
+        "Grátis para jogar. Modos Clássico e Aventura, com ajudas quando a grade aperta."
+      ]
+    },
+    "id": {
+      "headlines": [
+        "Puzzle balok 8x8 santai",
+        "Penuhi baris, lihat mekar",
+        "Tanpa timer, tanpa wifi",
+        "Game balok gratis",
+        "Tantangan setiap hari"
+      ],
+      "descriptions": [
+        "Seret balok ke papan 8x8. Penuhi baris atau kolom, lalu semuanya hilang dan mekar.",
+        "Hapus beberapa baris sekaligus untuk combo dan jaga papan tetap lega.",
+        "Tanpa timer, tanpa buru-buru. Main offline di bus, kereta, atau saat istirahat.",
+        "Tantangan harian dengan target sendiri, plus perisai runtunan setelah tujuh hari.",
+        "Gratis dimainkan. Mode Klasik dan Petualangan, dengan bantuan saat papan penuh."
+      ]
+    }
+  }
+}

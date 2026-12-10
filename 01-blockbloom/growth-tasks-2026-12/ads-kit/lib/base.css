@@ -1,0 +1,15 @@
+@font-face { font-family: "Nunito"; src: url("../assets/fonts/Nunito-var.woff2") format("woff2"); font-weight: 200 1000; font-display: block; }
+@font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-var.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { margin: 0; overflow: hidden; }
+body { font-family: "Inter", sans-serif; -webkit-font-smoothing: antialiased; }
+.ad { position: relative; overflow: hidden; }
+.abs { position: absolute; }
+.hl { font-family: "Nunito", sans-serif; font-weight: 900; letter-spacing: -0.015em; line-height: 1.0; }
+.ui { font-family: "Inter", sans-serif; }
+.brand { display: flex; align-items: center; }
+.brand img { display: block; object-fit: cover; }
+.brand .name { font-family: "Nunito", sans-serif; font-weight: 900; line-height: 1.05; letter-spacing: -0.01em; }
+.brand .sub { font-family: "Inter", sans-serif; font-weight: 600; line-height: 1.2; }
+.center { display: flex; align-items: center; justify-content: center; }
+svg { display: block; }

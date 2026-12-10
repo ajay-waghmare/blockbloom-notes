@@ -1,0 +1,425 @@
+Bloom marketing copy check
+checks run: 794
+failures: 0
+
+Detail (ok lines):
+ok    listing en-US: title 25/30
+ok    listing en-US: short 80/80
+ok    listing en-US: full 2726/4000
+ok    listing de-DE: title 25/30
+ok    listing de-DE: short 80/80
+ok    listing de-DE: full 2965/4000
+ok    listing es-ES: title 29/30
+ok    listing es-ES: short 80/80
+ok    listing es-ES: full 2951/4000
+ok    listing es-419: title 30/30
+ok    listing es-419: short 80/80
+ok    listing es-419: full 2975/4000
+ok    listing ja-JP: title 18/30
+ok    listing ja-JP: short 42/80
+ok    listing ja-JP: full 1230/4000
+ok    listing ko-KR: title 19/30
+ok    listing ko-KR: short 48/80
+ok    listing ko-KR: full 1426/4000
+ok    listing pt-BR: title 26/30
+ok    listing pt-BR: short 80/80
+ok    listing pt-BR: full 2842/4000
+ok    listing tr-TR: title 23/30
+ok    listing tr-TR: short 78/80
+ok    listing tr-TR: full 2726/4000
+ok    whatsnew en-US: notes 429/500
+ok    whatsnew de-DE: notes 486/500
+ok    whatsnew es-ES: notes 482/500
+ok    whatsnew es-419: notes 483/500
+ok    whatsnew ja-JP: notes 215/500
+ok    whatsnew ko-KR: notes 226/500
+ok    whatsnew pt-BR: notes 486/500
+ok    whatsnew tr-TR: notes 475/500
+ok    ads arrowBloom en: headline 1 27/30
+ok    ads arrowBloom en: headline 2 27/30
+ok    ads arrowBloom en: headline 3 29/30
+ok    ads arrowBloom en: headline 4 28/30
+ok    ads arrowBloom en: headline 5 27/30
+ok    ads arrowBloom en: description 1 87/90
+ok    ads arrowBloom en: description 2 80/90
+ok    ads arrowBloom en: description 3 85/90
+ok    ads arrowBloom en: description 4 80/90
+ok    ads arrowBloom en: description 5 77/90
+ok    ads arrowBloom en-tier1: headline 1 30/30
+ok    ads arrowBloom en-tier1: headline 2 25/30
+ok    ads arrowBloom en-tier1: headline 3 24/30
+ok    ads arrowBloom en-tier1: headline 4 29/30
+ok    ads arrowBloom en-tier1: headline 5 25/30
+ok    ads arrowBloom en-tier1: description 1 88/90
+ok    ads arrowBloom en-tier1: description 2 81/90
+ok    ads arrowBloom en-tier1: description 3 84/90
+ok    ads arrowBloom en-tier1: description 4 75/90
+ok    ads arrowBloom en-tier1: description 5 71/90
+ok    ads arrowBloom es-419: headline 1 26/30
+ok    ads arrowBloom es-419: headline 2 28/30
+ok    ads arrowBloom es-419: headline 3 28/30
+ok    ads arrowBloom es-419: headline 4 28/30
+ok    ads arrowBloom es-419: headline 5 27/30
+ok    ads arrowBloom es-419: description 1 89/90
+ok    ads arrowBloom es-419: description 2 80/90
+ok    ads arrowBloom es-419: description 3 82/90
+ok    ads arrowBloom es-419: description 4 79/90
+ok    ads arrowBloom es-419: description 5 84/90
+ok    ads arrowBloom pt-BR: headline 1 23/30
+ok    ads arrowBloom pt-BR: headline 2 28/30
+ok    ads arrowBloom pt-BR: headline 3 25/30
+ok    ads arrowBloom pt-BR: headline 4 28/30
+ok    ads arrowBloom pt-BR: headline 5 25/30
+ok    ads arrowBloom pt-BR: description 1 87/90
+ok    ads arrowBloom pt-BR: description 2 78/90
+ok    ads arrowBloom pt-BR: description 3 86/90
+ok    ads arrowBloom pt-BR: description 4 83/90
+ok    ads arrowBloom pt-BR: description 5 77/90
+ok    ads arrowBloom id: headline 1 23/30
+ok    ads arrowBloom id: headline 2 24/30
+ok    ads arrowBloom id: headline 3 24/30
+ok    ads arrowBloom id: headline 4 29/30
+ok    ads arrowBloom id: headline 5 30/30
+ok    ads arrowBloom id: description 1 87/90
+ok    ads arrowBloom id: description 2 74/90
+ok    ads arrowBloom id: description 3 70/90
+ok    ads arrowBloom id: description 4 87/90
+ok    ads arrowBloom id: description 5 82/90
+ok    ads blockBloom en: headline 1 21/30
+ok    ads blockBloom en: headline 2 26/30
+ok    ads blockBloom en: headline 3 24/30
+ok    ads blockBloom en: headline 4 25/30
+ok    ads blockBloom en: headline 5 23/30
+ok    ads blockBloom en: description 1 83/90
+ok    ads blockBloom en: description 2 85/90
+ok    ads blockBloom en: description 3 75/90
+ok    ads blockBloom en: description 4 83/90
+ok    ads blockBloom en: description 5 81/90
+ok    ads blockBloom en: seasonal headline 1 27/30
+ok    ads blockBloom en: seasonal description 1 70/90
+ok    ads blockBloom en-tier1: headline 1 25/30
+ok    ads blockBloom en-tier1: headline 2 20/30
+ok    ads blockBloom en-tier1: headline 3 23/30
+ok    ads blockBloom en-tier1: headline 4 25/30
+ok    ads blockBloom en-tier1: headline 5 23/30
+ok    ads blockBloom en-tier1: description 1 87/90
+ok    ads blockBloom en-tier1: description 2 80/90
+ok    ads blockBloom en-tier1: description 3 74/90
+ok    ads blockBloom en-tier1: description 4 83/90
+ok    ads blockBloom en-tier1: description 5 81/90
+ok    ads blockBloom en-tier1: seasonal headline 1 27/30
+ok    ads blockBloom en-tier1: seasonal description 1 70/90
+ok    ads blockBloom es-419: headline 1 21/30
+ok    ads blockBloom es-419: headline 2 24/30
+ok    ads blockBloom es-419: headline 3 21/30
+ok    ads blockBloom es-419: headline 4 23/30
+ok    ads blockBloom es-419: headline 5 19/30
+ok    ads blockBloom es-419: description 1 80/90
+ok    ads blockBloom es-419: description 2 80/90
+ok    ads blockBloom es-419: description 3 79/90
+ok    ads blockBloom es-419: description 4 81/90
+ok    ads blockBloom es-419: description 5 83/90
+ok    ads blockBloom pt-BR: headline 1 27/30
+ok    ads blockBloom pt-BR: headline 2 27/30
+ok    ads blockBloom pt-BR: headline 3 21/30
+ok    ads blockBloom pt-BR: headline 4 21/30
+ok    ads blockBloom pt-BR: headline 5 19/30
+ok    ads blockBloom pt-BR: description 1 73/90
+ok    ads blockBloom pt-BR: description 2 76/90
+ok    ads blockBloom pt-BR: description 3 76/90
+ok    ads blockBloom pt-BR: description 4 82/90
+ok    ads blockBloom pt-BR: description 5 79/90
+ok    ads blockBloom id: headline 1 23/30
+ok    ads blockBloom id: headline 2 25/30
+ok    ads blockBloom id: headline 3 23/30
+ok    ads blockBloom id: headline 4 17/30
+ok    ads blockBloom id: headline 5 21/30
+ok    ads blockBloom id: description 1 82/90
+ok    ads blockBloom id: description 2 69/90
+ok    ads blockBloom id: description 3 79/90
+ok    ads blockBloom id: description 4 81/90
+ok    ads blockBloom id: description 5 79/90
+ok    social.md:19: on-screen 4 words
+ok    social.md:20: caption 99/150
+ok    social.md:26: on-screen 5 words
+ok    social.md:27: caption 66/150
+ok    social.md:33: on-screen 6 words
+ok    social.md:34: caption 114/150
+ok    social.md:40: on-screen 5 words
+ok    social.md:41: caption 111/150
+ok    social.md:47: on-screen 4 words
+ok    social.md:48: caption 73/150
+ok    social.md:54: on-screen 5 words
+ok    social.md:55: caption 90/150
+ok    social.md:61: on-screen 4 words
+ok    social.md:62: caption 104/150
+ok    social.md:68: on-screen 3 words
+ok    social.md:69: caption 71/150
+ok    social.md:75: on-screen 4 words
+ok    social.md:76: caption 95/150
+ok    social.md:82: on-screen 6 words
+ok    social.md:83: caption 106/150
+ok    social.md:87: static caption 85/150
+ok    social.md:88: static caption 115/150
+ok    social.md:89: static caption 84/150
+ok    social.md:90: static caption 85/150
+ok    social.md:91: static caption 96/150
+ok    social.md:100: on-screen 5 words
+ok    social.md:101: caption 88/150
+ok    social.md:107: on-screen 4 words
+ok    social.md:108: caption 81/150
+ok    social.md:114: on-screen 5 words
+ok    social.md:115: caption 89/150
+ok    social.md:121: on-screen 5 words
+ok    social.md:122: caption 75/150
+ok    social.md:128: on-screen 5 words
+ok    social.md:129: caption 69/150
+ok    social.md:135: on-screen 4 words
+ok    social.md:136: caption 83/150
+ok    social.md:142: on-screen 4 words
+ok    social.md:143: caption 101/150
+ok    social.md:149: on-screen 4 words
+ok    social.md:150: caption 87/150
+ok    social.md:156: on-screen 4 words
+ok    social.md:157: caption 62/150
+ok    social.md:163: on-screen 5 words
+ok    social.md:164: caption 75/150
+ok    social.md:168: static caption 73/150
+ok    social.md:169: static caption 99/150
+ok    social.md:170: static caption 79/150
+ok    social.md:171: static caption 63/150
+ok    social.md:172: static caption 86/150
+ok    social.md: 20 video ideas
+ok    social.md: 10 static captions
+ok    push.md:18 BB-WB-01: title 23/40
+ok    push.md:18 BB-WB-01: body 62/90
+ok    push.md:19 BB-WB-02: title 30/40
+ok    push.md:19 BB-WB-02: body 61/90
+ok    push.md:20 BB-WB-03: title 34/40
+ok    push.md:20 BB-WB-03: body 71/90
+ok    push.md:21 BB-WB-04: title 39/40
+ok    push.md:21 BB-WB-04: body 58/90
+ok    push.md:22 BB-WB-05: title 21/40
+ok    push.md:22 BB-WB-05: body 60/90
+ok    push.md:23 BB-WB-06: title 22/40
+ok    push.md:23 BB-WB-06: body 67/90
+ok    push.md:24 BB-WB-07: title 29/40
+ok    push.md:24 BB-WB-07: body 60/90
+ok    push.md:25 BB-WB-08: title 32/40
+ok    push.md:25 BB-WB-08: body 66/90
+ok    push.md:26 BB-WB-09: title 28/40
+ok    push.md:26 BB-WB-09: body 68/90
+ok    push.md:27 BB-WB-10: title 27/40
+ok    push.md:27 BB-WB-10: body 63/90
+ok    push.md:35 BB-EV-01: title 20/40
+ok    push.md:35 BB-EV-01: body 55/90
+ok    push.md:36 BB-EV-02: title 28/40
+ok    push.md:36 BB-EV-02: body 65/90
+ok    push.md:37 BB-EV-03: title 25/40
+ok    push.md:37 BB-EV-03: body 66/90
+ok    push.md:38 BB-EV-04: title 33/40
+ok    push.md:38 BB-EV-04: body 70/90
+ok    push.md:39 BB-EV-05: title 31/40
+ok    push.md:39 BB-EV-05: body 61/90
+ok    push.md:40 BB-EV-06: title 30/40
+ok    push.md:40 BB-EV-06: body 66/90
+ok    push.md:41 BB-EV-07: title 25/40
+ok    push.md:41 BB-EV-07: body 69/90
+ok    push.md:42 BB-EV-08: title 29/40
+ok    push.md:42 BB-EV-08: body 65/90
+ok    push.md:43 BB-EV-09: title 29/40
+ok    push.md:43 BB-EV-09: body 71/90
+ok    push.md:44 BB-EV-10: title 27/40
+ok    push.md:44 BB-EV-10: body 54/90
+ok    push.md:56 AB-R-01: title 25/40
+ok    push.md:56 AB-R-01: body 52/90
+ok    push.md:57 AB-R-02: title 28/40
+ok    push.md:57 AB-R-02: body 57/90
+ok    push.md:58 AB-R-03: title 24/40
+ok    push.md:58 AB-R-03: body 63/90
+ok    push.md:59 AB-R-04: title 23/40
+ok    push.md:59 AB-R-04: body 62/90
+ok    push.md:60 AB-R-05: title 28/40
+ok    push.md:60 AB-R-05: body 59/90
+ok    push.md:61 AB-R-06: title 24/40
+ok    push.md:61 AB-R-06: body 68/90
+ok    push.md:62 AB-R-07: title 23/40
+ok    push.md:62 AB-R-07: body 58/90
+ok    push.md:63 AB-R-08: title 21/40
+ok    push.md:63 AB-R-08: body 52/90
+ok    push.md:64 AB-R-09: title 20/40
+ok    push.md:64 AB-R-09: body 59/90
+ok    push.md:65 AB-R-10: title 29/40
+ok    push.md:65 AB-R-10: body 67/90
+ok    push.md:73 AB-R-01: title 30/40
+ok    push.md:73 AB-R-01: body 48/90
+ok    push.md:74 AB-R-02: title 26/40
+ok    push.md:74 AB-R-02: body 66/90
+ok    push.md:75 AB-R-03: title 27/40
+ok    push.md:75 AB-R-03: body 59/90
+ok    push.md:76 AB-R-04: title 24/40
+ok    push.md:76 AB-R-04: body 56/90
+ok    push.md:77 AB-R-05: title 30/40
+ok    push.md:77 AB-R-05: body 73/90
+ok    push.md:78 AB-R-06: title 24/40
+ok    push.md:78 AB-R-06: body 69/90
+ok    push.md:79 AB-R-07: title 28/40
+ok    push.md:79 AB-R-07: body 45/90
+ok    push.md:80 AB-R-08: title 25/40
+ok    push.md:80 AB-R-08: body 63/90
+ok    push.md:81 AB-R-09: title 31/40
+ok    push.md:81 AB-R-09: body 58/90
+ok    push.md:82 AB-R-10: title 35/40
+ok    push.md:82 AB-R-10: body 73/90
+ok    push.md:88 AB-R-01: title 30/40
+ok    push.md:88 AB-R-01: body 50/90
+ok    push.md:89 AB-R-02: title 26/40
+ok    push.md:89 AB-R-02: body 53/90
+ok    push.md:90 AB-R-03: title 32/40
+ok    push.md:90 AB-R-03: body 52/90
+ok    push.md:91 AB-R-04: title 22/40
+ok    push.md:91 AB-R-04: body 49/90
+ok    push.md:92 AB-R-05: title 32/40
+ok    push.md:92 AB-R-05: body 61/90
+ok    push.md:93 AB-R-06: title 30/40
+ok    push.md:93 AB-R-06: body 82/90
+ok    push.md:94 AB-R-07: title 32/40
+ok    push.md:94 AB-R-07: body 51/90
+ok    push.md:95 AB-R-08: title 32/40
+ok    push.md:95 AB-R-08: body 65/90
+ok    push.md:96 AB-R-09: title 28/40
+ok    push.md:96 AB-R-09: body 77/90
+ok    push.md:97 AB-R-10: title 31/40
+ok    push.md:97 AB-R-10: body 59/90
+ok    push.md:103 AB-R-01: title 23/40
+ok    push.md:103 AB-R-01: body 19/90
+ok    push.md:104 AB-R-02: title 23/40
+ok    push.md:104 AB-R-02: body 26/90
+ok    push.md:105 AB-R-03: title 13/40
+ok    push.md:105 AB-R-03: body 25/90
+ok    push.md:106 AB-R-04: title 12/40
+ok    push.md:106 AB-R-04: body 23/90
+ok    push.md:107 AB-R-05: title 12/40
+ok    push.md:107 AB-R-05: body 21/90
+ok    push.md:108 AB-R-06: title 25/40
+ok    push.md:108 AB-R-06: body 36/90
+ok    push.md:109 AB-R-07: title 10/40
+ok    push.md:109 AB-R-07: body 24/90
+ok    push.md:110 AB-R-08: title 10/40
+ok    push.md:110 AB-R-08: body 26/90
+ok    push.md:111 AB-R-09: title 12/40
+ok    push.md:111 AB-R-09: body 28/90
+ok    push.md:112 AB-R-10: title 14/40
+ok    push.md:112 AB-R-10: body 30/90
+ok    push.md:118 AB-R-01: title 17/40
+ok    push.md:118 AB-R-01: body 25/90
+ok    push.md:119 AB-R-02: title 25/40
+ok    push.md:119 AB-R-02: body 27/90
+ok    push.md:120 AB-R-03: title 14/40
+ok    push.md:120 AB-R-03: body 29/90
+ok    push.md:121 AB-R-04: title 12/40
+ok    push.md:121 AB-R-04: body 22/90
+ok    push.md:122 AB-R-05: title 14/40
+ok    push.md:122 AB-R-05: body 29/90
+ok    push.md:123 AB-R-06: title 23/40
+ok    push.md:123 AB-R-06: body 41/90
+ok    push.md:124 AB-R-07: title 11/40
+ok    push.md:124 AB-R-07: body 22/90
+ok    push.md:125 AB-R-08: title 10/40
+ok    push.md:125 AB-R-08: body 31/90
+ok    push.md:126 AB-R-09: title 10/40
+ok    push.md:126 AB-R-09: body 30/90
+ok    push.md:127 AB-R-10: title 16/40
+ok    push.md:127 AB-R-10: body 37/90
+ok    push.md:133 AB-R-01: title 30/40
+ok    push.md:133 AB-R-01: body 56/90
+ok    push.md:134 AB-R-02: title 30/40
+ok    push.md:134 AB-R-02: body 47/90
+ok    push.md:135 AB-R-03: title 27/40
+ok    push.md:135 AB-R-03: body 54/90
+ok    push.md:136 AB-R-04: title 28/40
+ok    push.md:136 AB-R-04: body 54/90
+ok    push.md:137 AB-R-05: title 35/40
+ok    push.md:137 AB-R-05: body 60/90
+ok    push.md:138 AB-R-06: title 26/40
+ok    push.md:138 AB-R-06: body 74/90
+ok    push.md:139 AB-R-07: title 22/40
+ok    push.md:139 AB-R-07: body 48/90
+ok    push.md:140 AB-R-08: title 29/40
+ok    push.md:140 AB-R-08: body 55/90
+ok    push.md:141 AB-R-09: title 30/40
+ok    push.md:141 AB-R-09: body 72/90
+ok    push.md:142 AB-R-10: title 29/40
+ok    push.md:142 AB-R-10: body 72/90
+ok    push.md:148 AB-R-01: title 23/40
+ok    push.md:148 AB-R-01: body 48/90
+ok    push.md:149 AB-R-02: title 32/40
+ok    push.md:149 AB-R-02: body 45/90
+ok    push.md:150 AB-R-03: title 23/40
+ok    push.md:150 AB-R-03: body 47/90
+ok    push.md:151 AB-R-04: title 29/40
+ok    push.md:151 AB-R-04: body 44/90
+ok    push.md:152 AB-R-05: title 21/40
+ok    push.md:152 AB-R-05: body 60/90
+ok    push.md:153 AB-R-06: title 25/40
+ok    push.md:153 AB-R-06: body 73/90
+ok    push.md:154 AB-R-07: title 21/40
+ok    push.md:154 AB-R-07: body 46/90
+ok    push.md:155 AB-R-08: title 28/40
+ok    push.md:155 AB-R-08: body 53/90
+ok    push.md:156 AB-R-09: title 23/40
+ok    push.md:156 AB-R-09: body 47/90
+ok    push.md:157 AB-R-10: title 28/40
+ok    push.md:157 AB-R-10: body 69/90
+ok    push.md: BB-WB 10 variants
+ok    push.md: BB-EV 10 variants
+ok    push.md: AB-R 70 rows (10 x 7 languages)
+ok    crosspromo.md:16 XP-BA-01: headline 17/25
+ok    crosspromo.md:16 XP-BA-01: body 87/90
+ok    crosspromo.md:17 XP-BA-02: headline 19/25
+ok    crosspromo.md:17 XP-BA-02: body 76/90
+ok    crosspromo.md:18 XP-BA-03: headline 20/25
+ok    crosspromo.md:18 XP-BA-03: body 76/90
+ok    crosspromo.md:19 XP-BA-04: headline 20/25
+ok    crosspromo.md:19 XP-BA-04: body 83/90
+ok    crosspromo.md:20 XP-BA-05: headline 21/25
+ok    crosspromo.md:20 XP-BA-05: body 79/90
+ok    crosspromo.md:21 XP-BA-06: headline 25/25
+ok    crosspromo.md:21 XP-BA-06: body 79/90
+ok    crosspromo.md:27 XP-AB-01: headline 23/25
+ok    crosspromo.md:27 XP-AB-01: body 81/90
+ok    crosspromo.md:28 XP-AB-02: headline 25/25
+ok    crosspromo.md:28 XP-AB-02: body 78/90
+ok    crosspromo.md:29 XP-AB-03: headline 21/25
+ok    crosspromo.md:29 XP-AB-03: body 80/90
+ok    crosspromo.md:30 XP-AB-04: headline 21/25
+ok    crosspromo.md:30 XP-AB-04: body 77/90
+ok    crosspromo.md:31 XP-AB-05: headline 19/25
+ok    crosspromo.md:31 XP-AB-05: body 71/90
+ok    crosspromo.md:32 XP-AB-06: headline 19/25
+ok    crosspromo.md:32 XP-AB-06: body 78/90
+ok    crosspromo.md:40 XP-BA-01-de: headline 20/25
+ok    crosspromo.md:40 XP-BA-01-de: body 90/90
+ok    crosspromo.md:41 XP-BA-01-es: headline 20/25
+ok    crosspromo.md:41 XP-BA-01-es: body 86/90
+ok    crosspromo.md:42 XP-BA-01-ja: headline 9/25
+ok    crosspromo.md:42 XP-BA-01-ja: body 41/90
+ok    crosspromo.md:43 XP-BA-01-ko: headline 12/25
+ok    crosspromo.md:43 XP-BA-01-ko: body 47/90
+ok    crosspromo.md:44 XP-BA-01-pt: headline 19/25
+ok    crosspromo.md:44 XP-BA-01-pt: body 78/90
+ok    crosspromo.md:45 XP-BA-01-tr: headline 16/25
+ok    crosspromo.md:45 XP-BA-01-tr: body 86/90
+ok    crosspromo.md:46 XP-AB-01-de: headline 23/25
+ok    crosspromo.md:46 XP-AB-01-de: body 89/90
+ok    crosspromo.md:47 XP-AB-01-es: headline 20/25
+ok    crosspromo.md:47 XP-AB-01-es: body 88/90
+ok    crosspromo.md:48 XP-AB-01-ja: headline 11/25
+ok    crosspromo.md:48 XP-AB-01-ja: body 44/90
+ok    crosspromo.md:49 XP-AB-01-ko: headline 13/25
+ok    crosspromo.md:49 XP-AB-01-ko: body 45/90
+ok    crosspromo.md:50 XP-AB-01-pt: headline 21/25
+ok    crosspromo.md:50 XP-AB-01-pt: body 89/90
+ok    crosspromo.md:51 XP-AB-01-tr: headline 22/25
+ok    crosspromo.md:51 XP-AB-01-tr: body 87/90
+ok    crosspromo.md: 24 rows
