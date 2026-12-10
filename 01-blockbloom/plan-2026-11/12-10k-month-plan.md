@@ -1,5 +1,7 @@
 # Block Bloom — ₹10,000 a month: the step-by-step plan, with the money ladder (27 Nov 2026 → Apr 2027)
 
+> **⚠ TIMELINE SUPERSEDED (10 Dec 2026, Claude):** Stage 0 failed (about Rs 93 per opened install vs Rs 35; paid day-1 11% vs 22%; campaign paused 8 Dec), so the end-February Rs 10k date below no longer holds. The current plan is [`../revenue-plan-2026-12/`](../revenue-plan-2026-12/README.md): realistic Rs 850-950 Dec / Rs 750-900 Jan; Rs 5k a month is a Q2-Q3 2027 milestone; Rs 10k central late 2028 (about 10% by Dec 2027). The gates and stop rules here still apply.
+
 > **Written:** Fri 27 Nov 2026, ~11:00 IST, by Claude. **Ajay:** *"prepare a good plan for making 10k month revenue out of Block Bloom, step-by-step"* · *"I am ready to spend money on ads initially, but the plan has to be foolproof"* · *"add which amount of investment is required, day by day."*
 > **Money:** ₹ = rupees, AdMob basis. ₹10,000 a month = **₹333 a day** (≈ $3.6/day). *(If $10,000 a month was meant: that is ~₹9.3 lakh a month, ~600× today; no honest plan reaches it in 2027.)*
 > **Models (reproducible):** [`scripts/revenue-10k-model.js`](../scripts/revenue-10k-model.js) (what ₹10k takes) and [`scripts/revenue-10k-plan-sim.js`](../scripts/revenue-10k-plan-sim.js) (Dec–Apr, six cases). Every input is labelled MEASURED or ASSUMED; Gemini replaces ASSUMED inputs with measured ones at each monthly review.
