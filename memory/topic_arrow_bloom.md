@@ -5,10 +5,10 @@
 > **Package Name:** `com.aweagle.arrowbloom`  
 > **Play Console App ID:** `4972007048514376994`  
 > **Play Console Dashboard:** `https://play.google.com/console/u/0/developers/8701670281323658688/app/4972007048514376994/app-dashboard`  
-> **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (**`internal/v1.0.2-vc6` `0f429ae`** offline `S1–S8` live `internal` & `In review` `alpha` · **`feat/v1.1-engagement-upgrade` `ec695b6`** Dec 9 UI fixes `AB-BUG-06/07` committed, `app-release.aab` `15.14 MB` `0 .so`)  
+> **Repository:** `https://github.com/ajay-waghmare/ArrowBloom.git` (**`internal/v1.0.5-vc9`** live `internal` & `alpha` (`85.71%`) · **`feat/v1.1-engagement-upgrade`** Sunset Step icon `5c1b005` · **Production gate `6 / 14` continuous days** (`~Dec 26–27` unlock))  
 > **Notes Repository:** `https://github.com/ajay-waghmare/arrowbloom-notes.git` (`journal`)  
 > **Master `v1.1` Engagement Plan:** [`arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md`](../../arrowbloom-notes/06-V1.1-WORLD-CLASS-ENGAGEMENT-PLAN.md) · **1.1.0 Build Specs:** [`arrowbloom-notes/specs-1.1.0/00-README.md`](../../arrowbloom-notes/specs-1.1.0/00-README.md)  
-> **Latest Updated:** 2026-12-09 (`23:00 IST` — **`AB-BUG-06` & `AB-BUG-07` UI Fixes Staged & Verified via Gradle (`159/160` unit pass + `1` skip, `lintRelease` `0` err, `KOTLIN_WARNINGS=0`, `15.14 MB` AAB `0 .so`) on `feat/v1.1` · Handed Off to Claude for AVD Visual QA & Optional Offline `internal/v1.0.3-vc7` Cherry-Pick · `1.0.2 (6)` Alpha `In review` `11/14`d**)
+> **Latest Updated:** 2026-12-19 (`08:35 IST` — **Play Console Live Check (`087561ce`): Internal & Closed Alpha BOTH Live on `1.0.5 (9)` (`Full rollout`, `Dec 10`, `85.71%` install base, `Block Bloom Testers` `35` list, GCS `7–9` active devices `Dec 1–14`) · Production Application Reviewed `Dec 12, 9:51 PM` (`"Your game requires more testing"`): `12` Testers Currently Opted In for `6 / 14` Continuous Days (`8` Days Left -> `~Dec 26–27` Unlock)**)
 
 ---
 
