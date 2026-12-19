@@ -5,10 +5,11 @@
 
 ---
 
-## 🎮 Part 1: Block Bloom (`com.aweagle.blockbloom` · Prod `100%` `vc51` · `O-1b` & `Tier1-EN` Text `Live Dec 10` · Internal `vc51 100%`)
+## 🎮 Part 1: Block Bloom (`com.aweagle.blockbloom` · Prod `100%` `vc51` · `30` Play Locales Committed `Dec 19` · `Tier1-EN` Graphic Open)
 
 | Bug ID | Severity | Area | Summary, Proof & Exact Fix |
 | :--- | :---: | :--- | :--- |
+| **`BB-BUG-14`** | **P1 (Store `30` Locales Done · App `1.21.0` Open)** | In-App UI Localization Gap (`7` vs `30` Store Locales) | **Verified `Dec 19`:** Play API committed **`30` global listings** (`edit 11781525586395706513`, `read-back verified`), **but `res/values-*` only translates `7` (`en, de, es, ja, ko, pt-BR, tr`)**. Add `fr, in, ar, vi, zh-rTW, hi, ru, it, pl, nl` in **`1.21.0`**; click `Publish changes` once `30`-locale review finishes. |
 | **`BB-BUG-13`** | **P1 (`Submission 86` Published `Dec 14` · `Tier1-EN` Still Old Banner & Tablet Open)** | `Tier-1` Graphic & Tablet Parity | **Verified `Dec 16` (`0785bfea`):** **Submission `86`** (`en-US` clean `feature-graphic-clean-1024x500.png`, `0` pending) **`Published` `Dec 14, 2026, 10:47 PM`**. **`Tier1-EN` (`US/AU/GB/CA/NZ/IE`) STILL holds the old `"Free on Google Play · Ad-Supported"` banner** -> drag-drop clean graphic + tablet PNGs into `Tier1-EN` in Chrome (`Tags` verified: `Brain teaser, Brain training, Casual, Logic puzzle, Puzzle`). |
 | **`BB-BUG-01`** | **P0 (`vc50 100%` · Final `W10` Watch)** | Monetization / Video Preload Waste (*Incident #002*) | **[CODE FIXED & `100%` PROD (`vc50`); Dec 1–8 Proof]** AdMob `1.20.4` Rewarded show rate rose to **`44.74%` (`17/38`, `$17.52` eCPM)** vs `1.20.2` (`15.52%`) / `1.19.0` (`10.71%`); Crashlytics **`100%/100%`**. Confirm full `100%` `W10` CSV (`Dec 10–11`) & close. |
 | **`BB-BUG-02`** | **P3 (Deferred Dec 6 · Trigger in W11)** | AdMob Console Mediation | **Confirmed Dec 8 (`0` mappings across 6 bidders; `100%` AdMob Network).** Firebase Perf also logged `config.ads.vungle.com/**` (`0%` success) from unmapped `Vungle 7.4.0.1` SDK (`Vungle` purged in `vc51`). Re-open only on `W10` non-T1 fill deficit / DAU `> 300`. |
