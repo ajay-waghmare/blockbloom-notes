@@ -5,11 +5,14 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (**`release/vc52` `1.21.0 (52)` `ebce4e7` `100%` `internal`**, `main` @ `vc51` `86b2811` **`100%` `completed` in Play Prod**)  
-> **Latest Updated:** 2026-12-19 (`09:50 IST` — **`1.21.0 vc52` [`18` In-App Langs!] Live on Play `internal 100%` · `RC v16` `fallback_grant = false` · `vc51 -> main` Merged · `Tier1-EN` Clean Graphic Saved · `30` Play Locales `In Review`**: [`journal/2026-12-19.md`](../journal/2026-12-19.md))
+> **Latest Updated:** 2026-12-20 (`10:25 IST` — **`Holiday Bloom 2026` Submitted [`Not started`, `177` Countries] · Play `/publishing` Clear [`Last published Dec 19`] · `vc52` `internal 100%` [`18` Langs] · `RC v16`**: [`journal/2026-12-20.md`](../journal/2026-12-20.md))
 
 ---
 
-## 0. ➡ Current Status (`Dec 19, 09:50 IST` · `vc52` `internal 100%` · `RC v16` · `30` Play Locales `In Review`)
+## 0. ➡ Current Status (`Dec 20, 10:25 IST` · `Holiday Bloom` Submitted · `/publishing` Clear · `vc52` `internal 100%`)
+* **`Sun Dec 20, 10:25 IST` `Holiday Bloom 2026` Submitted & `/publishing` Clear ([`journal/2026-12-20.md`](../journal/2026-12-20.md), `63dfefc2`, `final_step_207.png`):**
+  * **`Holiday Bloom 2026` (`4829010637288612257`):** Attached `holiday-bloom-banner-16x9.png` (`Dec 20, 2026 · 1920x1080`), verified `Time-limited events`, `177 countries`, `Everyone`, `Dec 24 00:00 UTC – Jan 3 23:59 UTC`, exact tagline/description, and **submitted** (`Not started`, `0` errors; paired `RC v16` `holiday_bloom_2026` `2.0x` coins already live). `Winter Bloom 2026` `Live` (`10` viewers).
+  * **Play `/publishing`:** `Managed publishing: On`, **`Last published on December 19, 2026`**, `0` ready / `0` in review / `0` not yet submitted (`Dec 19` `30`-locale listing + `Tier1-EN` graphic published).
 * **`Sat Dec 19, 09:27–09:50 IST` Execution Sprint ([`journal/2026-12-19.md`](../journal/2026-12-19.md)):**
   * **`Firebase RC v16` (API-verified):** **`ads_rewarded_fallback_grant = false`** (`57baa6a1` + `read-remote-config.js`); `ads_interstitial_enabled` remains `false`; `live_events` untouched.
   * **Git & `1.21.0 (vc52)` Rollout (`ebce4e7`):** Merged **`release/vc51 -> main` (`86b2811`)**, branched `release/vc52`, added **`11` new in-app languages** (`ar` RTL, `fr, hi, in, it, nl, pl, ru, vi, zh-rCN, zh-rTW` -> **`18` total** matching `_generated_res_locale_config.xml`, `19/30` Play listings covered). Gate 1 PASS (`271` tests `0` fail incl. `17`-locale `AllStringsTranslatedTest`, `lintVitalRelease`, R8 `1` DEX `0` Vungle, `0 .so` 16 KB, `14,441,926` B, SHA-256 `39B45E63FBE9FF1C0E9471B216EF7F0B6C4B815C832873314DF88DE6AE672F12`, Crashlytics mapping uploaded). Uploaded & promoted **`[COMPLETED] 100%` on Play `internal`** (`edit 13685582077366906673` -> `edit 10426858604260422879`, `30`-locale `vc52.json`); `production` remains `1.20.5 (51)` `100%`.
