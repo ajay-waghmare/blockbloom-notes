@@ -5,11 +5,15 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (**`release/vc52` `1.21.0 (52)` `ebce4e7` `100%` `internal`**, `main` @ `vc51` `86b2811` **`100%` `completed` in Play Prod**)  
-> **Latest Updated:** 2026-12-20 (`10:25 IST` — **`Holiday Bloom 2026` Submitted [`Not started`, `177` Countries] · Play `/publishing` Clear [`Last published Dec 19`] · `vc52` `internal 100%` [`18` Langs] · `RC v16`**: [`journal/2026-12-20.md`](../journal/2026-12-20.md))
+> **Latest Updated:** 2026-12-20 (`11:10 IST` — **`vc52` `Prod 20%` `inProgress` [`R8 High 55%`!] · `Holiday` FCM `Scheduled` · `Crashlytics 7d 100%` · `0.59%` ANR Warning [`BB-BUG-16`] · AdMob MTD `$4.56`**: [`journal/2026-12-20.md`](../journal/2026-12-20.md))
 
 ---
 
-## 0. ➡ Current Status (`Dec 20, 10:25 IST` · `Holiday Bloom` Submitted · `/publishing` Clear · `vc52` `internal 100%`)
+## 0. ➡ Current Status (`Dec 20, 11:10 IST` · `vc52 Prod 20%` · `Holiday` FCM `Scheduled` · `BB-BUG-16` `0.59%` ANR)
+* **`Sun Dec 20, 11:10 IST` Action Sprint ([`journal/2026-12-20.md`](../journal/2026-12-20.md), `31e1f09b`, `01b18c9e`):**
+  * **`1.21.0 (vc52)` -> `production 20%` `inProgress` (`edit 04729741359483444205`, preserving `vc51 80%`):** Pre-launch (`Android 16 16K`) passed **`0/0/0`**, **`Supports 16 KB`**, **`7.75 MB` / `968 KB` update**, **`DEX High 55%`**.
+  * **FCM (`final_step_91.png`):** **`Holiday Bloom Dec 24 Global` (`1624813870889383317`) `Scheduled`** (`Dec 24 6 PM` recipient TZ, `12h` expiry); **`W8` Dec 5–10 verdict:** `Morning 1% (4)` / `Evening <1% (2)` -> keep FCM major-events only.
+  * **Health / AdMob / Funnel:** Crashlytics `7d` = **`100%/100%` (`0` issues)** (`BB-BUG-15` absent; `30d` `play-services-ads 23.2.0` Pixel 8 Pro fuzz note). **Play Vitals `BB-BUG-16`:** `0.59%` ANR vs `0.47%` threshold (`0` current unfiltered rows — trailing legacy ANR hurting Explore!). AdMob Policy `No issues`, **MTD `$4.56`** (`7d $0.43`, `Dec 20 AM $0.08`). `0` unanswered reviews. **`Dec 10–20` funnel:** `rewarded_offer 956 -> 47 earned`, `daily_challenge_done 1u`, `level_complete 4u`, `update_available 27u -> 3u tapped`. **`E4`:** `01-e4..05-e4.png` missing from Asset Library -> Chrome drop needed.
 * **`Sun Dec 20, 10:25 IST` `Holiday Bloom 2026` Submitted & `/publishing` Clear ([`journal/2026-12-20.md`](../journal/2026-12-20.md), `63dfefc2`, `final_step_207.png`):**
   * **`Holiday Bloom 2026` (`4829010637288612257`):** Attached `holiday-bloom-banner-16x9.png` (`Dec 20, 2026 · 1920x1080`), verified `Time-limited events`, `177 countries`, `Everyone`, `Dec 24 00:00 UTC – Jan 3 23:59 UTC`, exact tagline/description, and **submitted** (`Not started`, `0` errors; paired `RC v16` `holiday_bloom_2026` `2.0x` coins already live). `Winter Bloom 2026` `Live` (`10` viewers).
   * **Play `/publishing`:** `Managed publishing: On`, **`Last published on December 19, 2026`**, `0` ready / `0` in review / `0` not yet submitted (`Dec 19` `30`-locale listing + `Tier1-EN` graphic published).
