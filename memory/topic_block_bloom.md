@@ -5,11 +5,15 @@
 > **Package Name:** `com.aweagle.blockbloom`  
 > **Play Console App ID:** `4976030358371797626`  
 > **Repository:** `https://github.com/ajay-waghmare/BlockBloom.git` (**`release/vc52` `1.21.0 (52)` `ebce4e7` `100%` `internal`**, `main` @ `vc51` `86b2811` **`100%` `completed` in Play Prod**)  
-> **Latest Updated:** 2026-12-20 (`11:10 IST` — **`vc52` `Prod 20%` `inProgress` [`R8 High 55%`!] · `Holiday` FCM `Scheduled` · `Crashlytics 7d 100%` · `0.59%` ANR Warning [`BB-BUG-16`] · AdMob MTD `$4.56`**: [`journal/2026-12-20.md`](../journal/2026-12-20.md))
+> **Latest Updated:** 2026-12-20 (`12:00 IST` — **`vc52` `Prod 20%` APPROVED · ANR `0.59%` PROVEN `0.00%` (`Dec 17–18`) · NEW `P0` `BB-BUG-17` Cross-Border Tax Alert**: [`journal/2026-12-20.md`](../journal/2026-12-20.md))
 
 ---
 
-## 0. ➡ Current Status (`Dec 20, 11:10 IST` · `vc52 Prod 20%` · `Holiday` FCM `Scheduled` · `BB-BUG-16` `0.59%` ANR)
+## 0. ➡ Current Status (`Dec 20, 12:00 IST` · `vc52 Prod 20%` Approved · ANR `0.00%` API · `BB-BUG-17` Tax Alert)
+* **`Sun Dec 20, 12:00 IST` ANR Proof & Payments Catch ([`journal/2026-12-20.md`](../journal/2026-12-20.md), `audit-anr-api.js`, `2982facd`):**
+  * **ANR `0.59%` PROVEN `0.00%` (`BB-BUG-16`):** `anrRateMetricSet:query` proves `Nov 20–Dec 18` (`29d`) = `0.0000` daily ANR (`60d` Play table = `0` rows). `Dec 16` jumped `0.44% -> 0.59%` solely because `Nov 18` (`60` clean users) aged out 1 day before `Nov 19` (`1` old ANR); **`Dec 17–18` `28d` = `0.0000` (`0.00%`)**. No code fix needed.
+  * **`1.21.0 (52)` (`20%`) APPROVED:** Dashboard confirms ready to click `Publish changes`.
+  * **NEW `P0` `BB-BUG-17`:** Play Cross-Border Payments `0527-7459-1552-0300` (`Issue with account`, `Dec 17`): red **`Update your tax info`** + yellow **`Singapore`** & **`India`** tax info (Chrome direct action required).
 * **`Sun Dec 20, 11:10 IST` Action Sprint ([`journal/2026-12-20.md`](../journal/2026-12-20.md), `31e1f09b`, `01b18c9e`):**
   * **`1.21.0 (vc52)` -> `production 20%` `inProgress` (`edit 04729741359483444205`, preserving `vc51 80%`):** Pre-launch (`Android 16 16K`) passed **`0/0/0`**, **`Supports 16 KB`**, **`7.75 MB` / `968 KB` update**, **`DEX High 55%`**.
   * **FCM (`final_step_91.png`):** **`Holiday Bloom Dec 24 Global` (`1624813870889383317`) `Scheduled`** (`Dec 24 6 PM` recipient TZ, `12h` expiry); **`W8` Dec 5–10 verdict:** `Morning 1% (4)` / `Evening <1% (2)` -> keep FCM major-events only.
