@@ -1,5 +1,9 @@
 # Revenue plan, December 2026 (Block Bloom + Arrow Bloom)
 
+> **26 Dec 2026: the January part of this plan is replaced by [`../revenue-plan-2027-01/README.md`](../revenue-plan-2027-01/README.md).**
+> The heavy top-country players left after 10 Dec, so the January forecast here (Rs 750-900) no longer holds; the new
+> target is about Rs 270 with no ad spend, plus four proof targets. The research notes below still stand.
+
 Written by Claude on 10 Dec 2026, on Ajay's ask: *"Rs 10k in the next 2 months, Rs 5k each month (Dec, Jan) — how can we plan this? I need good strategies"* and *"do whole online website research and create a plan, store it in GitHub as the revenue plan"*. It supersedes the timeline in [`../plan-2026-11/12-10k-month-plan.md`](../plan-2026-11/12-10k-month-plan.md): that plan's first gate failed (paid test about Rs 93 per opened install vs Rs 35; day-1 11% vs 22%), so its end-February date no longer holds.
 
 ## Start here
