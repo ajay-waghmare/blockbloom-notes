@@ -9,6 +9,11 @@
 > **Numbering** continues from `18-bb-resolutions-and-gemini-work-orders.md` (W1–W15).
 > Questions back to Claude go in `17-questions-for-claude.md`.
 
+> **APPROVED by Ajay, 26 Dec 2026, 14:42 IST: "Go for both builds and add the New Year event."** Gemini can start
+> 1.22.0 now and 1.23.0 after it. W22 is approved too (Claude adds it in Remote Config the same day; see the journal).
+> Still open, Ajay's call: the January top-country measurement in section 3. Until he says yes, Google Ads stays paused.
+> Each Play step (upload, staging %, publish) still waits for his one-line go.
+
 > **Base for both builds:** cut the branch from `origin/release/vc52` (commit `ebce4e7`, 1.21.0, 18 languages), **not**
 > from local `main`, which is still 1.20.5 / vc51 with 7 languages. Merge vc52 into `main` first (it is at 100% since
 > 26 Dec 13:24 IST). File and line references below were read on the 1.20.5 tree; the quoted names are the anchor, line
@@ -235,9 +240,17 @@ game or a game-over card, and no ad request is made before consent allows it.
 
 ---
 
-## W22. The next live event (Remote Config, before 3 Jan)
+## W22. The next live event (Remote Config) — DONE 26 Dec 2026, 14:47 IST, Remote Config version 17
 
-Add one entry to `live_events`, keeping the two existing entries untouched. Checked against the parser
+> Published by Claude on Ajay's instruction. Read back through the API: the value equals the intended text exactly, and
+> `live_events` is the only one of the 17 parameters that changed (value and description). The two existing entries are
+> byte-identical. The full published value, with all 18 languages, is in
+> [`content/live-events-rc-v17-2026-12-26.json`](content/live-events-rc-v17-2026-12-26.json).
+> Undo: Firebase console → Remote Config → change history → roll back to version 16.
+> Gemini: please read the 11 new-language titles and descriptions once and correct any wording in a later publish.
+> Not done: the matching Play promotional card (optional, needs Ajay's go).
+
+What was asked: add one entry to `live_events`, keeping the two existing entries untouched. Checked against the parser
 (`events/FirebaseEventConfig.kt`): `COIN_BOOST` and `LINES` are valid, at most three milestones are kept, a milestone
 may carry coins and gems, `endDate` is inclusive, and the dates do not overlap Holiday Bloom.
 
@@ -314,6 +327,6 @@ Ajay's decision, as a measurement and not as growth:
 
 ## 5. Decisions for Ajay
 
-1. Go for 1.22.0 (W16, W17, W20, W21) and then 1.23.0 (W18, W19)?
-2. W22: add the New Year event on 4–17 Jan?
-3. The 7-day top-country measurement in January (changes the standing gate), or keep the gate and wait?
+1. ~~Go for 1.22.0 (W16, W17, W20, W21) and then 1.23.0 (W18, W19)?~~ **Yes** (Ajay, 26 Dec 14:42 IST).
+2. ~~W22: add the New Year event on 4–17 Jan?~~ **Yes** (Ajay, 26 Dec 14:42 IST).
+3. The 7-day top-country measurement in January (changes the standing gate), or keep the gate and wait? **Open.**
