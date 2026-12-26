@@ -138,9 +138,14 @@ money is ₹0, and Gemini's time goes back to Block Bloom.
 
 ## 7. Decisions for Ajay
 
-1. **Accept this January target** (₹270 revenue with no spend, plus the four proof targets)?
-2. **Switch the install gift off** in the share text (a friend gets 200 coins and a hammer for installing through the
-   link; it conflicts with the no-rewards-for-installs rule)? Recommended: yes. No build needed.
+1. ~~**Accept this January target** (₹270 revenue with no spend, plus the four proof targets)?~~
+   **Accepted** (Ajay, 26 Dec, about 15:08 IST: "Accept the target and switch the install gift off").
+2. ~~**Switch the install gift off**?~~ **Done 26 Dec 15:11 IST, Remote Config version 18:** `referral_enabled = false`.
+   Read back with a byte-safe reader: it is the only parameter that changed, and `live_events` still equals the text
+   published in version 17. In the app this flag also carries two other things, so with it off: a share is plain text
+   with the plain store link (no picture card, no referral tag), and the "share with a friend" line under the game-over
+   card is hidden. Undo: roll back to version 17. A later build can separate the picture card and a tracking tag from
+   the gift (small; needs Ajay's yes).
 3. **Interstitials for returning players** on 11 Jan? Default: no.
 4. **The 7-day top-country test** by 15 Jan? Default: no spend.
 5. **About 3 hours in January** for two or three posts and one batch of emails, and about 15 minutes a day this week for
